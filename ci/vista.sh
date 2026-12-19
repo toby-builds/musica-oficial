@@ -87,10 +87,12 @@ echo "prueba: $TAPK"
 
 correr_prueba() {
   local modo="$1"
-  adb uninstall "$PRUEBA" >/dev/null 2>&1 || true
-  adb uninstall "$PAQUETE" >/dev/null 2>&1 || true
-  adb install -r -g "$APK" >/dev/null 2>&1 || adb install -r "$APK"
-  adb install -r "$TAPK" >/dev/null 2>&1
+  if [ "${2:-}" != "sin-reinstalar" ]; then
+    adb uninstall "$PRUEBA" >/dev/null 2>&1 || true
+    adb uninstall "$PAQUETE" >/dev/null 2>&1 || true
+    adb install -r -g "$APK" >/dev/null 2>&1 || adb install -r "$APK"
+    adb install -r "$TAPK" >/dev/null 2>&1
+  fi
   adb shell cmd locale set-app-locales "$PAQUETE" --locales es-VE >/dev/null 2>&1 || true
   adb shell am instrument -w -e class "$CLASE" "$PRUEBA/$RUNNER" > "/tmp/instr-$modo.log" 2>&1
   local estado=$?
@@ -120,7 +122,7 @@ echo "--- modo oscuro"
 adb shell cmd uimode night yes
 adb shell am force-stop "$PAQUETE" || true
 set +e
-correr_prueba oscuro
+correr_prueba oscuro sin-reinstalar
 OSCURO=$?
 set -e
 
