@@ -13,12 +13,6 @@ on:
 permissions:
   contents: write
 
-env:
-  FIXED_SIGNING_STORE_FILE: ${{ runner.temp }}/musica.p12
-  FIXED_SIGNING_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
-  FIXED_SIGNING_KEY_PASSWORD: ${{ secrets.KEYSTORE_PASS }}
-  FIXED_SIGNING_STORE_PASSWORD: ${{ secrets.KEYSTORE_PASS }}
-
 jobs:
   compilar:
     runs-on: ubuntu-latest
@@ -31,10 +25,20 @@ jobs:
           java-version: '17'
 
       - name: Preparar la firma
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: |
-          echo "${{ secrets.KEYSTORE_B64 }}" | base64 -d > "$FIXED_SIGNING_STORE_FILE"
-          ls -l "$FIXED_SIGNING_STORE_FILE"
-          keytool -list -v -keystore "$FIXED_SIGNING_STORE_FILE" -storepass "$FIXED_SIGNING_STORE_PASSWORD" | grep -E 'Alias name|SHA256:'
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/musica.p12"
+          {
+            echo "FIXED_SIGNING_STORE_FILE=$RUNNER_TEMP/musica.p12"
+            echo "FIXED_SIGNING_KEY_ALIAS=$KEY_ALIAS"
+            echo "FIXED_SIGNING_KEY_PASSWORD=$KEYSTORE_PASS"
+            echo "FIXED_SIGNING_STORE_PASSWORD=$KEYSTORE_PASS"
+          } >> "$GITHUB_ENV"
+          ls -l "$RUNNER_TEMP/musica.p12"
+          keytool -list -v -keystore "$RUNNER_TEMP/musica.p12" -storepass "$KEYSTORE_PASS" | grep -E 'Alias name|SHA256:'
 
       - name: Habilitar KVM para el emulador
         run: |
