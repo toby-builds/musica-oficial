@@ -1,0 +1,787 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools" xmlns:ns2="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="by_hours">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="one">%d dəqiqə</item>
+        <item quantity="other">%d dəqiqə</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="one">%d saniyə</item>
+        <item quantity="other">%d saniyə</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d gün</item>
+        <item quantity="other">%d gün</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="one">%d gün əvvəl</item>
+        <item quantity="other">%d gün əvvəl</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="one">%d fayl</item>
+        <item quantity="other">%d fayl</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="one">WARNING: You are deleting %d folder</item>
+        <item quantity="other">XƏBƏRDARLIQ: %d sayda qovluğu silirsiniz</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="one">%d silinir</item>
+        <item quantity="other">%d silinir</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="one">%d saat əvvəl</item>
+        <item quantity="other">%d saat əvvəl</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="one">%d saat</item>
+        <item quantity="other">%d saat</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="one">%d dəqiqə</item>
+        <item quantity="other">%d dəqiqə</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="one">%d saniyə</item>
+        <item quantity="other">%d saniyə</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%d fayl</item>
+        <item quantity="other">%d fayl</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d dəqiqə</item>
+        <item quantity="other">%d dəqiqə</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="one">%d dəqiqə əvvəl</item>
+        <item quantity="other">%d dəqiqə əvvəl</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="one">%d ay</item>
+        <item quantity="other">%d ay</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d yeni bildiriş</item>
+    <item quantity="other">%d yeni bildiriş</item>
+  </plurals>
+    <plurals name="seconds">
+        <item quantity="one">%d saniyə</item>
+        <item quantity="other">%d saniyə</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="one">%d saniyə əvvəl</item>
+        <item quantity="other">%d saniyə əvvəl</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="one">%d həftə</item>
+        <item quantity="other">%d həftə</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="one">%d il</item>
+        <item quantity="other">%d il</item>
+    </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Əsas səhifəyə keçin"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Yuxarı keçin"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Digər seçimlər"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Hazırdır"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Hamısına baxın"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Tətbiq seçin"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"DEAKTİV"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"AKTİV"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"silin"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"daxil olun"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Funksiya+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"space"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Menyu+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Axtarış..."</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Sorğunu silin"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Axtarış sorğusu"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Axtarın"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Sorğunu göndərin"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Səsli axtarış"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Paylaşın"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"<ns2:g id="APPLICATION_NAME">%s</ns2:g> ilə paylaşın"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Yığcamlaşdırın"</string>
+    <string name="about">Haqqında</string>
+    <string name="add_favorites">Sevimlilər əlavə et</string>
+    <string name="add_file_to_playlist">Alboma fayl əlavə et</string>
+    <string name="add_fingerprint">Barmaq izi əlavə et</string>
+    <string name="add_folder_to_playlist">Alboma qovluq əlavə et</string>
+    <string name="add_new_sound">Yeni səs əlavə et</string>
+    <string name="add_number_to_contact">Kontakta nömrə əlavə et</string>
+    <string name="add_to_favorites">Sevimlilərə əlavə et</string>
+    <string name="additional_info">Əlavə məlumat</string>
+    <string name="alarm">Zəng</string>
+    <string name="alarm_goes_off_in">Zəng dayanana qədər qalan vaxt:\n%s</string>
+    <string name="alarm_warning">Xahiş olunur zəngə istinad etməzdən əvvəl işləyib işləmədiyini yoxlayın. Güc qoruma parametrləri onun işləməsində problem yarada bilər.</string>
+    <string name="album">Albom</string>
+    <string name="all_songs">Bütün Mahnılar</string>
+    <string name="all_songs_cannot_be_deleted">\'Bütün Mahnılar\' albomu silinə bilməz</string>
+    <string name="always">Həmişə</string>
+    <string name="an_error_occurred">Xəta baş verdi: %s</string>
+    <string name="anniversary">İl dönümü</string>
+    <string name="app_icon_color">Tətbiq ikonu rəngi</string>
+    <string name="app_launcher_name">Toby Music</string>
+    <string name="app_on_sd_card">Görünür tətbiqi SD karta yükləmisiniz, bu widgetlərin işləməsinin qarşısını alır. Siz widgetləri əlçatan widgetlər siyahısında belə görə bilməyəcəksiniz. Bu sistem məhdudiyyətidir, əgər vidjetlərin işləməsini istəyirsinizsə, tətbiqi daxili yaddaşa köçürməlisiniz.</string>
+    <string name="app_version">Tətbiq versiyası: %s</string>
+    <string name="append">\'_1\' ilə əlavə et</string>
+    <string name="apply_to_all">Hamsına şamil et</string>
+    <string name="april">Aprel</string>
+    <string name="are_you_sure_delete">Faylı silmək istədiyinizə əminsiniz?</string>
+    <string name="are_you_sure_recycle_bin">Bu faylı zibil qutusuna atmaq istədiyinizə əminsiniz?</string>
+    <string name="artist">Müğənni</string>
+    <string name="ascending">Artan</string>
+    <string name="at_start">Başlanğıcda</string>
+    <string name="august">Avqust</string>
+    <string name="authentication_blocked">Uyğunlaşdırma bloklanıb, biraz sonra yoxlayın</string>
+    <string name="authentication_failed">Uyğunlaşdırma uğursuzdur</string>
+    <string msgid="389117264260014992" name="autofill">"Avto-doldurma"</string>
+    <string name="back">Geri</string>
+    <string name="background_color">Arxaplan rəngi</string>
+    <string name="before_asking_question">Xahiş olunur sual verməmişdən qabaq aşağıdakı bölməni oxuyun</string>
+    <string msgid="2102429900219199821" name="biometric_or_screen_lock_prompt_message">"Davam etmək üçün biometrik məlumatlar və ya ekran kilidinizdən istifadə edin"</string>
+    <string msgid="1160635338192065472" name="biometric_prompt_message">"Davam etmək üçün biometrik məlumatlarınızdan istifadə edin"</string>
+    <string name="birthday">Ad günü</string>
+    <string name="black_white">Ağ və Qara</string>
+    <string name="bottomsheet_action_collapse">Yığcamlaşdırın</string>
+    <string name="bottomsheet_action_collapse_description">Aşağıdakı vərəqi yığcamlaşdırın</string>
+    <string name="bottomsheet_action_expand">Genişləndirin</string>
+    <string name="bottomsheet_action_expand_description">Aşağıdakı vərəqi genişləndirin</string>
+    <string name="bottomsheet_action_expand_halfway">Tam genişləndirin</string>
+    <string name="bottomsheet_action_half_expand_description">Aşağıdakı vərəqi yarıya qədər genişləndirin</string>
+    <string name="bottomsheet_drag_handle_content_description">Dəstək</string>
+    <string name="bottomsheet_state_collapsed">Yığcamlaşdırıldı</string>
+    <string name="bottomsheet_state_expanded">Genişləndirildi</string>
+    <string name="bottomsheet_state_half_expanded">Yarıya qədər genişləndirildi</string>
+    <string name="calculator_short">Kalkulyator</string>
+    <string name="calendar_short">Təqvim</string>
+    <string name="call_contact">Kontakta zəng et</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Cavab verin"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Video"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"İmtina edin"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Dəstəyi asın"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Gələn zəng"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Davam edən zəng"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Gələn zəng göstərilir"</string>
+    <string name="call_person">%s şəxsinə zng et</string>
+    <string name="camera">Kamera</string>
+    <string name="camera_short">Kamera</string>
+    <string name="cancel">Ləğv Et</string>
+    <string name="change_color">Rəngi dəyiş</string>
+    <string name="change_filter">Filtri dəyiş</string>
+    <string name="changing_color_description">Rəngi dəyişmək onu Özəl mövzuya çevirəcək</string>
+    <string name="character_counter_content_description">%1$d/%2$d simvol daxil edilib</string>
+    <string name="character_counter_overflowed_content_description">Simvol limiti %1$d/%2$d dəyərini keçdi</string>
+    <string name="choose_photo">Şəkil seç</string>
+    <string name="clear_text_end_icon_content_description">Mətni silin</string>
+    <string name="click_select_destination">Hədəf seçmək üçün bura bas</string>
+    <string name="clock_short">Saat</string>
+    <string name="close">Bağla</string>
+    <string msgid="406453423630273620" name="close_drawer">"Naviqasiya menyusunu bağlayın"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Səhifəni bağlayın"</string>
+    <string msgid="5912733858573823945" name="confirm_device_credential_password">"Parol istifadə edin"</string>
+    <string name="confirm_selection">Seçimi təsdiqlə</string>
+    <string name="confirm_storage_access_text">Xahiş olunur icazəni təsdiqləmək üçün gələcək ekranda SD kartın root qovluğunu seçin.</string>
+    <string name="confirm_storage_access_text_sd">Əgər SD kart görünmürsə, bunu yoxlayın</string>
+    <string name="confirm_storage_access_title">Xarici yaddaş icazəsini təsdiqlə</string>
+    <string name="confirm_usb_storage_access_text">Xahiş edirik icazə vermək üçün sonrakı ekranda çıxan USB cihazın root qovluğunu seçin</string>
+    <string name="contacts_short">Kontaktlar</string>
+    <string name="copy">Kopyala</string>
+    <string name="copy_failed">Faylları kopyalamaq olmur</string>
+    <string name="copy_move">Kopyala / Yerini dəyiş</string>
+    <string name="copy_move_failed">Xəta baş verdi</string>
+    <string name="copy_to">Bura kopyala</string>
+    <string name="copying">Kopyalanır…</string>
+    <string name="copying_success">Fayl uğurla kopyalandı</string>
+    <string name="copying_success_partial">Bəzi faylları kopyalamaq olmur</string>
+    <string name="could_not_create_file">%s faylını yaratmaq olmur</string>
+    <string name="could_not_create_folder">%s qovluğunu yaratmaq olmur</string>
+    <string name="create_new">Yeni yarat</string>
+    <string name="create_new_folder">Yeni qovluq yarat</string>
+    <string name="create_new_playlist">Albom yarat</string>
+    <string name="create_playlist_from_folder">Qovluqdan yeni albom yarat</string>
+    <string name="custom">Özəl</string>
+    <string name="customize_colors">Rəngləri dəyiş</string>
+    <string name="customize_widget_colors">Widget rənglərini dəyiş</string>
+    <string name="dark_red">Qaraqırmızı</string>
+    <string name="dark_theme">Qaranlıq</string>
+    <string name="date_taken">Götürülmə tarixi</string>
+    <string name="days_raw">günlər</string>
+    <string name="december">Dekabr</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Yanlış daxiletmə"</string>
+    <string msgid="4776854077120974966" name="default_error_msg">"Naməlum xəta"</string>
+    <string name="default_notification_channel_name">İndi oxudulur</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Popap Pəncərəsi"</string>
+    <string name="delete">Sil</string>
+    <string name="delete_current_song">Hazırki mahnını sil</string>
+    <string name="delete_the_files_too">Faylları da sil</string>
+    <string name="deleting_folder">\'%s\' qovluğu silinir</string>
+    <string name="deletion_confirmation">%s faylı silmək istdəyinizə əminsiniz?</string>
+    <string name="descending">Azalan</string>
+    <string name="destination">Hədəf</string>
+    <string name="details">Detallar</string>
+    <string name="device_os">Cihaz ƏS: %s</string>
+    <string name="direct_children_count">Alt qovluq sayı</string>
+    <string name="disable_shuffle">Qarışdırmanı qapat</string>
+    <string name="discard">Yoxsay</string>
+    <string name="dismiss">Burax</string>
+    <string name="do_not_ask_again">Bu oturumda birdə soruşma</string>
+    <string name="donate">İanə et</string>
+    <string name="draw_short">Çək</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Aşağı açılan menyu"</string>
+    <string name="duration">Uzunluq</string>
+    <string name="edit_contact">Redaktə et</string>
+    <string name="email_label">Geri dönüş və tövsiyələrinizi göndərin</string>
+    <string name="empty_and_disable_recycle_bin">Zibil qutusunu boşalt və qapat</string>
+    <string name="empty_name">Zəhmət olmasa adı daxil edin</string>
+    <string name="empty_playlist">Hazırki albom boşdur</string>
+    <string name="empty_recycle_bin">Zibil qutusunu boşalt</string>
+    <string name="empty_recycle_bin_confirmation">Zibil qutusunu boşaltmaq istədiyinizə əminsiniz? Fayllar tamamilə itiriləcək.</string>
+    <string name="enable_pull_to_refresh">Yuxarıdan çək-təzələ\'ni aç</string>
+    <string name="enable_shuffle">Qarışdırmanı aç</string>
+    <string name="enter_pin">PIN\'i daxil edin</string>
+    <string name="equalizer">Qarışdırıcı</string>
+    <string name="error_a11y_label">Xəta: yanlışdır</string>
+    <string name="error_icon_content_description">Xəta</string>
+    <string name="error_message_authentication_expired">Bu tətbiqi istifadə etmək üçün daxil olun</string>
+    <string name="error_message_bad_value">Səhv daxiletmə datası</string>
+    <string name="error_message_concurrent_stream_limit">Bir çox cihazda dinlənilir</string>
+    <string name="error_message_content_already_playing">Həmin kontent artıq işə salınıb</string>
+    <string name="error_message_disconnected">Media tətbiqindən ayrıldı</string>
+    <string name="error_message_end_of_playlist">Növbədə heç nə yoxdur</string>
+    <string name="error_message_fallback">Xəta baş verdi. Sonra cəhd edin.</string>
+    <string name="error_message_info_cancelled">Bitirmək mümkün olmadı. Yenidən cəhd edin.</string>
+    <string name="error_message_invalid_state">Hazırda etmək olmur</string>
+    <string name="error_message_io">Daxiletmə/çıxış xətası</string>
+    <string name="error_message_not_available_in_region">Həmin kontenti burada əldə etmək mümkün deyil</string>
+    <string name="error_message_not_supported">Bu tətbiq edə bilmir</string>
+    <string name="error_message_parental_control_restricted">Həmin kontent bloklanıb</string>
+    <string name="error_message_permission_denied">Giriş rədd edildi</string>
+    <string name="error_message_premium_account_required">Premium giriş tələb olunur</string>
+    <string name="error_message_setup_required">Ayarlama tələb olunur</string>
+    <string name="error_message_skip_limit_reached">Başqa trek ötürmək mümkün deyil</string>
+    <string name="excluded">(xaric edilmiş)</string>
+    <string name="exo_download_completed">Endirmə tamamlandı</string>
+    <string name="exo_download_description">Endirin</string>
+    <string name="exo_download_downloading">Endirilir</string>
+    <string name="exo_download_failed">Endirmə alınmadı</string>
+    <string name="exo_download_notification_channel_name">Endirmələr</string>
+    <string name="exo_download_paused">Endirmə durdurulub</string>
+    <string name="exo_download_paused_for_network">Endirmələr şəbəkəni gözləyir</string>
+    <string name="exo_download_paused_for_wifi">Endirmələr WiFi şəbəkəsini gözləyir</string>
+    <string name="exo_download_removing">Endirilənlər silinir</string>
+    <string name="exporting">Çıxarılır…</string>
+    <string name="exporting_failed">Çıxarış uğursuzdur</string>
+    <string name="exporting_some_entries_failed">Bəzi girişləri çıxarmaq olmur</string>
+    <string name="exporting_successful">Çıxarış uğurludur</string>
+    <string name="exposed_dropdown_menu_content_description">Açılan menyunu göstərin</string>
+    <string name="exposure_time">Poza vaxtı</string>
+    <string name="extension">Fayl çıxışı</string>
+    <string name="extension_cannot_be_empty">Uzantı boş ola bilməz</string>
+    <string name="extra_large">Çox böyük</string>
+    <string name="f_number">Diyafram</string>
+    <string msgid="4562557128765735254" name="face_or_screen_lock_prompt_message">"Davam etmək üçün üz və ya ekran kilidinizdən istifadə edin"</string>
+    <string msgid="2282389249605674226" name="face_prompt_message">"Davam etmək üçün üzünüzdən istifadə edin"</string>
+    <string name="favorites">Sevimlilər</string>
+    <string name="february">Fevral</string>
+    <string name="fetching_songs">Mahnılar gətirilir…</string>
+    <string name="file">Fayl</string>
+    <string name="file_already_exists">\"%s\" faylı artıq mövcuddur</string>
+    <string name="file_already_exists_overwrite">\"%s\" faylı artıq mövcuddur. Üzərinə yazılsın?</string>
+    <string name="file_manager_short">Fayl Meneceri</string>
+    <string name="file_operations">Fayl əməliyyatları</string>
+    <string name="file_saved">Fayl uğurla saxlandı</string>
+    <string name="filename">Fayl adı</string>
+    <string name="filename_cannot_be_empty">Fayl adı boş ola bilməz</string>
+    <string name="filename_invalid_characters">Faylın adında etibarsız simvollar var</string>
+    <string name="filename_invalid_characters_placeholder">Fayl adı \'%s\' etibarsız simvollar ehtiva edir</string>
+    <string name="files_count">Bütün faylların sayı</string>
+    <string name="files_restored_successfully">Fayllar uğurla geri qaytarıldı</string>
+    <string name="filter">Filtr</string>
+    <string name="fingerprint">Barmaq izi</string>
+    <string msgid="5462024216548165325" name="fingerprint_dialog_icon_description">"Barmaq izi ikonası"</string>
+    <string msgid="1072308044213194243" name="fingerprint_dialog_touch_sensor">"Barmaq izi sensoruna klikləyin"</string>
+    <string msgid="8216738333501875566" name="fingerprint_error_hw_not_available">"Barmaq izi avadanlığı əlçatan deyil."</string>
+    <string msgid="6306988885793029438" name="fingerprint_error_hw_not_present">"Bu cihazda barmaq izi sensoru yoxdur"</string>
+    <string msgid="7291787166416782245" name="fingerprint_error_lockout">"Həddən çox cəhd oldu. Sonra sınayın."</string>
+    <string msgid="7520712796891883488" name="fingerprint_error_no_fingerprints">"Barmaq izi qeydə alınmayıb."</string>
+    <string msgid="7627716295344353987" name="fingerprint_error_user_canceled">"Barmaq izi əməliyyatı istifadəçi tərəfindən ləğv edildi."</string>
+    <string msgid="3873359464293253009" name="fingerprint_not_recognized">"Tanınmır"</string>
+    <string msgid="8382576858490514495" name="fingerprint_or_screen_lock_prompt_message">"Davam etmək üçün barmaq izi və ya ekran kilidinizdən istifadə edin"</string>
+    <string msgid="7449360011861769080" name="fingerprint_prompt_message">"Davam etmək üçün barmaq izinizi istifadə edin"</string>
+    <string name="fingerprint_setup_successfully">Qoruma təyini uğurludur. Əgər təzələmə problemi yaşasanız, tətbiqi yenidən yükləyin.</string>
+    <string name="first_name">Ad</string>
+    <string name="flashlight_short">Fənər</string>
+    <string name="focal_length">Fokus məsafəsi</string>
+    <string name="folder">Qovluq</string>
+    <string name="folder_already_exists">\"%s\" qovluğu artıq mövcuddur</string>
+    <string name="folder_contains_no_audio">Seçilmiş qovluqda mahnı yoxdur</string>
+    <string name="follow_us">İzlə</string>
+    <string name="font_size">Yazı ölçüsü</string>
+    <string name="force_portrait_mode">Portret moduna zorla</string>
+    <string name="foreground_color">Önplan rəngi</string>
+    <string name="frequently_asked_questions">Tez-tez Soruşulan Suallar</string>
+    <string name="friday">Cümə</string>
+    <string name="friday_letter">C</string>
+    <string name="friday_short">Cü</string>
+    <string name="gallery_short">Qalereya</string>
+    <string msgid="3791785319221634505" name="generic_error_no_device_credential">"PIN, model və ya parol ayarlanmayıb."</string>
+    <string msgid="1807436368654974044" name="generic_error_no_keyguard">"Bu cihaz PIN, model və ya parolu dəstəkləmir."</string>
+    <string msgid="7309881387583143581" name="generic_error_user_canceled">"İstifadəçi doğrulamanı ləğv edib."</string>
+    <string name="glide_title">Glide (şəkil açma və keşləmə)</string>
+    <string name="global_theme_success">Rənglər uğurla yeniləndi. \'Paylanmış\' adlı yeni tema əlavə edildi, xahiş olunur gələcəkdə bütün tətbiqlərin yeniləmələri üçün bundan istifadə edin.</string>
+    <string name="go_to_settings">Parametrlərə get</string>
+    <string name="hide">Gizlət</string>
+    <string name="hide_folder">Qovluğu gizlət</string>
+    <string name="home">Ev</string>
+    <string name="home_fax">Ev Faksı</string>
+    <string name="hours_raw">saatlar</string>
+    <string name="icon_content_description">Dialoq ikonası</string>
+    <string name="importing">Daxil edilir…</string>
+    <string name="importing_failed">Daxiletmə uğursuzdur</string>
+    <string name="importing_some_entries_failed">Bəzi girişləri daxil etmək olmur</string>
+    <string name="importing_successful">Daxiletmə uğurludur</string>
+    <string name="in_april">Apreldə</string>
+    <string name="in_august">Avqustda</string>
+    <string name="in_december">Dekabrda</string>
+    <string name="in_february">Fevralda</string>
+    <string name="in_january">Yanvarda</string>
+    <string name="in_july">İyulda</string>
+    <string name="in_june">İyunda</string>
+    <string name="in_march">Martda</string>
+    <string name="in_may">Mayda</string>
+    <string name="in_november">Noyabrda</string>
+    <string name="in_october">Oktyabrda</string>
+    <string msgid="6827826412747255547" name="in_progress">"Davam edir"</string>
+    <string name="in_september">Sentyabrda</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Qismən yoxlanıb"</string>
+    <string name="insert_pattern">Model daxil edin</string>
+    <string name="internal">Daxili</string>
+    <string name="invalid_destination">Seçilmiş hədəfə yazmaq olmur</string>
+    <string name="invalid_file_format">Keçərsiz fayl formatı</string>
+    <string name="invalid_name">Ad etibarsız simvollar ehtiva edir</string>
+    <string name="invite_friends">Dostları dəvət et</string>
+    <string name="invite_via">Dəvət et</string>
+    <string name="iso_speed">ISO sürəti</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="items_selected">Fayl seçildi</string>
+    <string name="january">Yanvar</string>
+    <string name="july">İyul</string>
+    <string name="june">İyun</string>
+    <string name="kotlin_title">Kotlin (proqramlaşdırma dili)</string>
+    <string name="label">Etiket</string>
+    <string name="large">Böyük</string>
+    <string name="last_modified">Son dəyişdirilən</string>
+    <string name="light_theme">İşıqlı</string>
+    <string name="m3_loading_indicator_content_description">Yüklənir</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Əlavə menyu</string>
+    <string name="m3_overflow_linear_layout_button_tooltip_text">Digər seçimlər</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Aşağıdakı vərəqi yığcamlaşdırın"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Aşağıdakı vərəqi rədd edin"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Dəstəyi çəkin"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Aşağıdakı vərəqi genişləndirin"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Aşağıdakı vərəq"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Daxil edilmiş tarix"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Daxil edilmiş tarix: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"Tarix gözlənilən modelə uyğun gəlmir: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Tarixə icazə verilmir: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"Tarix gözlənilən il aralığından kənardır: %1$s - %2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Tarix"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"Yoxdur"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Tarix seçin"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Seçilmiş tarix"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Cari seçim: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Bu ilə keçin: %1$s"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"Yoxdur"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Əvvəlki illəri göstərmək üçün sürüşdürün"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Sonrakı illəri göstərmək üçün sürüşdürün"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Təqvim daxiletmə rejiminə keçin"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"İl seçmək üçün sürüşdürün. Gün seçiminə qayıtmaq üçün toxunun"</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Mətn daxiletmə rejiminə keçin"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Növbəti aya dəyişin"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Əvvəlki aya dəyişin"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"İl seçiminə keçin"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Tarix seçin"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"Bu gün"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"İl seçicisi görünür"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Yanlış tarix aralığı daxiletməsi"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Tarixlər daxil edin"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"Bu aralıqda"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Bitmə tarixi"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Növbəti ayı göstərmək üçün sürüşdürün"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Əvvəlki ayı göstərmək üçün sürüşdürün"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Başlama tarixi"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Tarixlər seçin"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Dialoq"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Yığcamlaşdırılıb"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Genişləndirilb"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Aşağı açılan menyunu aktiv/deaktiv edin"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Alətlər panelini yığcamlaşdırın"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Alətlər panelini genişləndirin"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Axtarış"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Rədd edin"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Xəbərdarlıq"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Təkliflər aşağıdadır"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Vaxt daxil edin"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AM"</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Vaxt seçin"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Saat"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d saat"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Saat seçin"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"Saat: %1$d"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"saatlıq"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Dəqiqə"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Dəqiqə seçin"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d dəqiqə"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"dəqiqəlik"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"AM və ya PM seçin"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"PM"</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Vaxtı daxil etmək üçün mətn daxiletmə rejiminə keçin"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Vaxtı daxil etmək üçün saat rejiminə keçin"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Alət izahını göstərin"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Alət izahı"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Relsi bağlayın"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Naviqasiya relsi"</string>
+    <string name="main_number">Əsas</string>
+    <string name="manage_playlists">Albomları idarə et</string>
+    <string name="manage_shown_tabs">Göstərilən nişanları idarə et</string>
+    <string name="march">Mart</string>
+    <string name="material_clock_toggle_content_description">Gündüz və ya axşam seçin</string>
+    <string name="material_hour_24h_suffix">%1$s saat</string>
+    <string name="material_hour_selection">Saatı seçin</string>
+    <string name="material_hour_suffix">Saat %1$s</string>
+    <string name="material_minute_selection">Dəqiqə seçin</string>
+    <string name="material_minute_suffix">%1$s dəqiqə</string>
+    <string name="material_slider_range_end">Sıranın sonu</string>
+    <string name="material_slider_range_start">Sıranın başlanğıcı</string>
+    <string name="material_slider_value">Dəyər</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Zamanı daxil etmək üçün saat rejiminə keçin</string>
+    <string name="material_timepicker_clock_mode_tooltip">Saat rejiminə keçin</string>
+    <string name="material_timepicker_hour">Saat</string>
+    <string name="material_timepicker_hour_error">Saat 1-12 aralığında olmalıdır</string>
+    <string name="material_timepicker_hour_error_24h">Saat 0-23 aralığında olmalıdır</string>
+    <string name="material_timepicker_minute">Dəqiqə</string>
+    <string name="material_timepicker_minute_error">Dəqiqə 0-59 aralığında olmalıdır</string>
+    <string name="material_timepicker_pm">GƏ</string>
+    <string name="material_timepicker_select_time">Vaxt seçin</string>
+    <string name="material_timepicker_text_input_mode_description">Zamanı daxil etmək üçün mətnlə daxiletmə rejiminə keçin</string>
+    <string name="material_timepicker_text_input_mode_tooltip">Mətn daxiletmə rejiminə keçin</string>
+    <string name="maximum_share_reached">Bu qədər faylı bir dəfəyə paylaşa bilməzsiniz</string>
+    <string name="media3_controls_pause_description">Durdurun</string>
+    <string name="media3_controls_play_description">Oxudun</string>
+    <string name="media3_controls_seek_back_description">Geri keçin</string>
+    <string name="media3_controls_seek_forward_description">İrəli keçin</string>
+    <string name="media3_controls_seek_to_next_description">Növbəti elementə keçin</string>
+    <string name="media3_controls_seek_to_previous_description">Əvvəlki elementə keçin</string>
+    <string name="medium">Orta</string>
+    <string name="merge">Birləşdir</string>
+    <string name="middle_name">Orta Ad</string>
+    <string name="minutes_raw">dəqiqələr</string>
+    <string name="mobile">Mobil</string>
+    <string name="monday">Bazar Ertəsi</string>
+    <string name="monday_letter">B.E</string>
+    <string name="monday_short">Bzr.E</string>
+    <string name="move">Yerini dəyiş</string>
+    <string name="move_items_into_recycle_bin">Faylları silməkdənsə Zibil qutusuna at</string>
+    <string name="move_to">Yerini bura dəyiş</string>
+    <string name="move_to_recycle_bin_confirmation">%s\'i zibil qutusuna atmaq istədiyinizə əminsiniz?</string>
+    <string name="moving">Yerini dəyişir…</string>
+    <string name="moving_success">Faylın yeri uğurla dəyişdirildi</string>
+    <string name="moving_success_partial">Bəzi faylların yeri dəyişdirilmir</string>
+    <string name="mtrl_badge_numberless_content_description">Yeni bildiriş</string>
+    <string name="mtrl_button_collapsed_content_description">Yığcamlaşdırılıb</string>
+    <string name="mtrl_button_expanded_content_description">Genişləndirilib</string>
+    <string name="mtrl_button_overflow_icon_content_description">Əlavə menyu</string>
+    <string name="mtrl_button_snackbar_close_content_description">Bağlayın</string>
+    <string name="mtrl_checkbox_state_description_checked">İşarələnib</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Qismən işarələnib</string>
+    <string name="mtrl_checkbox_state_description_unchecked">İşarələnməyib</string>
+    <string name="mtrl_chip_close_icon_content_description">%1$s silin</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns1:ignore="PluralsCandidate">Minimum %1$d yeni bildiriş</string>
+    <string name="mtrl_picker_a11y_next_month">Növbəti aya dəyişin</string>
+    <string name="mtrl_picker_a11y_prev_month">Əvvəlki aya dəyişin</string>
+    <string name="mtrl_picker_announce_current_range_selection">Başlama tarixi seçimi: %1$s – Bitmə tarixi seçimi: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Cari seçim: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">yoxdur</string>
+    <string name="mtrl_picker_cancel">Ləğv edin</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Tarix seçin</string>
+    <string name="mtrl_picker_date_header_unselected">Seçilmiş tarix</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Bitmə tarixi: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Yanlış format.</string>
+    <string name="mtrl_picker_invalid_format_example">Nümunə: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">%1$s istifadə edin</string>
+    <string name="mtrl_picker_invalid_range">Yanlış diapazon.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Cari ilə keçin: %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">%1$d ilinə keçin</string>
+    <string name="mtrl_picker_next_month_tooltip">Gələn ay</string>
+    <string name="mtrl_picker_out_of_range">Əhatə dairəsindən kənar: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Təqvim görünüşü</string>
+    <string name="mtrl_picker_pane_title_year_view">İllik görünüş</string>
+    <string name="mtrl_picker_prev_month_tooltip">Keçən ay</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Başlama tarixi – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Bitmə tarixi</string>
+    <string name="mtrl_picker_range_header_selected">%1$s: %2$s</string>
+    <string name="mtrl_picker_range_header_title">Aralıq seçin</string>
+    <string name="mtrl_picker_range_header_unselected">Başlama tarixi - Bitmə tarixi</string>
+    <string name="mtrl_picker_save">Saxlayın</string>
+    <string name="mtrl_picker_start_date_description">Başlama tarixi: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Tarix</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Bitmə tarixi</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Başlama tarixi</string>
+    <string name="mtrl_picker_text_input_day_abbr">gün</string>
+    <string name="mtrl_picker_text_input_month_abbr">ay</string>
+    <string name="mtrl_picker_text_input_year_abbr">il</string>
+    <string name="mtrl_picker_today_description">Bugün: %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Təqvim daxiletmə rejiminə keçin</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode_tooltip">Təqvimə keçin</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Təqvim görünüşünə dəyişin</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Mətn daxiletmə rejiminə keçin</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode_tooltip">Mətn daxiletməsinə keçin</string>
+    <string name="mtrl_picker_toggle_to_year_selection">İl görünüşünə dəyişin</string>
+    <string name="mtrl_timepicker_cancel">Ləğv edin</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="music_player_short">Musiqi Çalar</string>
+    <string name="name">Ad</string>
+    <string name="name_taken">Eyni adda fayl və ya qovluq artıq mövcuddur</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Naviqasiya menyusu"</string>
+    <string name="never">Heç vaxt</string>
+    <string name="next">Sonrakı</string>
+    <string name="no">Xeyr</string>
+    <string name="no_app_found">Etibarlı tətbiq tapılmadı</string>
+    <string name="no_audio_permissions">Səs icazəsi tələb olunur</string>
+    <string name="no_camera_permissions">Kamera icazəsi tələb olunur</string>
+    <string name="no_contacts_permission">Kontakt icazəsi tələb olunur</string>
+    <string name="no_entries_for_exporting">Çıxarış üçün heçbir giriş tapılmadı</string>
+    <string name="no_files_selected">Fayl seçilməyib</string>
+    <string name="no_fingerprints_registered">Qeydiyyata alınmış heçbir barmaq izi yoxdur, xahiş olunur cihazınızın Parametrlərindən əlavə edəsiniz</string>
+    <string name="no_items_found">Heçnə tapılmadı.</string>
+    <string name="no_phone_number_found">Heçbir telefon nömrəsi tapılmadı</string>
+    <string name="no_reminder">Xatırladıcı yoxdur</string>
+    <string name="no_sound">Səs yoxdur</string>
+    <string name="no_storage_permissions">Yaddaş icazəsi tələb olunur</string>
+    <string name="none">Heçnə</string>
+    <string msgid="6610465462668679431" name="not_selected">"Seçilməyib"</string>
+    <string name="notes">Qeydlər</string>
+    <string name="notes_short">Qeydlər</string>
+    <string name="november">Noyabr</string>
+    <string name="number">Nömrə</string>
+    <string name="october">Oktyabr</string>
+    <string name="ok">Oldu</string>
+    <string name="on_contact_click">Kontakta toxunduqda</string>
+    <string name="open_playlist">Albomu aç</string>
+    <string name="open_with">Bununla aç</string>
+    <string name="out_of_memory_error">Yaddaş doludur xətası</string>
+    <string name="overwrite">Üzərinə yaz</string>
+    <string name="pager">Zəng cihazı</string>
+    <string name="password_protect_hidden_items">Şifrə gizlənmiş tətbiqin görünürlüyünü qoruyur</string>
+    <string name="password_protect_whole_app">Şifrə bütün tətbiqi qoruyur</string>
+    <string name="password_toggle_content_description">Parolu göstərin</string>
+    <string name="path">Yol</string>
+    <string name="pattern">Model</string>
+    <string name="phone_storage">Telefon yaddaşı</string>
+    <string name="phone_storage_hidden">Telefon yaddaşı (digər tətbiqlərə görünmür)</string>
+    <string name="place_finger">Xahiş olunur barmağınızı barmaq izi sensoru üzərinə yerləşdirin</string>
+    <string name="playlist_empty">Oynatma siyahısı boşdur</string>
+    <string name="playlist_name_exists">Eyni adda albom artıq mövcuddur</string>
+    <string name="playlists">Oynatma siyahıları</string>
+    <string name="playpause">Oynat / Dayan</string>
+    <string name="please_enter_pin">Xahiş olunur PIN\'i daxil edin</string>
+    <string name="please_select_destination">Xahiş olunur hədəf seçin</string>
+    <string name="prevent_phone_from_sleeping">Tətbiq aktiv halda olduqda telefonun yuxuya getməsinin qarşısını al</string>
+    <string name="previous">Əvvəlki</string>
+    <string name="primary_color">Birinci rəng</string>
+    <string name="proceed_with_deletion">Silmə prosesini təsdiqləyirsiniz?</string>
+    <string name="properties">Xüsusiyyətlər</string>
+    <string name="protection_setup_successfully">Şifrə təyini uğurludur. Əgər şifrəni unutsanız, tətbiqi yenidən yükləyin.</string>
+    <string name="purchase">Ödəniş Et</string>
+    <string name="purchase_thank_you"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Lütfən bağış edin <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Bu funksiyanı açdığınız və təkmilləşdirməni dəstəklədiyiniz üçün Sadə Təşəkkür</a>. Çox Sağolun!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string msgid="5941395253238309765" name="range_end">"Sıranın sonu"</string>
+    <string msgid="7097486360902471446" name="range_start">"Sıranın başlanğıcı"</string>
+    <string name="recycle_bin">Zibil Qutusu</string>
+    <string name="recycle_bin_cleaning_interval">Zibil qutusu təmizlik intervalı</string>
+    <string name="recycle_bin_emptied">Zibil qutusu uğurla boşaldıldı</string>
+    <string name="recycle_bin_empty">Zibil qutusu boşdur</string>
+    <string name="redo">Təkrar et</string>
+    <string name="reminder_triggers_in">Xatırladıcının işləməsinə qalan vaxt:\n%s</string>
+    <string name="reminder_warning">Xahiş olunur xatırladıcılara istinad etməzdən əvvəl işləyib işləmədiyini yoxlayın. Güc qoruma parametrləri onların işləməsində problem yarada bilər.</string>
+    <string name="remove">Sil</string>
+    <string name="remove_all_description">Remove all folders from the list of excluded? This will not delete the folders.</string>
+    <string name="remove_current_song">Hazırki mahnını albomdan sil</string>
+    <string name="remove_from_favorites">Sevimlilərdən sil</string>
+    <string name="remove_from_playlist">Albomu sil</string>
+    <string name="remove_from_playlist_description">Bu yalnız \"%s\" adlı albomdakı faylları siləcək, həqiqi fayllar silinməyəcək.</string>
+    <string name="remove_playlist">Albomu sil</string>
+    <string name="remove_playlist_description">Bu yalnız seçilmiş albomları siləcək, həqiqi faylları yox.</string>
+    <string name="remove_playlist_description_placeholder">Bu yalnız \"%s\" adlı albomu siləcək, həqiqi faylları yox.</string>
+    <string name="rename">Yenidən adlandır</string>
+    <string name="rename_file">Faylı yenidən adlandır</string>
+    <string name="rename_file_error">Faylı adlandırmaq olmur</string>
+    <string name="rename_folder">Qovluğu yenidən adlandır</string>
+    <string name="rename_folder_empty">Qovluq adı boş ola bilməz</string>
+    <string name="rename_folder_error">Qovluğu adlandırmaq olmur</string>
+    <string name="rename_folder_exists">Bu adda qovluq artıq mövcuddur</string>
+    <string name="rename_folder_ok">Qovluq uğurla adlandırıldı</string>
+    <string name="rename_folder_root">Yaddaşın root qovluğunu adlandırmaq olmur</string>
+    <string name="rename_playlist">Albomu yenidən adlandır</string>
+    <string name="rename_song">Yenidən adlandır</string>
+    <string name="rename_song_empty">Xahiş olunur bütün yerləri doldurun</string>
+    <string name="rename_song_error">Yenidən adlandırarkən xəta baş verdi</string>
+    <string name="renaming_folder">Qovluq adlandırma</string>
+    <string name="repeat_pattern">Modeli təkrarlayın</string>
+    <string name="repeat_pin">PIN\'i təkrarlayın</string>
+    <string name="repeat_playlist">Repeat playlist</string>
+    <string name="repeat_song">Hazırki musiqini təkrarla</string>
+    <string name="request_the_required_permissions">Lazım olan icazələri istə</string>
+    <string name="resolution">Görüntü imkanı</string>
+    <string name="restore_all_files">Bütün faylları geri qaytar</string>
+    <string name="restore_defaults">Standarta qaytar</string>
+    <string name="restore_selected_files">Bu faylları geri qaytar</string>
+    <string name="restore_this_file">Bu faylı geri qaytar</string>
+    <string name="saturday">Şənbə</string>
+    <string name="saturday_letter">Ş</string>
+    <string name="saturday_short">Şnb</string>
+    <string name="save">Saxla</string>
+    <string name="save_as">Saxla</string>
+    <string name="save_before_closing">Yadda saxlamadığınız dəyişikliklər var. Çıxmazdan əvvəl saxlanılsın?</string>
+    <string name="saving">Saxlanılır…</string>
+    <string name="saving_label">Saxlama</string>
+    <string msgid="5659570757430909869" name="screen_lock_prompt_message">"Davam etmək üçün ekran kilidinizi daxil edin"</string>
+    <string name="scrolling">Sürüşdürmə</string>
+    <string name="sd_card">SD Kart</string>
+    <string name="sd_card_usb_same">SD kart və USB cihaz yolu eyni ola bilməz</string>
+    <string name="search">Axtar</string>
+    <string name="search_groups">Qrupları axtar</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Axtarın"</string>
+    <string name="searchview_clear_text_content_description">Mətni təmizləyin</string>
+    <string name="searchview_navigation_content_description">Geri</string>
+    <string name="seconds_raw">saniyələr</string>
+    <string name="security">Qoruma</string>
+    <string name="select_all">Hamsını seç</string>
+    <string name="select_destination">Hədəf seç</string>
+    <string name="select_file">Fayl seç</string>
+    <string name="select_folder">Qovluq seç</string>
+    <string name="select_storage">Yaddaş seç</string>
+    <string msgid="6043586758067023" name="selected">"Seçilib"</string>
+    <string name="september">Sentyabr</string>
+    <string name="set_as">Təyin et</string>
+    <string name="settings">Parametrlər</string>
+    <string name="share">Paylaş</string>
+    <string name="share_text">Ey! gəl sən də %2$s\'də %1$s\'ə nəzər yetir!</string>
+    <string name="share_via">Paylaş</string>
+    <string name="shared">Paylanmış</string>
+    <string name="show_album_cover">Əsas ekranda albom çərçivəsini göstər</string>
+    <string name="show_call_confirmation_dialog">Zəngə başlamazdan əvvəl zəng təsdiq pəncərəsi göstər</string>
+    <string name="show_filename">Fayl adını mahnı başlığı kimi göstər</string>
+    <string name="show_hidden_items">Gizli faylları göstər</string>
+    <string name="show_info_bubble">Sürüşdürmə çubuğu ilə hərəkət zamanı məlumat ekranını göstər</string>
+    <string name="shuffle_disabled">Qarışdırma deaktivdir</string>
+    <string name="shuffle_enabled">Qarışdırma aktivdir</string>
+    <string name="side_sheet_accessibility_pane_title">Yan Vərəq</string>
+    <string name="size">Ölçü</string>
+    <string name="skip">Keç</string>
+    <string name="skip_delete_confirmation">Silmə təsdiq dialoqunu göstərmə</string>
+    <string name="small">Kiçik</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Xəbərdarlıq"</string>
+    <string name="snooze">Yuxu</string>
+    <string name="snooze_time">Yuxu intervalı</string>
+    <string name="solarized">Közərmiş</string>
+    <string name="song_title">Musiqi başlığı</string>
+    <string name="sort_by">Sırala</string>
+    <string name="source">Kök</string>
+    <string name="source_and_destination_same">Kök və hədəf eyni ola bilməz</string>
+    <string name="source_file_doesnt_exist">Kök faylı %s yoxdur</string>
+    <string name="start_name_with_surname">Ada soyaddan başla</string>
+    <string name="startup">Başlanğıc</string>
+    <string msgid="4139871816613051306" name="state_empty">"Boş"</string>
+    <string msgid="5834637030682409883" name="state_off">"Deaktiv"</string>
+    <string msgid="1490883874751719580" name="state_on">"Aktiv"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="stop_showing_hidden">Gizlənmiş mediyanı göstərmə</string>
+    <string name="subsampling_title">Subsampling Scale Image View (yaxınlaşdırılan şəkillər)</string>
+    <string name="sunday">Bazar</string>
+    <string name="sunday_first">Həftəyə Bazar Ertəsindən başla</string>
+    <string name="sunday_letter">B</string>
+    <string name="sunday_short">Bzr</string>
+    <string name="surname">Soyad</string>
+    <string msgid="2561197295334830845" name="switch_role">"Dəyişdirin"</string>
+    <string name="system_sounds">Sistem səsləri</string>
+    <string msgid="1672349317127674378" name="tab">"Tab"</string>
+    <string name="take_photo">Şəkil çək</string>
+    <string msgid="5946805113151406391" name="template_percent">"<ns2:g id="PERCENTAGE">%1$d</ns2:g> faiz."</string>
+    <string name="temporarily_show_hidden">Gizlənmişi müvəqqəti göstər</string>
+    <string name="text">Mətn</string>
+    <string name="text_color">Yazı rəngi</string>
+    <string name="thank_you_short">Təşəkkürlər</string>
+    <string name="theme">Mövzu</string>
+    <string name="third_party_licences">Üçüncü partiya lisenziyaları</string>
+    <string name="thursday">Cümə Axşamı</string>
+    <string name="thursday_letter">C.A</string>
+    <string name="thursday_short">Cü.A</string>
+    <string name="title">Başlıq</string>
+    <string name="title_is_not_available">Əgər başlıq yoxdursa</string>
+    <string name="today">Bugün</string>
+    <string name="tomorrow">Sabah</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"alət izahı"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"alət izahını göstərin"</string>
+    <string name="tuesday">Çərşənbə Axşamı</string>
+    <string name="tuesday_letter">Ç.A</string>
+    <string name="tuesday_short">Çrş.A</string>
+    <string name="type_2_characters">Axtarışa başlamaq üçün ən az 2 simvol yazın.</string>
+    <string name="undo">Geri al</string>
+    <string name="undo_changes">Dəyişiklikləri geri al</string>
+    <string name="undo_changes_confirmation">Dəyişiklikləri geri almaq istədiyinizə əminsiniz?</string>
+    <string name="unhide">Gizlətmə</string>
+    <string name="unhide_folder">Qovluğu gizlətmə</string>
+    <string name="unknown">Bilinməyən</string>
+    <string name="unknown_error_occurred">Bilinməyən xəta baş verdi</string>
+    <string name="updating">Yenilənir…</string>
+    <string name="use_24_hour_time_format">24 saat formatından istifadə et</string>
+    <string msgid="6524145989441579428" name="use_biometric_label">"Biometrik məlumatlardan istifadə edin"</string>
+    <string msgid="5385448280139639016" name="use_biometric_or_screen_lock_label">"Biometrik məlumatlardan və ya ekran kilidindən istifadə edin"</string>
+    <string name="use_english_language">İngilis dilində işlət</string>
+    <string msgid="6533512708069459542" name="use_face_label">"Üzdən istifadə edin"</string>
+    <string msgid="2116180187159450292" name="use_face_or_screen_lock_label">"Üz və ya ekran kilidindən istifadə edin"</string>
+    <string msgid="6961788485681412417" name="use_fingerprint_label">"Barmaq izindən istifadə edin"</string>
+    <string msgid="7577690399303139443" name="use_fingerprint_or_screen_lock_label">"Barmaq izi və ya ekran kilidindən istifadə edin"</string>
+    <string name="use_for_this_folder">Yalnız bu qovluq üçün işlət</string>
+    <string name="use_same_snooze">Həmişə eyni yuxu intervalından istifadə et</string>
+    <string msgid="5459869335976243512" name="use_screen_lock_label">"Ekran kilidi istifadə edin"</string>
+    <string name="value_copied_to_clipboard">Miqdar panelə kopyalandı</string>
+    <string name="value_copied_to_clipboard_show">Miqdar panelə kopyalandı:\n%s</string>
+    <string name="vibrate_on_button_press">Düyməyə toxunduqda titrə</string>
+    <string name="view_contact">Kontakt detallarına bax</string>
+    <string name="visibility">Görünürlük</string>
+    <string name="website_label">Kök koda keçiş üçün</string>
+    <string name="wednesday">Çərşənbə</string>
+    <string name="wednesday_letter">Ç</string>
+    <string name="wednesday_short">Çrş</string>
+    <string name="whats_new">Yeni nə var</string>
+    <string name="whats_new_disclaimer">* burada yalnız böyük təzələmələr sıralanıb, həmişə əlavə yeniliklər də olur</string>
+    <string name="widgets">Widgetlər</string>
+    <string name="work">İş</string>
+    <string name="work_fax">İş Faksı</string>
+    <string name="wrong_pattern">Yanlış model</string>
+    <string name="wrong_pin">PIN yanlışdır</string>
+    <string name="wrong_root_selected">Seçilən qovluq yanlışdır, xahiş olunur SD kartın root qovluğunu seçin</string>
+    <string name="wrong_root_selected_usb">Yanlış qovluq seçilib, xahiş olunur USB cihazın root qovluğunu seçin</string>
+    <string name="yes">Bəli</string>
+    <string name="yesterday">Dünən</string>
+    <string name="your_sounds">Sizin səsləriniz</string>
+</resources>

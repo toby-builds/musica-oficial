@@ -1,0 +1,218 @@
+[
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/widget.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/widget.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/activity_queue.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/activity_queue.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_escuchar.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_escuchar.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_folder.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_folder.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_select_playlist.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_select_playlist.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_busqueda_reciente.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_busqueda_reciente.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/activity_main.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/activity_main.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/activity_settings.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_track.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_track.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_track_queue.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_track_queue.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/widget_config.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/widget_config.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_remove_playlist.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_remove_playlist.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_novedades_header.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_novedades_header.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_tracks.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_tracks.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_playlist.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_playlist.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_album_header.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_album_header.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_folders.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_folders.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_sleep_timer_sheet.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_sleep_timer_sheet.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/small_widget.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/small_widget.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/activity_tracks.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/activity_tracks.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_new_playlist.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_new_playlist.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_buscar.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_buscar.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_genres.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_genres.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_album.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_album.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_track_grid.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_track_grid.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_biblioteca.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_biblioteca.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_novedades_shelf.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_novedades_shelf.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/view_current_track_bar.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/view_current_track_bar.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_artists.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_artists.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/widget_controls.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/widget_controls.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_genre.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_genre.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/activity_albums.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/activity_albums.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/activity_equalizer.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/activity_equalizer.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_novedades_album.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_novedades_album.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_transparent.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_transparent.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_excluded_folder.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_excluded_folder.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/small_radio_button.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/small_radio_button.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_manage_visible_tabs.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_manage_visible_tabs.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_escuchar.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_escuchar.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_change_sorting.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_change_sorting.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/activity_excluded_folders.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/activity_excluded_folders.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_buscar_album.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_buscar_album.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_custom_sleep_timer_picker.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_custom_sleep_timer_picker.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_section.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_section.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_playback_speed.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_playback_speed.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_playlists.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_playlists.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_novedades.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_novedades.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/activity_track.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/activity_track.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/fragment_albums.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/fragment_albums.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/equalizer_band.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/equalizer_band.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_select_playlist.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_select_playlist.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_export_playlist.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_export_playlist.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/item_artist.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/item_artist.xml"
+    },
+    {
+        "merged": "org.fossify.musicplayer.app-mergeFossDebugResources-72:/layout/dialog_rename_song.xml",
+        "source": "org.fossify.musicplayer.app-main-77:/layout/dialog_rename_song.xml"
+    }
+]

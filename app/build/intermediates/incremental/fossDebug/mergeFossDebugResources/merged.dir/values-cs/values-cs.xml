@@ -1,0 +1,1457 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools" xmlns:ns2="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="albums_plural">
+        <item quantity="one">%d Album</item>
+        <item quantity="few">%d Alba</item>
+        <item quantity="other">%d Alb</item>
+    </plurals>
+    <plurals name="by_days">
+        <item quantity="one">%d den</item>
+        <item quantity="few">%d dny</item>
+        <item quantity="many">%d dnů</item>
+        <item quantity="other">%d dnů</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="one">%d hodinu</item>
+        <item quantity="few">%d hodiny</item>
+        <item quantity="many">%d hodin</item>
+        <item quantity="other">%d hodin</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="one">%d minutu</item>
+        <item quantity="few">%d minuty</item>
+        <item quantity="many">%d minut</item>
+        <item quantity="other">%d minut</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="one">%d měsíc</item>
+        <item quantity="few">%d měsíce</item>
+        <item quantity="many">%d měsíců</item>
+        <item quantity="other">%d měsíců</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="one">%d sekundu</item>
+        <item quantity="few">%d sekundy</item>
+        <item quantity="many">%d sekund</item>
+        <item quantity="other">%d sekund</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="one">%d týden</item>
+        <item quantity="few">%d týdny</item>
+        <item quantity="many">%d týdnů</item>
+        <item quantity="other">%d týdnů</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="one">%d rok</item>
+        <item quantity="few">%d roky</item>
+        <item quantity="many">%d let</item>
+        <item quantity="other">%d let</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="one">%d sloupec</item>
+        <item quantity="few">%d sloupce</item>
+        <item quantity="many">%d sloupců</item>
+        <item quantity="other">%d sloupců</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d den</item>
+        <item quantity="few">%d dny</item>
+        <item quantity="many">%d dní</item>
+        <item quantity="other">%d dní</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="one">%d den před</item>
+        <item quantity="few">%d dny před</item>
+        <item quantity="many">%d dnů před</item>
+        <item quantity="other">%d dnů před</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="few">%d kontakty</item>
+        <item quantity="many">%d kontaktů</item>
+        <item quantity="other">%d kontaktů</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="one">%d položku</item>
+        <item quantity="few">%d položky</item>
+        <item quantity="many">%d položek</item>
+        <item quantity="other">%d položek</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="one">UPOZORNĚNÍ: Chystáte se smazat %d složku</item>
+        <item quantity="few">UPOZORNĚNÍ: Chystáte se smazat %d složky</item>
+        <item quantity="many">UPOZORNĚNÍ: Chystáte se smazat %d složek</item>
+        <item quantity="other">UPOZORNĚNÍ: Chystáte se smazat %d složek</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="one">Odstraňuje se %d položka</item>
+        <item quantity="few">Odstraňují se %d položky</item>
+        <item quantity="many">Odstraňuje se %d položek</item>
+        <item quantity="other">Odstraňuje se %d položek</item>
+    </plurals>
+    <plurals name="files_saved">
+        <item quantity="one">Soubor úspěšně uložen</item>
+        <item quantity="few">Soubory úspěšně uloženy</item>
+        <item quantity="many">Soubory úspěšně uloženy</item>
+        <item quantity="other">Soubory úspěšně uloženy</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d hodina</item>
+        <item quantity="few">%d hodiny</item>
+        <item quantity="many">%d hodin</item>
+        <item quantity="other">%d hodin</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="one">%d hodinu před</item>
+        <item quantity="few">%d hodiny před</item>
+        <item quantity="many">%d hodin před</item>
+        <item quantity="other">%d hodin před</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="one">%d den</item>
+        <item quantity="few">%d dny</item>
+        <item quantity="many">%d dní</item>
+        <item quantity="other">%d dní</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="one">%d hodinu</item>
+        <item quantity="few">%d hodiny</item>
+        <item quantity="many">%d hodin</item>
+        <item quantity="other">%d hodin</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="one">%d minutu</item>
+        <item quantity="few">%d minuty</item>
+        <item quantity="many">%d minut</item>
+        <item quantity="other">%d minut</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="one">%d měsíc</item>
+        <item quantity="few">%d měsíce</item>
+        <item quantity="many">%d měsíců</item>
+        <item quantity="other">%d měsíců</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="one">%d sekundu</item>
+        <item quantity="few">%d sekundy</item>
+        <item quantity="many">%d sekund</item>
+        <item quantity="other">%d sekund</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="one">%d týden</item>
+        <item quantity="few">%d týdny</item>
+        <item quantity="many">%d týdnů</item>
+        <item quantity="other">%d týdnů</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="one">%d rok</item>
+        <item quantity="few">%d roky</item>
+        <item quantity="many">%d let</item>
+        <item quantity="other">%d let</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%d položka</item>
+        <item quantity="few">%d položky</item>
+        <item quantity="many">%d položek</item>
+        <item quantity="other">%d položek</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minuta</item>
+        <item quantity="few">%d minuty</item>
+        <item quantity="many">%d minut</item>
+        <item quantity="other">%d minut</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="one">%d minutu před</item>
+        <item quantity="few">%d minuty před</item>
+        <item quantity="many">%d minut před</item>
+        <item quantity="other">%d minut před</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="one">%d měsíc</item>
+        <item quantity="few">%d měsíce</item>
+        <item quantity="many">%d měsíců</item>
+        <item quantity="other">%d měsíců</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="one">%d měsíc před</item>
+        <item quantity="few">%d měsíce před</item>
+        <item quantity="many">%d měsíců před</item>
+        <item quantity="other">%d měsíců před</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="one">Přesouvání %d položky do koše</item>
+        <item quantity="few">Přesouvání %d položek do koše</item>
+        <item quantity="many">Přesouvání %d položek do koše</item>
+        <item quantity="other">Přesouvání %d položek do koše</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d nové oznámení</item>
+    <item quantity="few">%d nová oznámení</item>
+    <item quantity="many">%d nového oznámení</item>
+    <item quantity="other">%d nových oznámení</item>
+  </plurals>
+    <plurals name="row_counts">
+        <item quantity="one">%d řádek</item>
+        <item quantity="few">%d řádky</item>
+        <item quantity="many">%d řádků</item>
+        <item quantity="other">%d řádků</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="one">%d sekunda</item>
+        <item quantity="few">%d sekundy</item>
+        <item quantity="many">%d sekund</item>
+        <item quantity="other">%d sekund</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="one">%d sekundu před</item>
+        <item quantity="few">%d sekundy před</item>
+        <item quantity="many">%d sekund před</item>
+        <item quantity="other">%d sekund před</item>
+    </plurals>
+    <plurals name="tracks_plural">
+        <item quantity="one">%d Skladba</item>
+        <item quantity="few">%d Skladby</item>
+        <item quantity="other">%d Skladeb</item>
+    </plurals>
+    <plurals name="trial_expires_days">
+        <item quantity="one">Vaše zkušební doba vyprší za %d den.</item>
+        <item quantity="few">Vaše zkušební doba vyprší za %d dny.</item>
+        <item quantity="many">Vaše zkušební doba vyprší za %d dnů.</item>
+        <item quantity="other">Vaše zkušební doba vyprší za %d dnů.</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="one">%d týden</item>
+        <item quantity="few">%d týdny</item>
+        <item quantity="many">%d týdnů</item>
+        <item quantity="other">%d týdnů</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="one">%d týden před</item>
+        <item quantity="few">%d týdny před</item>
+        <item quantity="many">%d týdnů před</item>
+        <item quantity="other">%d týdnů před</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="one">%d rok</item>
+        <item quantity="few">%d roky</item>
+        <item quantity="many">%d let</item>
+        <item quantity="other">%d let</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="one">%d rok před</item>
+        <item quantity="few">%d roky před</item>
+        <item quantity="many">%d let před</item>
+        <item quantity="other">%d let před</item>
+    </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Přejít na plochu"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Přejít nahoru"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Další možnosti"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Hotovo"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Zobrazit vše"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Vybrat aplikaci"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"VYP"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"ZAP"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"delete"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"enter"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Fn+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"mezerník"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Menu+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Vyhledat…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Smazat dotaz"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Dotaz pro vyhledávání"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Hledat"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Odeslat dotaz"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Hlasové vyhledávání"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Sdílet s"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Sdílet s aplikací <ns2:g id="APPLICATION_NAME">%s</ns2:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Sbalit"</string>
+    <string name="about">O aplikaci</string>
+    <string name="about_footer">Vyrobeno s ❤️ na Slovensku</string>
+    <string name="accent_color_black_and_white">Akcentovaná barva černobílého motivu</string>
+    <string name="accent_color_white">Akcentovaná barva bílého motivu</string>
+    <string name="access_storage_prompt">Prosím, poskytněte aplikaci přístup ke všem vašim souborům. Bez toho nemusí fungovat dobře.</string>
+    <string name="add_a_blocked_number">Přidat blokované číslo</string>
+    <string name="add_blocked_number_helper_text">Zadáním čísla nebo vzoru (např. *12345*, +1*8888) zablokujete všechny hovory a zprávy z čísel odpovídajících vzoru.</string>
+    <string name="add_contact">Přidat kontakt</string>
+    <string name="add_favorites">Přidat oblíbené</string>
+    <string name="add_file_to_playlist">Přidat soubor do seznamu skladeb</string>
+    <string name="add_fingerprint">Přidat otisk prstu</string>
+    <string name="add_folder_to_playlist">Přidat složku do seznamu skladeb</string>
+    <string name="add_new_sound">Přidat nový zvuk</string>
+    <string name="add_number_to_contact">Přidat číslo kontaktu</string>
+    <string name="add_password">Přidat heslo</string>
+    <string name="add_to_existing_contact">Přidat k existujícímu kontaktu</string>
+    <string name="add_to_favorites">Přidat do oblíbených</string>
+    <string name="add_to_playlist">Přidat do seznamu skladeb</string>
+    <string name="add_to_queue">Přidat do fronty</string>
+    <string name="additional_info">Dodatečné informace</string>
+    <string name="alarm">Budík</string>
+    <string name="alarm_goes_off_in">Zbývající čas do zvonění budíku:\n%s</string>
+    <string name="alarm_warning">Před spoléháním se na budík se prosím ujistěte, že funguje správně. Některá systémová omezení spojená se zvýšením výdrže baterie mohou způsobovat problémy.</string>
+    <string name="album">Album</string>
+    <string name="album_count">Počet alb</string>
+    <string name="albums">Alba</string>
+    <string name="all_fossify_apps">Všechny aplikace Fossify</string>
+    <string name="all_songs">Všechny skladby</string>
+    <string name="all_songs_cannot_be_deleted">Seznam skladeb „Všechny skladby“ nemůže být smazán</string>
+    <string name="all_tracks">Všechny skladby</string>
+    <string name="allow_access_more_media">Povolit přístup k dalším médiím</string>
+    <string name="allow_alarm_scheduled_messages">Musíte aplikaci povolit přístup k interním upozorněním, jinak nemůže odesílat naplánované zprávy.</string>
+    <string name="allow_alarm_sleep_timer">Musíte aplikaci povolit přístup k interním budíkům, jinak nemůže vypnout aplikaci po časovači spánku.</string>
+    <string name="allow_full_screen_notifications_incoming_calls">Musíte aplikaci povolit zobrazování oznámení na celou obrazovku, jinak můžete zmeškat některé příchozí hovory.</string>
+    <string name="allow_full_screen_notifications_reminders">Musíte aplikaci povolit zobrazování oznámení na celou obrazovku, jinak vám mohou uniknout některá připomenutí.</string>
+    <string name="allow_location_permission">Musíte aplikaci povolit přístup k vaší poloze, jinak ji nemůže zjistit.</string>
+    <string name="allow_notifications_files">Musíte aplikaci povolit zobrazování upozornění, jinak nemůže zobrazovat ukazatel průběhu.</string>
+    <string name="allow_notifications_incoming_calls">Musíte aplikaci povolit zobrazování upozornění, jinak nemůže zobrazovat příchozí hovory.</string>
+    <string name="allow_notifications_incoming_messages">Musíte aplikaci povolit zobrazování upozornění, jinak nemůže zobrazovat příchozí zprávy.</string>
+    <string name="allow_notifications_music_player">Musíte aplikaci povolit zobrazování upozornění, jinak nemůže přehrávat hudbu.</string>
+    <string name="allow_notifications_reminders">Musíte aplikaci povolit zobrazování upozornění, jinak nemůže zobrazovat připomenutí.</string>
+    <string name="allow_notifications_voice_recorder">Musíte aplikaci povolit zobrazování upozornění, jinak nemůže nahrávat zvuk.</string>
+    <string name="altitude">Nadmořská výška</string>
+    <string name="always">Vždy</string>
+    <string name="an_error_occurred">Vyskytla se chyba: %s</string>
+    <string name="android_lame_title">AndroidLame (mp3 kodér)</string>
+    <string name="anniversary">Výročí</string>
+    <string name="apng_title">APNG Android (podpora animovaného WebP)</string>
+    <string name="app_corrupt">Aplikace je poškozená</string>
+    <string name="app_font">Písmo aplikace</string>
+    <string name="app_icon_color">Barva ikony aplikace</string>
+    <string name="app_icon_color_warning">Upozornění: Některé launchery nemusejí správně zvládnout přizpůsobení ikon aplikací. Pokud ikona zmizí, zkuste aplikaci spustit přes Google Play nebo widget, pokud je dostupný. Po spuštění obnovte výchozí zelenou barvu ikony #106D1F. V extrémních případech může být nutné aplikaci znovu nainstalovat.</string>
+    <string name="app_launcher_name">Toby Music</string>
+    <string name="app_launcher_short">Spouštěč aplikací</string>
+    <string name="app_on_sd_card">Zdá se, že máte aplikaci nainstalovanou na SD kartě, widgety proto nebudou dostupné. Neuvidíte je ani v seznamu dostupných widgetů. Jedná se o systémové omezení. Proto, pokud chcete widgety používat, musíte aplikaci přesunout zpět do interního úložiště.</string>
+    <string name="app_version">Verze aplikace: %s</string>
+    <string name="append">Ponechat s „_1“</string>
+    <string name="append_filenames">Přidat text za názvy souborů</string>
+    <string name="apply_to_all">Použít pro všechny</string>
+    <string name="apply_to_all_apps">Použít motiv na všechny aplikace Fossify</string>
+    <string name="april">duben</string>
+    <string name="april_short">dub</string>
+    <string name="are_you_sure_delete">Opravdu chcete smazat tuto položku?</string>
+    <string name="are_you_sure_recycle_bin">Opravdu chcete přesunout tuto položku do koše?</string>
+    <string name="artist">Umělec</string>
+    <string name="artist_name">Jméno umělce</string>
+    <string name="artists">Umělci</string>
+    <string name="ascending">Vzestupně</string>
+    <string name="at_start">Na začátku</string>
+    <string name="audio">Zvuk</string>
+    <string name="audio_record_view_title">Audio Record View (vizualizace zvuku)</string>
+    <string name="august">srpen</string>
+    <string name="august_short">srp</string>
+    <string name="authenticate">Ověřit</string>
+    <string name="authentication_blocked">Ověření je blokováno, zkuste to prosím později</string>
+    <string name="authentication_failed">Ověření selhalo</string>
+    <string name="auto_light_dark_theme">Automaticky světlý / tmavý</string>
+    <string name="auto_theme">Automaticky</string>
+    <string msgid="389117264260014992" name="autofill">"Automatické vyplňování"</string>
+    <string name="autofittextview_title">AutoFitTextView (změna velikosti textu)</string>
+    <string name="back">Zpět</string>
+    <string name="background_color">Barva pozadí</string>
+    <string name="backups">Zálohy</string>
+    <string name="badge_deprecated">(zastaralé)</string>
+    <string name="before_asking_question">Před položením otázky si prosím prvně přečtěte</string>
+    <string name="before_asking_question_read_faq">Před položením otázky se prosím podívejte do nastavení aplikace a přečtěte si často kladené otázky. Možná v nich naleznete svou odpověď.</string>
+    <string msgid="2102429900219199821" name="biometric_or_screen_lock_prompt_message">"Pokračujte ověřením pomocí biometrických údajů nebo zámku obrazovky"</string>
+    <string msgid="1160635338192065472" name="biometric_prompt_message">"Pokračujte biometrickým ověřením"</string>
+    <string name="biometrics">Biometrie</string>
+    <string name="birthday">Narozeniny</string>
+    <string name="black_white">Černobílý</string>
+    <string name="block_confirmation">Opravdu chcete zablokovat „%s“?</string>
+    <string name="block_contact">Zablokovat kontakt</string>
+    <string name="block_contact_fail">Kontakt se nepodařilo zablokovat</string>
+    <string name="block_contact_success">Kontakt zablokován</string>
+    <string name="block_hidden_calls">Blokovat volání ze skrytých čísel</string>
+    <string name="block_hidden_messages">Blokovat zprávy ze skrytých čísel</string>
+    <string name="block_number">Blokovat číslo</string>
+    <string name="block_numbers">Blokovat čísla</string>
+    <string name="block_unknown_calls">Blokovat hovory z čísel, která nejsou v kontaktech</string>
+    <string name="block_unknown_messages">Blokovat zprávy z čísel, která nejsou v kontaktech</string>
+    <string name="blocked_numbers">Blokovaná čísla</string>
+    <string name="bottom_navigation_bar_color">Barva spodní navigační lišty</string>
+    <string name="bottomsheet_action_collapse">Sbalit</string>
+    <string name="bottomsheet_action_collapse_description">Sbalit spodní panel</string>
+    <string name="bottomsheet_action_expand">Rozbalit</string>
+    <string name="bottomsheet_action_expand_description">Rozbalit spodní panel</string>
+    <string name="bottomsheet_action_expand_halfway">Rozbalit napůl</string>
+    <string name="bottomsheet_action_half_expand_description">Rozbalit spodní panel na polovinu</string>
+    <string name="bottomsheet_drag_handle_content_description">Úchyt pro přetažení</string>
+    <string name="bottomsheet_state_collapsed">Sbaleno</string>
+    <string name="bottomsheet_state_expanded">Rozbaleno</string>
+    <string name="bottomsheet_state_half_expanded">Rozbaleno na polovinu</string>
+    <string name="calculator_short">Kalkulačka</string>
+    <string name="calendar_short">Kalendář</string>
+    <string name="call">Zavolat</string>
+    <string name="call_contact">Zavolat kontakt</string>
+    <string name="call_from_sim_1">Volání ze SIM 1</string>
+    <string name="call_from_sim_2">Volání ze SIM 2</string>
+    <string name="call_history_tab">Historie volání</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Přijmout"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Video"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Odmítnout"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Zavěsit"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Příchozí hovor"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Probíhající hovor"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Prověřování příchozího hovoru"</string>
+    <string name="call_person">Zavolat %s</string>
+    <string name="camera">Fotoaparát</string>
+    <string name="camera_short">Fotoaparát</string>
+    <string name="cancel">Zrušit</string>
+    <string name="cannot_be_undone">Tuto akci nelze vrátit zpět.</string>
+    <string name="cannot_hide_files">Počínaje Androidem 11 už není možné skrýt takové soubory a složky</string>
+    <string name="cannot_rename_folder">Nelze přejmenovat tuto složku</string>
+    <string name="change_color">Změnit barvu</string>
+    <string name="change_cover_image">Změnit obrázek složky</string>
+    <string name="change_date_and_time_format">Změnit formát data a času</string>
+    <string name="change_filter">Změnit filtr</string>
+    <string name="change_order">Změnit pořadí</string>
+    <string name="change_view_type">Změnit typ zobrazení</string>
+    <string name="changing_color_description">Změna barvy změní motiv na Vlastní</string>
+    <string name="character_counter_content_description">Zadané znaky: %1$d z %2$d</string>
+    <string name="character_counter_overflowed_content_description">Byl překročen povolený počet znaků (%1$d z %2$d)</string>
+    <string name="choose_contact">Vyberte kontakt</string>
+    <string name="choose_file">Vybrat soubor</string>
+    <string name="choose_photo">Vybrat fotku</string>
+    <string name="choose_video">Vybrat video</string>
+    <string name="clear_cache">Vyčistit mezipaměť</string>
+    <string name="clear_text_end_icon_content_description">Vymazat text</string>
+    <string name="click_select_destination">Klikněte zde pro volbu cílové složky</string>
+    <string name="clock_short">Hodiny</string>
+    <string name="close">Zavřít</string>
+    <string msgid="406453423630273620" name="close_drawer">"Zavřít navigační panel"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Zavřít sešit"</string>
+    <string name="color_customization">Vzhled a dojem</string>
+    <string name="column_count">Počet sloupců</string>
+    <string name="commonmark_title">CommonMark (parser Markdown)</string>
+    <string name="commons_csv_title">Apache Commons CSV (parser CSV)</string>
+    <string name="confirm_calling_person">Potvrďte volání %s</string>
+    <string name="confirm_create_doc_for_new_folder_text">Pro vytvoření nové složky stiskněte \'&lt;b>Uložit&lt;/b>\' na další obrazovce dole.</string>
+    <string msgid="5912733858573823945" name="confirm_device_credential_password">"Použít heslo"</string>
+    <string name="confirm_folder_access_title">Potvrďte přístup ke složce</string>
+    <string name="confirm_selection">Potvrdit výběr</string>
+    <string name="confirm_storage_access_android_text">Povolte aplikaci přístup k vybranému úložišti stisknutím „Použít tuto složku“ na další obrazovce dole.</string>
+    <string name="confirm_storage_access_android_text_specific">Povolte prosím přístup k „&lt;b>%s&lt;/b>“ stisknutím „&lt;b>Použít tuto složku&lt;/b>“ ve spodní části další obrazovky.</string>
+    <string name="confirm_storage_access_restricted_text">Z důvodu systémových omezení není tato složka dostupná.</string>
+    <string name="confirm_storage_access_restricted_text_not_found">Nepodařilo se najít systémového správce souborů.</string>
+    <string name="confirm_storage_access_restricted_text_open_system">Otevřít v systémové aplikaci</string>
+    <string name="confirm_storage_access_text">Pro poskytnutí oprávnění k zápisu na následující obrazovce zvolte kořenový adresář SD karty</string>
+    <string name="confirm_storage_access_text_sd">Pokud SD kartu nevidíte, vyzkoušejte následující</string>
+    <string name="confirm_storage_access_title">Potvrďte přístup k externímu úložišti</string>
+    <string name="confirm_usb_storage_access_text">Pro povolení přístupu prosím na následující obrazovce zvolte kořenový adresář USB zařízení</string>
+    <string name="contact_details">Detaily kontaktu</string>
+    <string name="contacts_short">Kontakty</string>
+    <string name="contacts_tab">Kontakty</string>
+    <string name="contributors">Přispěvatelé</string>
+    <string name="contributors_label"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Tento seznam obsahuje všechny, kteří významněji pomohli u jakékoli aplikace ze sady Fossify, nejen u této. Překlady jsou spravovány dobrovolníky,\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020dejte nám vědět, pokud chcete také přispět. Návod k překladu se nachází na <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">tomto webu</a>. Pokud máte nějaké dotazy, můžete nás také kontaktovat na adrese <a href="mailto:hello@fossify.org">hello@fossify.org</a>.\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Děkujeme všem přispěvatelům a dalším podporovatelům!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="copy">Kopírovat</string>
+    <string name="copy_failed">Soubory se nepodařilo zkopírovat</string>
+    <string name="copy_move">Kopírovat / Přesunout</string>
+    <string name="copy_move_failed">Vyskytla se chyba</string>
+    <string name="copy_number_to_clipboard">Zkopírovat číslo do schránky</string>
+    <string name="copy_to">Kopírovat do</string>
+    <string name="copy_to_clipboard">Zkopírovat do schránky</string>
+    <string name="copying">Kopírování…</string>
+    <string name="copying_success">Soubory byly úspěšně zkopírovány</string>
+    <string name="copying_success_one">Soubor byl úspěšně zkopírován</string>
+    <string name="copying_success_partial">Některé soubory se nepodařilo zkopírovat</string>
+    <string name="copyright">v %1$s \nCopyright © Fossify %2$d</string>
+    <string name="could_not_create_file">Nepodařilo se vytvořit soubor %s</string>
+    <string name="could_not_create_folder">Nepodařilo se vytvořit složku %s</string>
+    <string name="create_new">Vytvořit nový</string>
+    <string name="create_new_contact">Vytvořit nový kontakt</string>
+    <string name="create_new_folder">Vytvořit novou složku</string>
+    <string name="create_new_playlist">Vytvořit seznam skladeb</string>
+    <string name="create_playlist_from_folder">Vytvořit nový seznam skladeb ze složky</string>
+    <string name="create_playlist_from_queue">Vytvořit seznam skladeb z fronty</string>
+    <string name="create_playlist_label">Nový seznam skladeb vytvoříte tak, že vyberete požadované interprety, alba nebo skladby a použijete Menu -> Přidat do seznamu skladeb.</string>
+    <string name="create_shortcut">Vytvořit zkratku</string>
+    <string name="cropper_title">Android Image Cropper (ořez a otáčení obrázků)</string>
+    <string name="cryptocurrency">Kryptoměna</string>
+    <string name="custom">Vlastní</string>
+    <string name="customize_colors">Přizpůsobit vzhled</string>
+    <string name="customize_notifications">Přizpůsobit oznámení</string>
+    <string name="customize_widget_colors">Přizpůsobit barvy widgetu</string>
+    <string name="dark_red">Tmavě červený</string>
+    <string name="dark_theme">Tmavý</string>
+    <string name="date_added">Datum přidání</string>
+    <string name="date_created">Datum vytvoření</string>
+    <string name="date_taken">Datum pořízení</string>
+    <string name="date_time_pattern_info">K automatickému pojmenování souboru můžete použít následující vzory: \n \n%Y – rok \n%M – měsíc \n%D – den \n%h – hodiny \n%m – minuta \n%s – sekunda</string>
+    <string name="days_letter">%dd</string>
+    <string name="days_raw">dny</string>
+    <string name="december">prosinec</string>
+    <string name="december_short">pro</string>
+    <string name="default_color">Výchozí</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Neplatný údaj"</string>
+    <string msgid="4776854077120974966" name="default_error_msg">"Neznámá chyba"</string>
+    <string name="default_notification_channel_name">Přehrává se</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Vyskakovací okno"</string>
+    <string name="default_tab_to_open">Kartu otevřete při spuštění aplikace</string>
+    <string name="delete">Smazat</string>
+    <string name="delete_current_song">Smazat aktuální skladbu</string>
+    <string name="delete_song_warning">VAROVÁNÍ: Toto odstraní ze zařízení vybrané soubory jako takové, včetně všech seznamů skladeb.</string>
+    <string name="delete_the_files_too">Odstranit i soubory</string>
+    <string name="deleting_folder">Odstraňuje se složka „%s“</string>
+    <string name="deletion_confirmation">Opravdu chcete smazat %s?</string>
+    <string name="deletion_confirmation_short">Odstranit %s?</string>
+    <string name="descending">Sestupně</string>
+    <string name="destination">Cíl</string>
+    <string name="details">Detaily</string>
+    <string name="developer_description">Skupina jednoduchých aplikací s otevřeným zdrojovým kódem pro Android s přizpůsobitelnými widgety, bez reklam a zbytečných oprávnění.</string>
+    <string name="development">Vývoj</string>
+    <string name="device_os">Operační systém zařízení: %s</string>
+    <string name="dial_number">Vytočit číslo</string>
+    <string name="dialer_short">Telefon</string>
+    <string name="direct_children_count">Počet přímo podřízených položek</string>
+    <string name="disable_shuffle">Vypnout náhodné přehrávání</string>
+    <string name="discard">Zahodit</string>
+    <string name="disclaimer">Vyloučení odpovědnosti</string>
+    <string name="dismiss">Zavřít</string>
+    <string name="do_not_ask_again">V této relaci se již znovu neptat</string>
+    <string name="do_not_show_again">Neukazovat znovu</string>
+    <string name="donate">Podpořit</string>
+    <string name="donate_short">Líbí se vám Fossify? Podpořte vývoj naší aplikace bez reklam zakoupením aplikace &lt;a href=\"https://play.google.com/store/apps/details?id=org.fossify.thankyou\">Poděkování Fossify&lt;/a>. Zároveň s tím se vám aktivují vlastní písma a sdílené přizpůsobení napříč aplikacemi Fossify. Děkujeme za vaši podporu!</string>
+    <string name="donate_to_fossify">Přispět projektu Fossify</string>
+    <string name="donation_prompt">Pokud se vám líbí tato aplikace, zvažte podpoření vývoje Fossify.</string>
+    <string name="download">Stáhnout</string>
+    <string name="draw_short">Kreslení</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Rozbalovací nabídka"</string>
+    <string name="duration">Trvání</string>
+    <string name="during_day_at">Během dne ve %1$02d:%2$02d</string>
+    <string name="during_day_at_hh_mm">Během dne ve hh:mm</string>
+    <string name="edit">Upravit</string>
+    <string name="edit_contact">Upravit kontakt</string>
+    <string name="edit_with">Upravit v</string>
+    <string name="eight">Osm</string>
+    <string name="email">E-mail</string>
+    <string name="email_label">Zpětnou vazbu či návrhy zasílejte na</string>
+    <string name="empty_and_disable_recycle_bin">Vyprázdnit a deaktivovat koš</string>
+    <string name="empty_name">Zadejte prosím název</string>
+    <string name="empty_password">Zadejte prosím heslo</string>
+    <string name="empty_password_new">Zadejte prosím heslo</string>
+    <string name="empty_playlist">Aktuální seznam skladeb je prázdný</string>
+    <string name="empty_recycle_bin">Vyprázdnit koš</string>
+    <string name="empty_recycle_bin_confirmation">Opravdu chcete vyprázdnit koš? Soubory budou navždy ztraceny.</string>
+    <string name="enable_automatic_backups">Povolit automatické zálohování</string>
+    <string name="enable_pull_to_refresh">Povolit obnovení seznamu tažením shora</string>
+    <string name="enable_shuffle">Zapnout náhodné přehrávání</string>
+    <string name="enables_more_customization">Umožňuje větší přizpůsobení</string>
+    <string name="enter_password">Zadejte heslo</string>
+    <string name="enter_pin">Zadejte PIN</string>
+    <string name="equalizer">Ekvalizér</string>
+    <string name="error">Chyba: %s</string>
+    <string name="error_a11y_label">Chyba: neplatné</string>
+    <string name="error_icon_content_description">Chyba</string>
+    <string name="error_message_authentication_expired">Pokud chcete aplikaci použít, přihlaste se</string>
+    <string name="error_message_bad_value">Nesprávná vstupní data</string>
+    <string name="error_message_concurrent_stream_limit">Poslech je aktivován v příliš mnoha zařízeních</string>
+    <string name="error_message_content_already_playing">Tento obsah se už přehrává</string>
+    <string name="error_message_disconnected">Odpojeno od mediální aplikace</string>
+    <string name="error_message_end_of_playlist">Ve frontě není nic dalšího</string>
+    <string name="error_message_fallback">Někde se stala chyba. Zkuste to později.</string>
+    <string name="error_message_info_cancelled">Nelze dokončit. Zkuste to znovu.</string>
+    <string name="error_message_invalid_state">Tuto akci teď nelze provést</string>
+    <string name="error_message_io">Chyba vstupu/výstupu</string>
+    <string name="error_message_not_available_in_region">Tento obsah tu nelze načíst</string>
+    <string name="error_message_not_supported">Tuto akci aplikace nedokáže provést</string>
+    <string name="error_message_parental_control_restricted">Obsah je blokován</string>
+    <string name="error_message_permission_denied">Přístup byl odepřen</string>
+    <string name="error_message_premium_account_required">Je vyžadován prémiový přístup</string>
+    <string name="error_message_setup_required">Je vyžadováno nastavení</string>
+    <string name="error_message_skip_limit_reached">Další skladby nelze přeskočit</string>
+    <string name="espresso_title">Espresso (pomocník pro testování)</string>
+    <string name="evalex_title">EvalEx (vyhodnocení matematického výrazu)</string>
+    <string name="event_bus_title">Event Bus (komunikace v rámci aplikace)</string>
+    <string name="every_day">Každý den</string>
+    <string name="exclude">Vyloučit</string>
+    <string name="exclude_folder">Vyloučit složku</string>
+    <string name="exclude_folder_description">Vyloučením složky zabráníte zobrazení všech zvukových souborů v ní. Soubory ručně přidané do seznamů skladeb nebudou ovlivněny.</string>
+    <string name="excluded">(vyloučené)</string>
+    <string name="excluded_folders">Vyloučené složky</string>
+    <string name="exif">EXIF</string>
+    <string name="exif_removed">EXIF hodnoty úspěšně odstraněny</string>
+    <string name="exo_download_completed">Stahování bylo dokončeno</string>
+    <string name="exo_download_description">Stáhnout</string>
+    <string name="exo_download_downloading">Stahování</string>
+    <string name="exo_download_failed">Stažení se nezdařilo</string>
+    <string name="exo_download_notification_channel_name">Stahování</string>
+    <string name="exo_download_paused">Stahování pozastaveno</string>
+    <string name="exo_download_paused_for_network">Stahování čeká na síť</string>
+    <string name="exo_download_paused_for_wifi">Stahování čeká na WiFi</string>
+    <string name="exo_download_removing">Odstraňování staženého obsahu</string>
+    <string name="exoplayer_title">ExoPlayer (video přehrávač)</string>
+    <string name="export_blocked_numbers">Exportovat blokovaná čísla</string>
+    <string name="export_playlist">Exportovat seznam skladeb</string>
+    <string name="export_settings">Export nastavení</string>
+    <string name="exporting">Exportování…</string>
+    <string name="exporting_failed">Exportování selhalo</string>
+    <string name="exporting_some_entries_failed">Exportování některých položek selhalo</string>
+    <string name="exporting_successful">Exportování bylo úspěšné</string>
+    <string name="exposed_dropdown_menu_content_description">Zobrazit rozbalovací nabídku</string>
+    <string name="exposure_time">Čas expozice</string>
+    <string name="extension">Přípona</string>
+    <string name="extension_cannot_be_empty">Přípona nemůže být prázdná</string>
+    <string name="extra_large">Extra velké</string>
+    <string name="f_number">Clonové číslo</string>
+    <string msgid="4562557128765735254" name="face_or_screen_lock_prompt_message">"Pokračujte ověřením pomocí obličeje nebo zámku obrazovky"</string>
+    <string msgid="2282389249605674226" name="face_prompt_message">"Pokračujte ověřením obličeje"</string>
+    <string name="faq_10_text_commons">Zkuste vymazat mezipaměť aplikace Google Play a restartovat zařízení. Je to nějaká závada Google Play, která ve skutečnosti nesouvisí se samotnou aplikací.</string>
+    <string name="faq_10_title_commons">Koupil jsem si aplikaci, ale nemohu ji stáhnout do jiného zařízení.</string>
+    <string name="faq_1_text">Můžete klepnout na texty aktuální nebo celkové délky skladby, které jsou vedle indikátoru průběhu přehrávání. To posune skladbu vpřed nebo vzad.</string>
+    <string name="faq_1_text_commons">Je velmi pravděpodobné, že jste aplikaci přesunuli na SD kartu. Jde o omezení systému Android, které v takovém případě skryje widget dané aplikace. Jediným řešením je přesunutí aplikace zpět do interního úložiště skrze nastavení vašeho zařízení.</string>
+    <string name="faq_1_title">Jak mohu rychle posunout skladbu vpřed\?</string>
+    <string name="faq_1_title_commons">Proč nevidím widget této aplikace v přehledu widgetů?</string>
+    <string name="faq_2_text_commons"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Ano, samozřejmě. Rozšiřte povědomí o aplikacích nebo nám dejte zpětnou vazbu a hodnocení. Můžete také pomoci s překladem aplikací do nového jazyka, nebo aktualizací některého z existujících.\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Návod k překladu naleznete na <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">tomto webu</a>. Pokud máte nějaké dotazy, můžete nás také kontaktovat na adrese <a href="mailto:hello@fossify.org">hello@fossify.org</a>.\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="faq_2_title_commons">Chtěl bych vás podpořit, ale nemohu peněžně. Mohu pomoci i jiným způsobem?</string>
+    <string name="faq_3_text_commons">Bohužel nemůžete. Soubory jsou smazány okamžitě po potvrzovacím dialogu, žádný koš není k dispozici.</string>
+    <string name="faq_3_title_commons">Nechtěně jsem smazal některé soubory, jak je mohu obnovit?</string>
+    <string name="faq_4_text_commons">Ano, po přidání widgetu na domovskou obrazovku se zobrazí obrazovka s konfigurací. Klepnutím na barevné čtverečky v levém dolním rohu můžete navolit nové barvy. Tažením posuvníku můžete upravit i průhlednost.</string>
+    <string name="faq_4_title_commons">Nelíbí se mi barvy widgetu, mohu je změnit?</string>
+    <string name="faq_5_text_commons">Pokud byly skutečně smazány, nemůžete je obnovit. Ve výchozím nastavení je však povolen koš, do kterého jsou soubory ve výchozím nastavení přesunuty, namísto jejich okamžitého smazání.</string>
+    <string name="faq_5_title_commons">Mohu nějakým způsobem obnovit smazané soubory?</string>
+    <string name="faq_6_text_commons">Tento problém nastane, když váš launcher plně nepodporuje přizpůsobení ikony. Zkuste spustit aplikaci skrze Google Play nebo widget, pokud je dostupný. Po spuštění obnovte výchozí zelenou barvu ikony #106D1F. V extrémních případech může být potřeba aplikaci přeinstalovat.</string>
+    <string name="faq_6_title_commons">Ikona aplikace zmizela z domovské obrazovky. Co s tím?</string>
+    <string name="faq_7_text_commons">Platby jsou plně spravovány Googlem, jejich systém však občas nefunguje tak jak by měl. Zkuste vymazat mezipaměť aplikace Obchod Play, restartujte zařízení a zkuste aplikaci stáhnout znovu.</string>
+    <string name="faq_7_title_commons">Peníze mi byly z bankovního účtu odepsány, aplikaci však nemohu stáhnout. Co s tím?</string>
+    <string name="faq_9_text_commons">Existuje několik způsobů, jak toho dosáhnout. První spouští režim výběru dlouhým stisknutím jedné položky a následným krátkým kliknutím na ostatní, abyste je vybrali. Druhý způsob je podobný výběru položek na PC pomocí myši, stačí spustit režim výběru dlouhým stisknutím jedné položky a potom ji prstem stále dolů přetahovat přes další položky pro výběr. Třetím způsobem výběru více položek je dlouhé stisknutí jedné položky, pak dlouhé stisknutí další a vybere se vše mezi nimi. Pokud chcete vybrat všechny položky, stačí dlouze stisknout jednu položku a poté kliknout na počítadlo vybraných položek v levém horním rohu. Tím se vybere nebo zruší výběr všeho.</string>
+    <string name="faq_9_title_commons">Jak mohu vybrat více položek najednou?</string>
+    <string name="favorites">Oblíbené</string>
+    <string name="favorites_tab">Oblíbené</string>
+    <string name="february">únor</string>
+    <string name="february_short">úno</string>
+    <string name="fee_up_to_pct">Poplatek až %1$d%%</string>
+    <string name="fetching_songs">Načítání skladeb…</string>
+    <string name="file">Soubor</string>
+    <string name="file_already_exists">Soubor „%s“ již existuje</string>
+    <string name="file_already_exists_overwrite">Soubor „%s“ již existuje. Přepsat?</string>
+    <string name="file_manager_short">Správce souborů</string>
+    <string name="file_operations">Souborové operace</string>
+    <string name="file_saved">Soubor byl úspěšně uložen</string>
+    <string name="filename">Název souboru</string>
+    <string name="filename_cannot_be_empty">Název souboru nemůže být prázdný</string>
+    <string name="filename_invalid_characters">Název souboru obsahuje neplatné znaky</string>
+    <string name="filename_invalid_characters_placeholder">Název souboru „%s“ obsahuje neplatné znaky</string>
+    <string name="filename_without_json">Název souboru (bez „.json“)</string>
+    <string name="filename_without_m3u">Název souboru (bez .m3u)</string>
+    <string name="filename_without_txt">Název souboru (bez „.txt“)</string>
+    <string name="filename_without_zip">Název souboru (bez „.zip“)</string>
+    <string name="files_count">Celkový počet souborů</string>
+    <string name="files_restored_successfully">Soubory byly úspěšně obnoveny</string>
+    <string name="files_tab">Soubory</string>
+    <string name="filter">Filtr</string>
+    <string name="filters_title">Android Photo Filters (filtry obrázků)</string>
+    <string name="fingerprint">Otisk</string>
+    <string msgid="1087209702421076105" name="fingerprint_acquired_imager_dirty">"Senzor otisků prstů je znečištěn. Vyčistěte jej a zkuste to znovu."</string>
+    <string msgid="4596546021310923214" name="fingerprint_acquired_insufficient">"Zpracování otisku prstu se nezdařilo. Zkuste to znovu."</string>
+    <string msgid="735082772341716043" name="fingerprint_acquired_partial">"Byla zjištěna jen část otisku prstu. Zkuste to znovu."</string>
+    <string msgid="6470642383109155969" name="fingerprint_acquired_too_fast">"Pohyb prstem byl příliš rychlý. Zkuste to znovu."</string>
+    <string msgid="59250885689661653" name="fingerprint_acquired_too_slow">"Pohyb prstem byl příliš pomalý. Zkuste to znovu."</string>
+    <string msgid="5462024216548165325" name="fingerprint_dialog_icon_description">"Ikona otisku prstů"</string>
+    <string msgid="1072308044213194243" name="fingerprint_dialog_touch_sensor">"Dotkněte se snímače otisků prstů"</string>
+    <string msgid="4402024612660774395" name="fingerprint_error_canceled">"Operace otisku prstu byla zrušena."</string>
+    <string msgid="8216738333501875566" name="fingerprint_error_hw_not_available">"Není k dispozici hardware ke snímání otisků prstů."</string>
+    <string msgid="6306988885793029438" name="fingerprint_error_hw_not_present">"Toto zařízení nemá snímač otisků prstů"</string>
+    <string msgid="7291787166416782245" name="fingerprint_error_lockout">"Příliš mnoho pokusů. Zkuste to později."</string>
+    <string msgid="7520712796891883488" name="fingerprint_error_no_fingerprints">"Nejsou zaregistrovány žádné otisky prstů."</string>
+    <string msgid="1055819001126053318" name="fingerprint_error_no_space">"Otisk prstu nelze uložit. Odstraňte existující otisk prstu."</string>
+    <string msgid="3927186043737732875" name="fingerprint_error_timeout">"Časový limit sejmutí otisku prstu vypršel. Zkuste to znovu."</string>
+    <string msgid="6107816084103552441" name="fingerprint_error_unable_to_process">"Zkuste to znovu."</string>
+    <string msgid="7627716295344353987" name="fingerprint_error_user_canceled">"Uživatel operaci s otiskem prstu zrušil."</string>
+    <string msgid="3873359464293253009" name="fingerprint_not_recognized">"Nerozpoznáno"</string>
+    <string msgid="8382576858490514495" name="fingerprint_or_screen_lock_prompt_message">"Pokračujte ověřením pomocí otisku prstu nebo zámku obrazovky"</string>
+    <string msgid="7449360011861769080" name="fingerprint_prompt_message">"Pokračujte přiložením prstu"</string>
+    <string name="fingerprint_setup_successfully">Ochrana byla úspěšně nastavena. V případě problémů s jejím resetováním, prosím, přeinstalujte aplikaci.</string>
+    <string msgid="4516019619850763049" name="fingerprints">"Digitální otisky:"</string>
+    <string name="first_name">Jméno</string>
+    <string name="five">Pět</string>
+    <string name="flashlight_short">Svítilna</string>
+    <string name="focal_length">Ohnisková vzdálenost</string>
+    <string name="folder">Složka</string>
+    <string name="folder_already_exists">Složka „%s“ již existuje</string>
+    <string name="folder_contains_no_audio">Vybraná složka neobsahuje žádné zvukové soubory</string>
+    <string name="folders">Složky</string>
+    <string name="follow_us">Sledujte nás</string>
+    <string name="font">Písmo</string>
+    <string name="font_monospace">Neproporcionální</string>
+    <string name="font_size">Velikost písma</string>
+    <string name="force_portrait_mode">Vynutit zobrazení na výšku</string>
+    <string name="foreground_color">Barva popředí</string>
+    <string name="format_phone_numbers">Formátovat telefonní čísla</string>
+    <string name="four">Čtyři</string>
+    <string name="frequently_asked_questions">Často kladené otázky</string>
+    <string name="friday">pátek</string>
+    <string name="friday_letter">P</string>
+    <string name="friday_short">pá</string>
+    <string name="full_name">Celé jméno</string>
+    <string name="gallery_short">Galerie</string>
+    <string name="general_settings">Obecné</string>
+    <string msgid="3791785319221634505" name="generic_error_no_device_credential">"Není nastaven žádný PIN, gesto ani heslo."</string>
+    <string msgid="1807436368654974044" name="generic_error_no_keyguard">"Toto zařízení nepodporuje kódy PIN, hesla ani gesta."</string>
+    <string msgid="7309881387583143581" name="generic_error_user_canceled">"Ověření bylo zrušeno uživatelem."</string>
+    <string name="genre">Žánr</string>
+    <string name="genres">Žánry</string>
+    <string name="gesture_views_title">Gesture Views (zoomovatelné obrázky)</string>
+    <string name="gif_drawable_title">Gif Drawable (zobrazování GIFů)</string>
+    <string name="glide_title">Glide (načítání a mezipaměť obrázků)</string>
+    <string name="global_theme_success">Barvy úspěšně aktualizovány. Byl přidán nový motiv „Sdílený“, v budoucnu jej prosím použijte pro úpravu barev u všech Jednoduchých aplikací zároveň.</string>
+    <string name="go_to_settings">Přejít do nastavení</string>
+    <string name="gps_coordinates">GPS souřadnice</string>
+    <string name="grant_permission">Povolit oprávnění</string>
+    <string name="grid">Mřížka</string>
+    <string name="groups_tab">Skupiny</string>
+    <string name="gson_title">Gson (analyzátor JSON)</string>
+    <string name="hello">Ahoj :)</string>
+    <string name="help_us">Pomozte nám</string>
+    <string name="hide">Skrýt</string>
+    <string name="hide_folder">Skrýt složku</string>
+    <string name="hide_line_numbers">Skrýt čísla řádků</string>
+    <string name="hide_the_recycle_bin">Skrýt koš</string>
+    <string name="hide_year">Skrýt rok</string>
+    <string name="home">Domov</string>
+    <string name="home_fax">Domácí fax</string>
+    <string name="hours_letter">%dh</string>
+    <string name="hours_raw">hodiny</string>
+    <string name="icon_content_description">Ikona dialogového okna</string>
+    <string name="import_blocked_numbers">Importovat blokovaná čísla</string>
+    <string name="import_playlist">Importovat seznam skladeb</string>
+    <string name="import_settings">Import nastavení</string>
+    <string name="importing">Importování…</string>
+    <string name="importing_failed">Importování selhalo</string>
+    <string name="importing_some_entries_failed">Importování některých položek selhalo</string>
+    <string name="importing_successful">Importování bylo úspěšné</string>
+    <string name="in_april">v dubnu</string>
+    <string name="in_august">v srpnu</string>
+    <string name="in_december">v prosinci</string>
+    <string name="in_february">v únoru</string>
+    <string name="in_january">v lednu</string>
+    <string name="in_july">v červenci</string>
+    <string name="in_june">v červnu</string>
+    <string name="in_march">v březnu</string>
+    <string name="in_may">v květnu</string>
+    <string name="in_november">v listopadu</string>
+    <string name="in_october">v říjnu</string>
+    <string msgid="6827826412747255547" name="in_progress">"Probíhá"</string>
+    <string name="in_september">v září</string>
+    <string name="increase_column_count">Zvýšit počet sloupců</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Částečně zaškrtnuto"</string>
+    <string name="indicator_fast_scroll_title">Indicator Fast Scroll (písmena na posuvníku)</string>
+    <string name="insert_pattern">Zadejte vzor</string>
+    <string name="insert_text_here">Sem vložte text</string>
+    <string name="internal">Interní</string>
+    <string name="internal_storage">Interní úložiště</string>
+    <string name="invalid_destination">Nelze zapisovat do zvolené cílové složky</string>
+    <string name="invalid_file_format">Neplatný formát souboru</string>
+    <string name="invalid_font_file">Neplatný soubor písma</string>
+    <string name="invalid_name">Název obsahuje neplatné znaky</string>
+    <string name="invalid_password">Nesprávné heslo</string>
+    <string name="invite_friends">Pozvat přátele</string>
+    <string name="invite_via">Pozvat skrze</string>
+    <string name="iso_speed">Citlivost ISO</string>
+    <string name="it_is_free">Bude bezplatná do: %s. Pokud si ji do té doby stáhnete, budete ji moci používat bezplatně navždy.</string>
+    <string name="item_view_role_description">Karta</string>
+    <string name="items_selected">Vybráno položek</string>
+    <string name="january">leden</string>
+    <string name="january_short">led</string>
+    <string name="joda_title">Joda-Time (náhrada datumů v Javě)</string>
+    <string name="jsoup_title">jsoup (parser HTML)</string>
+    <string name="july">červenec</string>
+    <string name="july_short">čvc</string>
+    <string name="june">červen</string>
+    <string name="june_short">čvn</string>
+    <string name="keep_both">Zachovat oba</string>
+    <string name="keep_last_modified">Zachovat původní čas poslední úpravy při souborových operacích</string>
+    <string name="keyboard_short">Klávesnice</string>
+    <string name="known_issues">Známé problémy</string>
+    <string name="kotlin_title">Kotlin (programovací jazyk)</string>
+    <string name="label">Štítek</string>
+    <string name="label_with_badge">%1$s %2$s</string>
+    <string name="landscape_column_count">Počet sloupců na šířku</string>
+    <string name="language">Jazyk</string>
+    <string name="large">Velké</string>
+    <string name="last_modified">Datum poslední úpravy</string>
+    <string name="last_used_tab">Naposledy použité</string>
+    <string name="later">Později</string>
+    <string name="launcher_short">Spouštěč</string>
+    <string name="leak_canary_title">Leak Canary (detekce úniků paměti)</string>
+    <string name="light_theme">Světlý</string>
+    <string name="list">Seznam</string>
+    <string name="list_view">Seznam</string>
+    <string name="little_to_no_fee">Malý nebo žádný poplatek</string>
+    <string name="loading">Načítání…</string>
+    <string name="loading_files">Načítaní souborů…</string>
+    <string name="lock_folder">Uzamknout složku</string>
+    <string name="lock_folder_notice">Tato ochrana funguje pouze v této aplikaci, nemá za cíl nahradit šifrování složky fungující napříč systémem.</string>
+    <string name="m3_loading_indicator_content_description">Načítání</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Rozbalovací nabídka</string>
+    <string name="m3_overflow_linear_layout_button_tooltip_text">Další možnosti</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Sbalit spodní panel"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Zavřít spodní panel"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Úchyt pro přetažení"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Rozbalit spodní panel"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Spodní panel"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Zadané datum"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Zadané datum: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"Datum neodpovídá očekávanému vzoru: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Nepovolené datum: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"Datum není v očekávaném rozsahu roků %1$s–%2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Datum"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"Žádné"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Vyberte datum"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Vybrané datum"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Aktuální výběr: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Přejít na rok %1$s"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"Žádné"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Posunutím zobrazíte předchozí roky"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Posunutím zobrazíte pozdější roky"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Přepnout na režim zadávání pomocí kalendáře"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"Přejetím prstem vyberte rok nebo se klepnutím vraťte k výběru dne"</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Přepnout na režim zadávání textu"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Přejít na další měsíc"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Přejít na předchozí měsíc"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"Přepnout na výběr roku"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Výběr data"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"Dnes"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"Je zobrazen výběr roku"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Neplatné období"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Zadejte data"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"V rozsahu"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Datum ukončení"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Posunutím zobrazíte další měsíc"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Posunutím zobrazíte předchozí měsíc"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Datum zahájení"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Vyberte data"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Dialogové okno"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Sbaleno"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Rozbaleno"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Přepnout rozbalovací nabídku"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Sbalit lištu"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Rozbalit lištu"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Vyhledávání"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Zavřít"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Upozornění"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Níže jsou k dispozici návrhy"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Zadejte čas"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AM"</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Vyberte čas"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Hodina"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d hodin"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Vybrat hodinu"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"%1$d hodin"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"pro hodinu"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Minuta"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Vyberte minuty"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d minut"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"pro minuty"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Vyberte AM nebo PM"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"PM"</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Přepnout na režim zadávání textu za účelem zadání času"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Pokud chcete zadat čas, přepněte na režim hodin"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Zobrazit popisek"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Popisek"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Zavřít sloupec"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Navigační sloupec"</string>
+    <string name="m3u_parser_title">M3U Parser (zpracování souborů playlistů m3u)</string>
+    <string name="main_number">Hlavní</string>
+    <string name="main_screen">Hlavní obrazovka</string>
+    <string name="make_sure_latest">Také se ujistěte, že používáte nejnovější verzi aplikace.</string>
+    <string name="mammoth_title">Mammoth (převodník DOCX)</string>
+    <string name="manage_automatic_backups">Spravovat automatické zálohování</string>
+    <string name="manage_blocked_numbers">Spravovat blokovaná čísla</string>
+    <string name="manage_excluded_folders">Spravovat vyloučené složky</string>
+    <string name="manage_playlists">Spravovat seznamy skladeb</string>
+    <string name="manage_shown_tabs">Spravovat zobrazené karty</string>
+    <string name="march">březen</string>
+    <string name="march_short">bře</string>
+    <string name="material_clock_toggle_content_description">Vyberte AM nebo PM</string>
+    <string name="material_hour_24h_suffix">%1$s hodin</string>
+    <string name="material_hour_selection">Vyberte hodinu</string>
+    <string name="material_hour_suffix">%1$s</string>
+    <string name="material_minute_selection">Zvolte minuty</string>
+    <string name="material_minute_suffix">%1$s min</string>
+    <string name="material_slider_range_end">Konec rozsahu</string>
+    <string name="material_slider_range_start">Začátek rozsahu</string>
+    <string name="material_slider_value">Hodnota</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Chcete-li zadat čas, přepněte na režim hodin.</string>
+    <string name="material_timepicker_clock_mode_tooltip">Přepnout na režim hodin</string>
+    <string name="material_timepicker_hour">Hodina</string>
+    <string name="material_timepicker_hour_error">Hodiny musí být 1–12</string>
+    <string name="material_timepicker_hour_error_24h">Hodiny musí být 0–23</string>
+    <string name="material_timepicker_minute">Minuta</string>
+    <string name="material_timepicker_minute_error">Minuty musí být 0–59</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Vyberte čas</string>
+    <string name="material_timepicker_text_input_mode_description">Chcete-li zadat čas, přepněte na režim textu.</string>
+    <string name="material_timepicker_text_input_mode_tooltip">Přepnout na režim zadávání textu</string>
+    <string name="maximum_share_reached">Nemůžete sdílet tolik obsahu najednou</string>
+    <string name="may">květen</string>
+    <string name="may_short">kvě</string>
+    <string name="maybe">Možná</string>
+    <string name="media3_controls_pause_description">Pozastavit</string>
+    <string name="media3_controls_play_description">Přehrát</string>
+    <string name="media3_controls_seek_back_description">Posunout zpět</string>
+    <string name="media3_controls_seek_forward_description">Posunout vpřed</string>
+    <string name="media3_controls_seek_to_next_description">Posunout na další položku</string>
+    <string name="media3_controls_seek_to_previous_description">Posunout na předchozí položku</string>
+    <string name="medium">Střední</string>
+    <string name="merge">Sloučit</string>
+    <string name="middle_name">Prostřední jméno</string>
+    <string name="migrating">Přenosy</string>
+    <string name="minutes_letter">%dm</string>
+    <string name="minutes_raw">minuty</string>
+    <string name="mobile">Mobil</string>
+    <string name="monday">pondělí</string>
+    <string name="monday_letter">P</string>
+    <string name="monday_short">po</string>
+    <string name="more_fossify_apps">Další aplikace Fossify</string>
+    <string name="more_info">Více informací</string>
+    <string name="more_options">Další možnosti</string>
+    <string name="move">Přesunout</string>
+    <string name="move_items_into_recycle_bin">Přesunout odstraněné položky do koše</string>
+    <string name="move_to">Přesunout do</string>
+    <string name="move_to_bottom">Přesunout dospodu</string>
+    <string name="move_to_recycle_bin_confirmation">Opravdu chcete přesunout %s do koše?</string>
+    <string name="move_to_top">Přesunout na vrchol</string>
+    <string name="moving">Přesouvání…</string>
+    <string name="moving_recycle_bin_items_disabled">Přesouvání položek z koše je zakázáno. Použijte prosím Obnovení.</string>
+    <string name="moving_success">Soubory byly úspěšně přesunuty</string>
+    <string name="moving_success_one">Soubor byl úspěšně přesunut</string>
+    <string name="moving_success_partial">Některé soubory se nepodařilo přesunout</string>
+    <string name="mtrl_badge_numberless_content_description">Nové oznámení</string>
+    <string name="mtrl_button_collapsed_content_description">Sbaleno</string>
+    <string name="mtrl_button_expanded_content_description">Rozbaleno</string>
+    <string name="mtrl_button_overflow_icon_content_description">Rozbalovací nabídka</string>
+    <string name="mtrl_button_snackbar_close_content_description">Zavřít</string>
+    <string name="mtrl_checkbox_state_description_checked">Zaškrtnuto</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Částečně zaškrtnuto</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nezaškrtnuto</string>
+    <string name="mtrl_chip_close_icon_content_description">Odstranit položku %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns1:ignore="PluralsCandidate">Více než %1$d nových oznámení</string>
+    <string name="mtrl_picker_a11y_next_month">Přejít na další měsíc</string>
+    <string name="mtrl_picker_a11y_prev_month">Přejít na předchozí měsíc</string>
+    <string name="mtrl_picker_announce_current_range_selection">Výběr data zahájení: %1$s – Výběr data ukončení: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Aktuální výběr: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">prázdné</string>
+    <string name="mtrl_picker_cancel">Zrušit</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Vyberte datum</string>
+    <string name="mtrl_picker_date_header_unselected">Vybrané datum</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Datum ukončení %1$s</string>
+    <string name="mtrl_picker_invalid_format">Neplatný formát.</string>
+    <string name="mtrl_picker_invalid_format_example">Příklad: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Použijte: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Neplatný rozsah.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Přejít na aktuální rok %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Přejít na rok %1$d</string>
+    <string name="mtrl_picker_next_month_tooltip">Příští měsíc</string>
+    <string name="mtrl_picker_out_of_range">Mimo rozsah: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Zobrazení kalendáře</string>
+    <string name="mtrl_picker_pane_title_year_view">Zobrazení roku</string>
+    <string name="mtrl_picker_prev_month_tooltip">Předchozí měsíc</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Datum zahájení – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Datum ukončení</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Vyberte rozsah</string>
+    <string name="mtrl_picker_range_header_unselected">Datum zahájení – Datum ukončení</string>
+    <string name="mtrl_picker_save">Uložit</string>
+    <string name="mtrl_picker_start_date_description">Datum zahájení %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Datum</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Datum ukončení</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Datum zahájení</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">r</string>
+    <string name="mtrl_picker_today_description">Dnes %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Přepnout na režim zadávání do kalendáře</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode_tooltip">Přepnout na kalendář</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Přepnout na zobrazení kalendáře</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Přepnout na režim zadávání textu</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode_tooltip">Přepnout na režim textu</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Přepnout na zobrazení roku</string>
+    <string name="mtrl_timepicker_cancel">Zrušit</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="music_player_short">Hudební přehrávač</string>
+    <string name="must_make_default_caller_id_app">Nelze blokovat neznámá čísla bez povolení ID volajícího.</string>
+    <string name="must_make_default_dialer">Pro použití blokování čísel musíte nastavit tuto aplikaci jako výchozí pro správu hovorů.</string>
+    <string name="name">Název</string>
+    <string name="name_taken">Soubor nebo složka s tímto názvem již existuje</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Navigační nabídka"</string>
+    <string name="never">Nikdy</string>
+    <string name="new_app"><![CDATA[
+            Zdravím,<br><br>
+            pouze bych vám chtěl oznámit, že byla nedávno uveřejněna nová aplikace:<br><br>
+            <a href="%1$s">%2$s</a><br><br>
+            <a href="%3$s">%4$s</a><br><br>
+            <a href="%5$s">%6$s</a><br><br>
+            Stáhnete ji klepnutím na název.<br><br>
+            Děkuji
+        ]]></string>
+    <string name="next">Následující</string>
+    <string name="next_track">Další:</string>
+    <string name="nine">Devět</string>
+    <string name="no">Ne</string>
+    <string name="no_access_to_contacts">Aplikace nemohla získat přístup k vašim kontaktům</string>
+    <string name="no_app_found">Nenalezena žádná vhodná aplikace</string>
+    <string name="no_audio_permissions">Je vyžadováno oprávnění pro přístup ke zvuku</string>
+    <string name="no_browser_found">Nenalezen žádný prohlížeč</string>
+    <string name="no_camera_permissions">Je vyžadováno oprávnění pro přístup k fotoaparátu</string>
+    <string name="no_contacts_found">Nenalezeny žádné kontakty</string>
+    <string name="no_contacts_permission">Je vyžadováno oprávnění pro přístup ke kontaktům</string>
+    <string name="no_email_client_found">Nenalezen žádný poštovní klient</string>
+    <string name="no_entries_for_exporting">Nebyly nalezeny žádné položky pro export</string>
+    <string name="no_entries_for_importing">Nebyly nalezeny žádné položky pro import</string>
+    <string name="no_files_selected">Nejsou vybrány žádné soubory</string>
+    <string name="no_fingerprints_registered">Nejsou registrovány žádné otisky prstu, prosím, přidejte nějaké v nastavení svého zařízení</string>
+    <string name="no_items_found">Nenalezeny žádné položky.</string>
+    <string name="no_new_entries_for_importing">Nebyly nalezeny žádné nové položky pro import</string>
+    <string name="no_new_items">Nenalezeny žádné nové položky</string>
+    <string name="no_permission">Žádné oprávnění</string>
+    <string name="no_phone_call_permission">Aplikace nemá oprávnění pro zahájení telefonních hovorů. Prosím, poskytněte jej v nastavení zařízení</string>
+    <string name="no_phone_number_found">Nenalezeno žádné telefonní číslo</string>
+    <string name="no_reminder">Žádná připomínka</string>
+    <string name="no_sound">Žádný zvuk</string>
+    <string name="no_space">V cílové složce není dostatek místa. \nJe potřeba %1$s, k dispozici %2$s</string>
+    <string name="no_storage_permissions">Je vyžadováno oprávnění pro přístup k úložišti</string>
+    <string name="none">Žádné</string>
+    <string name="not_blocking_anyone">Nikoho neblokujete.</string>
+    <string msgid="6610465462668679431" name="not_selected">"Nevybráno"</string>
+    <string name="notes">Poznámky</string>
+    <string name="notes_short">Poznámky</string>
+    <string name="nothing">Nic</string>
+    <string name="notification">Oznámení</string>
+    <string name="notification_sound">Zvuk oznámení</string>
+    <string name="notifications">Oznámení</string>
+    <string name="notifications_disabled">Oznámení této aplikace jsou vypnuta. Pro jejich povolení prosím přejděte do nastavení svého zařízení.</string>
+    <string name="november">listopad</string>
+    <string name="november_short">lis</string>
+    <string name="number">Číslo</string>
+    <string name="number_of_items">Počet položek</string>
+    <string name="number_picker_title">Number Picker (upravitelné vybírání čísel)</string>
+    <string name="october">říjen</string>
+    <string name="october_short">říj</string>
+    <string name="ok">OK</string>
+    <string name="on_contact_click">Po klepnutí na kontakt</string>
+    <string name="one">Jedna</string>
+    <string name="open_biometric_dialog">Otevřít okno ověření biometrickým ID</string>
+    <string name="open_playlist">Otevřít seznam skladeb</string>
+    <string name="open_the_recycle_bin">Otevřít koš</string>
+    <string name="open_with">Otevřít pomocí</string>
+    <string name="other">Ostatní</string>
+    <string name="other_help">Další informace</string>
+    <string name="otto_title">Otto (sběrnice událostí)</string>
+    <string name="out_of_memory_error">Zařízení nemá dostatek paměti</string>
+    <string name="overwrite">Přepsat</string>
+    <string name="pager">Pager</string>
+    <string name="password">Heslo</string>
+    <string name="password_protect_file_deletion">Chránit heslem mazání a přesouvání souborů</string>
+    <string name="password_protect_hidden_items">Chránit heslem viditelnost skrytých položek</string>
+    <string name="password_protect_whole_app">Chránit heslem celou aplikaci</string>
+    <string name="password_toggle_content_description">Zobrazit heslo</string>
+    <string name="path">Cesta</string>
+    <string name="pattern">Vzor</string>
+    <string name="pattern_renaming">Vzor</string>
+    <string name="pattern_title">PatternLockView (ochrana vzorem)</string>
+    <string name="pdf_view_pager_title">PDFViewPager (prohlížeč PDF)</string>
+    <string name="pdf_viewer_title">Android PdfViewer (prohlížeč PDF)</string>
+    <string name="permission_required">Vyžadováno oprávnění</string>
+    <string name="phone_storage">Úložiště telefonu</string>
+    <string name="phone_storage_hidden">Úložiště telefonu (neviditelné pro ostatní aplikace)</string>
+    <string name="photoview_title">PhotoView (zoomovatelné GIFy)</string>
+    <string name="picasso_title">Picasso (načítání a mezipaměť obrázků)</string>
+    <string name="pin">PIN</string>
+    <string name="pin_item">Připnout položku</string>
+    <string name="pin_must_be_4_digits_long">PIN musí být dlouhý alespoň 4 znaky</string>
+    <string name="place_finger">Prosím, přiložte prst na senzor otisku prstu</string>
+    <string name="platforms">Platformy</string>
+    <string name="play_next">Přehrát další</string>
+    <string name="playback_speed">Rychlost přehrávání</string>
+    <string name="playlist_empty">Váš seznam skladeb je prázdný</string>
+    <string name="playlist_name_exists">Seznam skladeb s tímto jménem již existuje</string>
+    <string name="playlists">Seznamy skladeb</string>
+    <string name="playpause">Hrát / Pauza</string>
+    <string name="please_enter_pin">Prosím, zadejte PIN</string>
+    <string name="please_select_destination">Prosím, zvolte cílovou složku</string>
+    <string name="portrait_column_count">Počet sloupců na výšku</string>
+    <string name="prepend_filenames">Přidat text před názvy souborů</string>
+    <string name="prevent_phone_from_sleeping">Zabránit uspání zařízení dokud je aplikace v popředí</string>
+    <string name="previous">Předchozí</string>
+    <string name="primary_color">Primární barva</string>
+    <string name="print">Tisk</string>
+    <string name="privacy_policy">Zásady ochrany osobních údajů</string>
+    <string name="pro_app_refund">Nezapomeňte, že pokud odinstalujete kteroukoliv placenou aplikaci do 2 hodin, budou vám automaticky vráceny peníze. Pokud budete chtít vrátit platbu kdykoliv později, kontaktujte nás prosím na hello@fossify.org . Tímto vám nic nebrání aplikace plně ozkoušet :)</string>
+    <string name="proceed_with_deletion">Opravdu chcete pokračovat v mazání?</string>
+    <string name="properties">Vlastnosti</string>
+    <string name="protection_setup_successfully">Heslo bylo úspěšně nastaveno. Pokud jej zapomenete, přeinstalujte prosím aplikaci.</string>
+    <string name="purchase">Koupit</string>
+    <string name="purchase_simple_thank_you">Zakoupit Poděkování Fossify</string>
+    <string name="purchase_thank_you"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Pro použití této funkce si prosíme zakupte <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Poděkování Fossify</a> a podpořte vývoj. Děkujeme!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="quality">Kvalita</string>
+    <string name="random">Náhodně</string>
+    <string msgid="5941395253238309765" name="range_end">"Konec rozsahu"</string>
+    <string msgid="7097486360902471446" name="range_start">"Začátek rozsahu"</string>
+    <string name="rate_app_prompt">Líbí se vám aplikace? Ohodnoťte ji na Google Play.</string>
+    <string name="rate_this_app">Ohodnoťte tuto aplikaci</string>
+    <string name="read_faq">Přečíst ČKO</string>
+    <string name="read_it">Přečíst</string>
+    <string name="recent_files_tab">Nejnovější soubory</string>
+    <string name="record_audio">Nahrát zvuk</string>
+    <string name="record_video">Nahrát video</string>
+    <string name="recycle_bin">Koš</string>
+    <string name="recycle_bin_cleaning_interval">Interval vyprázdnění koše</string>
+    <string name="recycle_bin_emptied">Koš byl úspěšně vyprázdněn</string>
+    <string name="recycle_bin_empty">Koš je prázdný</string>
+    <string name="redo">Znovu</string>
+    <string name="reduce_column_count">Snížit počet sloupců</string>
+    <string name="reminder_triggers_in">Zbývající čas do zobrazení připomínky:\n%s</string>
+    <string name="reminder_warning">Před spoléháním se na připomínky se prosím ujistěte, že fungují správně. Zkontrolujte na svém zařízení nastavení baterie a oznamování, zda tam není nic blokujícího připomínky nebo ukončujícího aplikace běžící na pozadí.</string>
+    <string name="remove">Odstranit</string>
+    <string name="remove_all">Odstranit všechny</string>
+    <string name="remove_all_description">Odstranit všechny složky ze seznamu vyloučených? Tato operace neodstraní obsah složek.</string>
+    <string name="remove_current_song">Odstranit aktuální skladbu ze seznamu skladeb</string>
+    <string name="remove_exif">Odstranit EXIF</string>
+    <string name="remove_exif_confirmation">Jste si jisti, že chcete odstranit hodnoty EXIF, jako jsou souřadnice GPS, model fotoaparátu atd.?</string>
+    <string name="remove_from_favorites">Odebrat z oblíbených</string>
+    <string name="remove_from_playlist">Odebrat ze seznamu skladeb</string>
+    <string name="remove_from_playlist_description">Tímto se odstraní pouze skladby ze seznamu skladeb „%s“, samotné soubory nebudou vymazány.</string>
+    <string name="remove_from_queue">Odstranit z fronty</string>
+    <string name="remove_playlist">Odstranit seznam skladeb</string>
+    <string name="remove_playlist_description">Tímto se odstraní pouze vybrané seznamy skladeb, ne samotné soubory.</string>
+    <string name="remove_playlist_description_placeholder">Tímto se odstraní pouze seznam skladeb „%s“, ne samotné soubory.</string>
+    <string name="rename">Přejmenovat</string>
+    <string name="rename_date_time_pattern">%Y – rok \n%M – měsíc \n%D – den \n%h – hodina \n%m – minuta \n%s – sekunda \n%i – číslo narůstající od 1</string>
+    <string name="rename_file">Přejmenovat soubor</string>
+    <string name="rename_file_error">Nepodařilo se přejmenovat soubor</string>
+    <string name="rename_folder">Přejmenovat složku</string>
+    <string name="rename_folder_empty">Název složky nesmí být prázdný</string>
+    <string name="rename_folder_error">Nepodařilo se přejmenovat složku</string>
+    <string name="rename_folder_exists">Složka s tímto názvem již existuje</string>
+    <string name="rename_folder_ok">Složka byla úspěšně přejmenována</string>
+    <string name="rename_folder_root">Nelze přejmenovat kořenovou složku úložiště</string>
+    <string name="rename_in_sd_card_system_restriction">Systém neumožňuje přejmenování v této složce</string>
+    <string name="rename_internal_system_restriction">Nelze přejmenovat složky přímo na interním úložišti, pouze v podsložkách</string>
+    <string name="rename_playlist">Přejmenovat seznam skladeb</string>
+    <string name="rename_song">Přejmenovat skladbu</string>
+    <string name="rename_song_empty">Prosím, vyplňte všechna pole</string>
+    <string name="rename_song_error">Během přejmenovávání došlo k chybě</string>
+    <string name="renaming_folder">Přejmenování složky</string>
+    <string name="reorder_items_by_dragging">Pořadí položek změníte přetažením</string>
+    <string name="repeat_off">Vypnout opakování</string>
+    <string name="repeat_pattern">Opakovat vzor</string>
+    <string name="repeat_pin">Opakujte PIN</string>
+    <string name="repeat_playlist">Opakovat vše</string>
+    <string name="repeat_song">Opakovat aktuální skladbu</string>
+    <string name="reprint_title">Reprint (ochrana otiskem prstu)</string>
+    <string name="request_the_required_permissions">Vyžádat potřebná oprávnění</string>
+    <string name="requires_fossify_thank_you">Vyžaduje Poděkování Fossify</string>
+    <string name="rescan_media">Znovu vyhledat média</string>
+    <string name="resize">Změnit velikost</string>
+    <string name="resolution">Rozlišení</string>
+    <string name="restore_all_files">Obnovit všechny soubory</string>
+    <string name="restore_defaults">Obnovit výchozí</string>
+    <string name="restore_selected_files">Obnovit vybrané soubory</string>
+    <string name="restore_this_file">Obnovit tento soubor</string>
+    <string name="robolectric_title">Robolectric (framework pro testování)</string>
+    <string name="root">Kořenová složka</string>
+    <string name="row_count">Počet řádků</string>
+    <string name="rtl_viewpager_title">RtlViewPager (tažení prstem zprava doleva)</string>
+    <string name="sanselan_title">Apache Sanselan (čtení metadat obrázku)</string>
+    <string name="saturday">sobota</string>
+    <string name="saturday_letter">S</string>
+    <string name="saturday_short">so</string>
+    <string name="save">Uložit</string>
+    <string name="save_as">Uložit jako</string>
+    <string name="save_before_closing">Máte neuložené změny. Chcete je před ukončením uložit?</string>
+    <string name="saving">Ukládání…</string>
+    <string name="saving_label">Ukládání</string>
+    <string name="scanning">Skenování…</string>
+    <string msgid="5659570757430909869" name="screen_lock_prompt_message">"Pokračujte zadáním zámku obrazovky"</string>
+    <string name="scrolling">Posouvání</string>
+    <string name="sd_card">SD karta</string>
+    <string name="sd_card_usb_same">Cesta k SD kartě a USB zařízení se nemohou shodovat</string>
+    <string name="search">Hledat</string>
+    <string name="search_albums">Hledat alba</string>
+    <string name="search_apps">Hledat aplikace</string>
+    <string name="search_artists">Hledat umělce</string>
+    <string name="search_calls">Hledat hovory</string>
+    <string name="search_contacts">Hledat kontakty</string>
+    <string name="search_conversations">Hledat konverzace</string>
+    <string name="search_events">Hledat události</string>
+    <string name="search_favorites">Hledat oblíbené</string>
+    <string name="search_files">Hledat soubory</string>
+    <string name="search_files_and_folders">Hledat soubory a složky</string>
+    <string name="search_folders">Hledat složky</string>
+    <string name="search_groups">Hledat skupiny</string>
+    <string name="search_history">Hledat historii</string>
+    <string name="search_in_placeholder">Hledat ve složce %s</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Hledat"</string>
+    <string name="search_playlists">Hledat playlisty</string>
+    <string name="search_recordings">Hledat nahrávky</string>
+    <string name="search_text">Hledat text</string>
+    <string name="search_tracks">Hledat stopy</string>
+    <string name="searchview_clear_text_content_description">Vymazat text</string>
+    <string name="searchview_navigation_content_description">Zpět</string>
+    <string name="seconds_letter">%ds</string>
+    <string name="seconds_raw">sekundy</string>
+    <string name="security">Zabezpečení</string>
+    <string name="select_a_different_color">Zvolit jinou barvu</string>
+    <string name="select_all">Označit vše</string>
+    <string name="select_destination">Zvolit cílovou složku</string>
+    <string name="select_file">Zvolte soubor</string>
+    <string name="select_folder">Zvolte složku</string>
+    <string name="select_font_file">Vybrat soubor písma…</string>
+    <string name="select_photo">Vybrat obrázek</string>
+    <string name="select_storage">Zvolit úložiště</string>
+    <string name="select_text">Vybrat text</string>
+    <string msgid="6043586758067023" name="selected">"Vybráno"</string>
+    <string name="send_email">Poslat email</string>
+    <string name="send_sms">Poslat SMS</string>
+    <string name="september">září</string>
+    <string name="september_short">zář</string>
+    <string name="set_as">Nastavit jako</string>
+    <string name="set_as_default">Nastavit jako výchozí</string>
+    <string name="settings">Nastavení</string>
+    <string name="settings_exported_successfully">Nastavení bylo úspěšně exportováno</string>
+    <string name="settings_imported_successfully">Nastavení bylo úspěšně importováno</string>
+    <string name="seven">Sedm</string>
+    <string name="share">Sdílet</string>
+    <string name="share_text">Ahoj, podívej se na aplikaci %1$s na %2$s</string>
+    <string name="share_via">Sdílet pomocí</string>
+    <string name="shared">Sdílený</string>
+    <string name="shortcut">Zkratka</string>
+    <string name="show_album_cover">Zobrazit obal alba na hlavní obrazovce</string>
+    <string name="show_call_confirmation_dialog">Před zahájením hovoru zobrazit potvrzovací dialog</string>
+    <string name="show_filename">Zobrazit název souboru místo názvu skladby</string>
+    <string name="show_hidden_items">Zobrazit skryté položky</string>
+    <string name="show_info_bubble">Zobrazit informační bublinu při prohlížení položek tažením posuvníku</string>
+    <string name="show_line_numbers">Zobrazit čísla řádků</string>
+    <string name="show_search">Zobrazit panel vyhledávání</string>
+    <string name="show_the_recycle_bin">Zobrazit koš</string>
+    <string name="shuffle_disabled">Náhodné přehrávání vypnuto</string>
+    <string name="shuffle_enabled">Náhodné přehrávání zapnuto</string>
+    <string name="side_sheet_accessibility_pane_title">Postranní list</string>
+    <string name="sideloaded_app"><![CDATA[
+            Zdá se, že vaše verze aplikace je poškozená. Prosím stáhněte originální verzi <a href="%s">zde</a>.
+        ]]></string>
+    <string name="simple_renaming">Jednoduché přejmenování</string>
+    <string name="six">Šest</string>
+    <string name="size">Velikost</string>
+    <string name="skip">Přeskočit</string>
+    <string name="skip_delete_confirmation">Vždy přeskočit potvrzení mazání souborů</string>
+    <string name="skip_the_recycle_bin">Nepoužívat koš, odstranit soubory přímo</string>
+    <string name="sleep_timer">Časovač vypnutí</string>
+    <string name="small">Malé</string>
+    <string name="sms_messenger_short">SMS zprávy</string>
+    <string name="sms_mms_title">SMS MMS (správa SMS a MMS)</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Upozornění"</string>
+    <string name="snooze">Odložit</string>
+    <string name="snooze_time">Čas odložení</string>
+    <string name="social">Sociální sítě</string>
+    <string name="solarized">Solarizovaný</string>
+    <string name="song_title">Název skladby</string>
+    <string name="sort_by">Seřadit podle</string>
+    <string name="sort_numeric_parts">Řadit číselné sekvence dle hodnoty</string>
+    <string name="sort_randomly">Seřadit náhodně</string>
+    <string name="source">Zdroj</string>
+    <string name="source_and_destination_same">Zdrojová a cílová složka nemohou být stejné</string>
+    <string name="source_file_doesnt_exist">Zdrojový soubor %s neexistuje</string>
+    <string name="start_free_trial">Zahájit bezplatnou zkušební dobu</string>
+    <string name="start_name_with_surname">Nejprve příjmení</string>
+    <string name="start_week_on">Začátek týdne</string>
+    <string name="startup">Po spuštění</string>
+    <string msgid="4139871816613051306" name="state_empty">"Prázdné"</string>
+    <string msgid="5834637030682409883" name="state_off">"Vypnuto"</string>
+    <string msgid="1490883874751719580" name="state_on">"Zapnuto"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="stetho_title">Stetho (ladění databází)</string>
+    <string name="stop_playback_after_current_song">Zastavit přehrávání po aktuální skladbě</string>
+    <string name="stop_showing_excluded">Přestat zobrazovat vyloučené</string>
+    <string name="stop_showing_hidden">Přestat zobrazovat skryté</string>
+    <string name="storage">Úložiště</string>
+    <string name="string_to_add">Text k přidání</string>
+    <string name="subsampling_title">Subsampling Scale Image View (zoomovatelné zobrazení obrázků)</string>
+    <string name="sunday">neděle</string>
+    <string name="sunday_first">Začátek týdne v neděli</string>
+    <string name="sunday_letter">N</string>
+    <string name="sunday_short">ne</string>
+    <string name="support">Podpora</string>
+    <string name="surname">Příjmení</string>
+    <string name="swap_prev_next">Zaměnit tlačítka sluchátek pro předchozí/následující skladbu</string>
+    <string msgid="2561197295334830845" name="switch_role">"Přepnout"</string>
+    <string name="system_default">Podle systému</string>
+    <string name="system_folder_copy_restriction">Systém neumožňuje kopírování do této složky, vyberte prosím jinou</string>
+    <string name="system_folder_restriction">Systém neumožňuje operaci v této složce, vyberte prosím jinou</string>
+    <string name="system_service_disabled">Systémová služba pro výběr souborů a složek není k dispozici</string>
+    <string name="system_sounds">Systémové zvuky</string>
+    <string msgid="1672349317127674378" name="tab">"Karta"</string>
+    <string name="take_photo">Pořídit fotku</string>
+    <string msgid="5946805113151406391" name="template_percent">"<ns2:g id="PERCENTAGE">%1$d</ns2:g> procent."</string>
+    <string name="temporarily_show_excluded">Dočasně zobrazit vyloučené</string>
+    <string name="temporarily_show_hidden">Dočasně zobrazit skryté</string>
+    <string name="text">Text</string>
+    <string name="text_color">Barva písma</string>
+    <string name="thank_you">Děkujeme</string>
+    <string name="thank_you_short">Děkujeme</string>
+    <string name="theme">Motiv aplikace</string>
+    <string name="theme_and_colors">Motiv a barvy</string>
+    <string name="third_party_licences">Licence třetích stran</string>
+    <string name="three">Tři</string>
+    <string name="thumbnails">Miniatury</string>
+    <string name="thursday">čtvrtek</string>
+    <string name="thursday_letter">Č</string>
+    <string name="thursday_short">čt</string>
+    <string name="time_remaining">Zbývající čas: \n%s</string>
+    <string name="title">Název</string>
+    <string name="title_is_not_available">Pokud je název skladby neznámý</string>
+    <string name="today">Dnes</string>
+    <string name="toggle_filename">Přepnout viditelnost názvů souborů</string>
+    <string name="tomorrow">Zítra</string>
+    <string name="too_many_incorrect_attempts">Příliš mnoho nesprávných pokusů o odemknutí. \nZkuste to znovu za %d sekund.</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"popisek"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"zobrazit popisek"</string>
+    <string name="track_count">Počet skladeb</string>
+    <string name="track_number">Číslo stopy</string>
+    <string name="track_on_disk">%1$d.%2$s</string>
+    <string name="track_queue">Fronta skladeb</string>
+    <string name="tracks">Skladby</string>
+    <string name="translation">Překlad</string>
+    <string name="translation_arabic">Arabština</string>
+    <string name="translation_azerbaijani">Ázerbájdžánština</string>
+    <string name="translation_basque">Baskičtina</string>
+    <string name="translation_belarusian">Běloruština</string>
+    <string name="translation_bengali">Bengálština</string>
+    <string name="translation_breton">Bretonština</string>
+    <string name="translation_bulgarian">Bulharština</string>
+    <string name="translation_catalan">Katalánština</string>
+    <string name="translation_central_kurdish">Centrální kurdština</string>
+    <string name="translation_chinese_cn">Čínština (zjednodušená)</string>
+    <string name="translation_chinese_hk">Čínština (Hong Kong)</string>
+    <string name="translation_chinese_tw">Čínština (tradiční)</string>
+    <string name="translation_chuvash">Čuvaština</string>
+    <string name="translation_croatian">Chorvatština</string>
+    <string name="translation_czech">Čeština</string>
+    <string name="translation_danish">Dánština</string>
+    <string name="translation_dutch">Nizozemština</string>
+    <string name="translation_english">Angličtina</string>
+    <string name="translation_esperanto">Esperanto</string>
+    <string name="translation_finnish">Finština</string>
+    <string name="translation_french">Francouzština</string>
+    <string name="translation_galician">Galicijština</string>
+    <string name="translation_german">Němčina</string>
+    <string name="translation_greek">Řečtina</string>
+    <string name="translation_gujarati">Gudžarátština</string>
+    <string name="translation_hebrew">Hebrejština</string>
+    <string name="translation_hindi">Hindština</string>
+    <string name="translation_hungarian">Maďarština</string>
+    <string name="translation_indonesian">Indonéština</string>
+    <string name="translation_italian">Italština</string>
+    <string name="translation_japanese">Japonština</string>
+    <string name="translation_kabyle">Kabylština</string>
+    <string name="translation_korean">Korejština</string>
+    <string name="translation_latvian">Lotyština</string>
+    <string name="translation_lithuanian">Litevština</string>
+    <string name="translation_nepali">Nepálština</string>
+    <string name="translation_norwegian">Norština</string>
+    <string name="translation_persian">Perština</string>
+    <string name="translation_polish">Polština</string>
+    <string name="translation_portuguese">Portugalština</string>
+    <string name="translation_romanian">Rumunština</string>
+    <string name="translation_russian">Ruština</string>
+    <string name="translation_serbian">Srbština</string>
+    <string name="translation_slovak">Slovenština</string>
+    <string name="translation_slovenian">Slovinština</string>
+    <string name="translation_spanish">Španělština</string>
+    <string name="translation_swedish">Švédština</string>
+    <string name="translation_tamil">Tamilština</string>
+    <string name="translation_turkish">Turečtina</string>
+    <string name="translation_ukrainian">Ukrajinština</string>
+    <string name="translation_vietnamese">Vietnamština</string>
+    <string name="translation_welsh">Velština</string>
+    <string name="transparent">Průhledné</string>
+    <string name="transparent_color">Průhledná barva</string>
+    <string name="trial_expired">Zkušební doba vypršela</string>
+    <string name="trial_expires_soon">Vaše zkušební doba brzy vyprší.</string>
+    <string name="tuesday">úterý</string>
+    <string name="tuesday_letter">Ú</string>
+    <string name="tuesday_short">út</string>
+    <string name="two">Dvě</string>
+    <string name="type_2_characters">Zadejte alespoň 2 znaky pro zahájení hledání.</string>
+    <string name="unblock">Odblokovat</string>
+    <string name="unblock_contact">Odblokovat kontakt</string>
+    <string name="unblock_contact_fail">Kontakt se nepodařilo odblokovat</string>
+    <string name="unblock_contact_success">Kontakt odblokován</string>
+    <string name="undo">Zpět</string>
+    <string name="undo_changes">Vrátit změny</string>
+    <string name="undo_changes_confirmation">Opravdu chcete vrátit změny?</string>
+    <string name="uneven_grid">Nerovnoměrná mřížka</string>
+    <string name="unhide">Odkrýt</string>
+    <string name="unhide_folder">Odkrýt složku</string>
+    <string name="unknown">Neznámé</string>
+    <string name="unknown_error_occurred">Vyskytla se neznámá chyba</string>
+    <string name="unlock_folder">Odemknout složku</string>
+    <string name="unlock_for_one_final_day">Odemknout aplikaci na poslední jeden den</string>
+    <string name="unpin_item">Odepnout položku</string>
+    <string name="update_thank_you">Aktualizujte prosím aplikaci Poděkování Fossify na nejnovější verzi</string>
+    <string name="updating">Upravuje se…</string>
+    <string name="upgrade">Stáhnout</string>
+    <string name="upgrade_calendar">Lokálně uložené události musíte přenést ručně, exportováním do .ics souboru a následně je naimportovat. Tlačítka pro export/import najdete v nabídce na hlavní obrazovce.</string>
+    <string name="usb">USB</string>
+    <string name="usb_detected">Zdá se, že ke svému zařízení máte připojeno USB zařízení. Pro správné zobrazení jeho souborů jsou potřeba další oprávnění.</string>
+    <string name="use_24_hour_time_format">Použít 24hodinový formát času</string>
+    <string msgid="6524145989441579428" name="use_biometric_label">"Použít biometrii"</string>
+    <string msgid="5385448280139639016" name="use_biometric_or_screen_lock_label">"Použít biometrii nebo zámek obrazovky"</string>
+    <string name="use_custom_sorting">Použít vlastní třídění</string>
+    <string name="use_default">Použít výchozí</string>
+    <string name="use_english_language">Použít angličtinu</string>
+    <string msgid="6533512708069459542" name="use_face_label">"Použít obličej"</string>
+    <string msgid="2116180187159450292" name="use_face_or_screen_lock_label">"Použít odemknutí obličejem nebo zámek obrazovky"</string>
+    <string msgid="6961788485681412417" name="use_fingerprint_label">"Použít otisk prstu"</string>
+    <string msgid="7577690399303139443" name="use_fingerprint_or_screen_lock_label">"Použít otisk prstu nebo zámek obrazovky"</string>
+    <string name="use_for_this_album">Použít pouze pro toto album</string>
+    <string name="use_for_this_folder">Použít pouze pro tuto složku</string>
+    <string name="use_for_this_playlist">Použít pouze pro tento seznam skladeb</string>
+    <string name="use_same_snooze">Vždy použít stejný čas odložení</string>
+    <string msgid="5459869335976243512" name="use_screen_lock_label">"Použít zámek obrazovky"</string>
+    <string name="value">Hodnota</string>
+    <string name="value_cannot_be_empty">Hodnota nesmí být prázdná</string>
+    <string name="value_copied_to_clipboard">Hodnota byla zkopírována do schránky</string>
+    <string name="value_copied_to_clipboard_show">Hodnota byla zkopírována do schránky: \n%s</string>
+    <string name="version_placeholder">Verze %s</string>
+    <string name="vibrate_on_button_press">Vibrovat při stisku tlačítka</string>
+    <string name="view_contact">Zobrazit údaje kontaktu</string>
+    <string name="view_contact_details">Zobrazit údaje kontaktu</string>
+    <string name="visibility">Viditelnost</string>
+    <string name="voice_recorder_short">Hlasový záznamník</string>
+    <string name="volume">Hlasitost</string>
+    <string name="wallpapers">Tapety</string>
+    <string name="website">Webové stránky</string>
+    <string name="website_label">Pro zdrojové kódy navštivte</string>
+    <string name="wednesday">středa</string>
+    <string name="wednesday_letter">S</string>
+    <string name="wednesday_short">st</string>
+    <string name="week_number_short">týd.</string>
+    <string name="welcome_to_app_name">Vítejte v %s!</string>
+    <string name="whats_new">Co je nového</string>
+    <string name="whats_new_disclaimer">* najdete zde pouze výraznější změny, vždy jsou však doprovázeny i drobnými opravami</string>
+    <string name="white">Bílý</string>
+    <string name="widgets">Widgety</string>
+    <string name="work">Práce</string>
+    <string name="work_fax">Pracovní fax</string>
+    <string name="wrong_folder_selected">Vybrána nesprávná složka. Prosím, vyberte cestu „%s“</string>
+    <string name="wrong_pattern">Nesprávný vzor</string>
+    <string name="wrong_pin">Nesprávný PIN</string>
+    <string name="wrong_root_selected">Zvolena nesprávná složka. Prosím, vyberte kořenový adresář SD karty</string>
+    <string name="wrong_root_selected_usb">Zvolena nesprávná složka, vyberte prosím kořenový adresář USB zařízení</string>
+    <string name="year">Rok</string>
+    <string name="yes">Ano</string>
+    <string name="yesterday">Včera</string>
+    <string name="your_sounds">Vaše zvuky</string>
+    <string name="zero">Nula</string>
+    <string name="zip4j_title">Zip4j (komprese a dekomprese ZIP)</string>
+</resources>

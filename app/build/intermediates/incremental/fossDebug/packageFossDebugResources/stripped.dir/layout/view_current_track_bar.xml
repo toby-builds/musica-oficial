@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<org.fossify.musicplayer.views.CurrentTrackBar xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/current_track_bar"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/apple_mini_player_height"
+    android:layout_alignParentBottom="true"
+    android:visibility="gone"
+    tools:visibility="visible">
+
+    <ImageView
+        android:id="@+id/current_track_image"
+        android:layout_width="@dimen/apple_mini_cover_size"
+        android:layout_height="@dimen/apple_mini_cover_size"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/apple_margin_horizontal"
+        android:layout_marginEnd="@dimen/apple_row_gap"
+        android:importantForAccessibility="no" />
+
+    <org.fossify.musicplayer.views.MarqueeTextView
+        android:id="@+id/current_track_label"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/apple_mini_player_height"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@+id/current_track_play_pause"
+        android:layout_toEndOf="@+id/current_track_image"
+        android:fontFamily="@font/inter"
+        android:gravity="center_vertical"
+        android:letterSpacing="-0.02"
+        android:maxLines="1"
+        android:paddingEnd="@dimen/apple_row_gap"
+        android:textSize="@dimen/apple_text_track_title"
+        android:textStyle="bold"
+        tools:text="Noche de Neon" />
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/current_track_play_pause"
+        android:layout_width="@dimen/apple_mini_control_size"
+        android:layout_height="@dimen/apple_mini_control_size"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/apple_margin_horizontal"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:scaleType="fitCenter"
+        app:lottie_autoPlay="false"
+        app:lottie_loop="false"
+        app:lottie_rawRes="@raw/playpause" />
+
+    <View
+        android:id="@+id/current_track_divider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/apple_separator_height"
+        android:layout_alignParentTop="true"
+        android:background="@color/apple_separator"
+        android:importantForAccessibility="no" />
+
+</org.fossify.musicplayer.views.CurrentTrackBar>

@@ -1,0 +1,1365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools" xmlns:ns2="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="albums_plural">
+        <item quantity="one">Album %d</item>
+        <item quantity="other">%d album</item>
+    </plurals>
+    <plurals name="by_days">
+        <item quantity="one">egun %d-ez</item>
+        <item quantity="other">%d egunez</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="one">ordubetez</item>
+        <item quantity="other">%d orduz</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="one">minutu %d-ez</item>
+        <item quantity="other">%d minutuz</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="one">hilabetez</item>
+        <item quantity="other">%d hilabetez</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="one">segundo %d-ez</item>
+        <item quantity="other">%d segundoz</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="one">astebetez</item>
+        <item quantity="other">%d astez</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="one">urtebetez</item>
+        <item quantity="other">%d urtez</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="one">zutabe %d</item>
+        <item quantity="other">%d zutabe</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">egun %d</item>
+        <item quantity="other">%d egun</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="one">egun %d lehenago</item>
+        <item quantity="other">%d egun lehenago</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="one">kontaktu %d</item>
+        <item quantity="other">%d kontaktu</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="one">elementu %d</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="one">ABISUA: Karpeta %d ezabatuko duzu</item>
+        <item quantity="other">ABISUA: %d karpeta ezabatuko dituzu</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="one">Elementu %d ezabatzen</item>
+        <item quantity="other">%d elementu ezabatzen</item>
+    </plurals>
+    <plurals name="files_saved">
+        <item quantity="one">Fitxategia behar bezala gorde da</item>
+        <item quantity="other">Fitxategiak behar bezala gorde dira</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">ordubete</item>
+        <item quantity="other">%d ordu</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="one">ordubete lehenago</item>
+        <item quantity="other">%d ordu lehenago</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="one">egun %d barru</item>
+        <item quantity="other">%d egun barru</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="one">ordubete barru</item>
+        <item quantity="other">%d ordu</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="one">minutu %d barru</item>
+        <item quantity="other">%d minutu barru</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="one">hilabete barru</item>
+        <item quantity="other">%d hilabete barru</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="one">segundo %d barru</item>
+        <item quantity="other">%d segundo barru</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="one">astebete barru</item>
+        <item quantity="other">%d aste barru</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="one">urtebete barru</item>
+        <item quantity="other">%d urte barru</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">Elementu %d</item>
+        <item quantity="other">%d elementu</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">minutu %d</item>
+        <item quantity="other">%d minutu</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="one">minutu %d lehenago</item>
+        <item quantity="other">%d minutu lehenago</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="one">hilabete</item>
+        <item quantity="other">%d hilabete</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="one">hilabete lehenago</item>
+        <item quantity="other">%d hilabete lehenago</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="one">elementu %d zakarrontzira mugitzen</item>
+        <item quantity="other">%d elementu zakarrontzira mugitzen</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d jakinarazpen berri</item>
+    <item quantity="other">%d jakinarazpen berri</item>
+  </plurals>
+    <plurals name="row_counts">
+        <item quantity="one">errenkada %d</item>
+        <item quantity="other">%d errenkada</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="one">segundo %d</item>
+        <item quantity="other">%d segundo</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="one">segundo %d lehenago</item>
+        <item quantity="other">%d segundo lehenago</item>
+    </plurals>
+    <plurals name="tracks_plural">
+        <item quantity="one">abesti %d</item>
+        <item quantity="other">%d abesti</item>
+    </plurals>
+    <plurals name="trial_expires_days">
+        <item quantity="one">Zure proba garaia egun %d-ean iraungiko da.</item>
+        <item quantity="other">Zure proba garaia %d egunetan iraungiko da.</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="one">astebete</item>
+        <item quantity="other">%d aste</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="one">astebete lehenago</item>
+        <item quantity="other">%d aste lehenago</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="one">urtebete</item>
+        <item quantity="other">%d urte</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="one">urtebete lehenago</item>
+        <item quantity="other">%d urte lehenago</item>
+    </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Joan orri nagusira"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Joan gora"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Aukera gehiago"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Eginda"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Ikusi guztiak"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Aukeratu aplikazio bat"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"DESAKTIBATU"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"AKTIBATU"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt +"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ktrl +"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"ezabatu"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"sartu"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Funtzioa +"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta +"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Maius +"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"zuriunea"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym +"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Menua +"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Bilatu…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Garbitu kontsulta"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Bilaketa-kontsulta"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Bilatu"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Bidali kontsulta"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Ahozko bilaketa"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Partekatu honekin"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Partekatu <ns2:g id="APPLICATION_NAME">%s</ns2:g> aplikazioarekin"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Tolestu"</string>
+    <string name="about">Honi buruz</string>
+    <string name="about_footer">❤️ ️rekin egina Eslovakian</string>
+    <string name="accent_color_black_and_white">Gai beltzaren eta zuriaren kolore orokorra</string>
+    <string name="accent_color_white">Gai zuriaren kolore orokorra</string>
+    <string name="access_storage_prompt">Eman gure aplikazioari zure fitxategi guztietarako sarbidea, baliteke hura gabe ondo ez funtzionatzea.</string>
+    <string name="add_a_blocked_number">Gehitu blokeatutako zenbakia</string>
+    <string name="add_blocked_number_helper_text">Sartu zenbaki bat edo eredu bat (adibidez, *12345*, +1*8888) ereduarekin bat datozen zenbakietatik dei eta mezu guztiak blokeatzeko.</string>
+    <string name="add_contact">Gehitu kontaktua</string>
+    <string name="add_favorites">Gehitu gogokoak</string>
+    <string name="add_file_to_playlist">Gehitu fitxategia erreprodukzio zerrendari</string>
+    <string name="add_fingerprint">Gehitu hatz-marka</string>
+    <string name="add_folder_to_playlist">Gehitu karpeta erreprodukzio zerrendari</string>
+    <string name="add_new_sound">Gehitu soinu berria</string>
+    <string name="add_number_to_contact">Gehitu zenbakia kontaktuari</string>
+    <string name="add_password">Gehitu pasahitza</string>
+    <string name="add_to_existing_contact">Gehitu lehendik dagoen kontaktu bati</string>
+    <string name="add_to_favorites">Gehitu gogokoetara</string>
+    <string name="add_to_playlist">Gehitu erreprodukzio-zerrendari</string>
+    <string name="add_to_queue">Gehitu ilarari</string>
+    <string name="additional_info">Informazio gehigarria</string>
+    <string name="alarm">Alarma</string>
+    <string name="alarm_goes_off_in">Alarma itzaltzeko geratzen den denbora:\n%s</string>
+    <string name="alarm_warning">Ziurtatu alarma ondo dabilela. Arazoak egon daitezke bateria aurreztearekin zerikusia duten sistemaren murrizketak direla-eta.</string>
+    <string name="album">Albuma</string>
+    <string name="album_count">Album kopurua</string>
+    <string name="albums">Albumak</string>
+    <string name="all_fossify_apps">Fossifyren aplikazio guztiak</string>
+    <string name="all_songs">Abesti guztiak</string>
+    <string name="all_songs_cannot_be_deleted">\'Abesti guztiak\' erreprodukzio-zerrenda ezin da ezabatu</string>
+    <string name="all_tracks">Abesti guztiak</string>
+    <string name="allow_access_more_media">Baimendu multimedia gehiagorako sarbidea</string>
+    <string name="allow_alarm_scheduled_messages">Aplikazioari barruko alarmetara sartzeko baimena eman behar diozu, bestela, ezin izango ditu programatutako mezuak bidali.</string>
+    <string name="allow_alarm_sleep_timer">Aplikazioari barruko alarmetara sartzeko baimena eman behar diozu, bestela ezin izango du aplikazioa itzali lo tenporizadorearen ondoren.</string>
+    <string name="allow_full_screen_notifications_incoming_calls">Aplikazioari pantaila osoko jakinarazpenak bistaratzeko baimena eman behar diozu, bestela, sarrerako dei batzuk galduko dituzu.</string>
+    <string name="allow_full_screen_notifications_reminders">Aplikazioari pantaila osoko jakinarazpenak bistaratzeko baimena eman behar diozu, bestela abisu batzuk galduko dituzu.</string>
+    <string name="allow_location_permission">Aplikazioari zure kokapena sartzen utzi behar diozu, bestela ez du ezagutuko.</string>
+    <string name="allow_notifications_files">Aplikazioari jakinarazpenak bistaratzeko baimena eman behar diozu, bestela ezin izango du aurrerapen-barra erakutsi.</string>
+    <string name="allow_notifications_incoming_calls">Aplikazioari jakinarazpenak bistaratzeko baimena eman behar diozu, bestela, ezin ditu sarrerako deiak erakutsi.</string>
+    <string name="allow_notifications_incoming_messages">Aplikazioari jakinarazpenak bistaratzeko baimena eman behar diozu, bestela, ezin ditu sarrerako mezuak erakutsi.</string>
+    <string name="allow_notifications_music_player">Aplikazioari jakinarazpenak bistaratzeko baimena eman behar diozu, bestela, ezin ditu abestiak erreproduzitu.</string>
+    <string name="allow_notifications_reminders">Aplikazioari jakinarazpenak bistaratzeko baimena eman behar diozu, bestela, ezin ditu abisuak erakutsi.</string>
+    <string name="allow_notifications_voice_recorder">Aplikazioari jakinarazpenak bistaratzeko baimena eman behar diozu, bestela ezin du audioa grabatu.</string>
+    <string name="altitude">Altitudea</string>
+    <string name="always">Beti</string>
+    <string name="an_error_occurred">Errorea gertatu da: %s</string>
+    <string name="android_lame_title">AndroidLame (mp3 kodetzailea)</string>
+    <string name="anniversary">Urteurrena</string>
+    <string name="apng_title">APNG Android (WebP animatuen aukera)</string>
+    <string name="app_corrupt">Aplikazioa hondatuta</string>
+    <string name="app_font">Aplikazioaren letra mota</string>
+    <string name="app_icon_color">Aplikazioaren ikonoaren kolorea</string>
+    <string name="app_icon_color_warning">Kontuz: baliteke abiarazle batzuek aplikazioaren ikonoen pertsonalizazioa behar bezala ez kudeatzea. Ikonoa desagertzen bada, saiatu aplikazioa abiarazten Google Play edo widget baten bidez, eskuragarri badago. Abiarazi ondoren, lehenetsi #106D1F ikono berdearen kolore lehenetsia. Muturreko kasuetan, baliteke aplikazioa berriro instalatzea beharrezkoa izatea.</string>
+    <string name="app_launcher_name">Toby Music</string>
+    <string name="app_launcher_short">Aplikazio abiarazlea</string>
+    <string name="app_on_sd_card">Badirudi aplikazioa SD txartel batean instalatu duzula, horrek aplikazioen widgetak erabilgarri egotea ekiditen du. Ezingo dituzu erabilgarri dauden widgeten zerrendan ikusi. Sistemaren muga da, beraz, widgetak erabili nahi badituzu, aplikazioa barneko biltegiratzera mugitu behar duzu.</string>
+    <string name="app_version">Aplikazioaren bertsioa: %s</string>
+    <string name="append">Erantsi honekin: \'_1\'</string>
+    <string name="append_filenames">Gehitu testua fitxategi-izenen ondoren</string>
+    <string name="apply_to_all">Aplikatu guztiei</string>
+    <string name="apply_to_all_apps">Aplikatu gaiak Fossify aplikazio guztietan</string>
+    <string name="april">Apirila</string>
+    <string name="april_short">Api.</string>
+    <string name="are_you_sure_delete">Ziur zaude elementu hau ezabatu nahi duzula?</string>
+    <string name="are_you_sure_recycle_bin">Ziur zaude elementu hau zakarrontzira mugitu nahi duzula?</string>
+    <string name="artist">Artista</string>
+    <string name="artist_name">Artistaren izena</string>
+    <string name="artists">Artistak</string>
+    <string name="ascending">Gorantz</string>
+    <string name="at_start">Hasieran</string>
+    <string name="audio">Audio</string>
+    <string name="audio_record_view_title">Audio Record View (audio-bistaratzea)</string>
+    <string name="august">Abuztua</string>
+    <string name="august_short">Abu,</string>
+    <string name="authenticate">Egiaztatu</string>
+    <string name="authentication_blocked">Autentifikazioa blokeatuta, saiatu berriro geroago</string>
+    <string name="authentication_failed">Autentifikazioak huts egin du</string>
+    <string name="auto_light_dark_theme">Argia / Iluna automatikoa</string>
+    <string name="auto_theme">Automatikoa</string>
+    <string msgid="389117264260014992" name="autofill">"Betetze automatikoa"</string>
+    <string name="autofittextview_title">AutoFitTextView (testuaren tamaina aldatzeko)</string>
+    <string name="back">Atzera</string>
+    <string name="background_color">Hondoaren kolorea</string>
+    <string name="backups">Babeskopiak</string>
+    <string name="badge_deprecated">(zaharkitua)</string>
+    <string name="before_asking_question">Galdera bat egin aurretik, irakurri</string>
+    <string name="before_asking_question_read_faq">Galdera bat egin aurretik, begiratu aplikazioaren ezarpenetan eta Ohiko galderak atala irakur ezazu. Konponbidea hor egon liteke.</string>
+    <string msgid="2102429900219199821" name="biometric_or_screen_lock_prompt_message">"Aurrera egiteko, erabili sistema biometrikoak edo pantailaren blokeoa"</string>
+    <string msgid="1160635338192065472" name="biometric_prompt_message">"Aurrera egiteko, erabili sistema biometrikoak"</string>
+    <string name="biometrics">Biometria</string>
+    <string name="birthday">Urtebetetzea</string>
+    <string name="black_white">Zuri-beltza</string>
+    <string name="block_confirmation">Ziur zaude \"%s\" blokeatu nahi duzula?</string>
+    <string name="block_contact">Blokeatu kontaktua</string>
+    <string name="block_contact_fail">Ezin izan da kontaktua blokeatu</string>
+    <string name="block_contact_success">Kontaktua blokeatu da</string>
+    <string name="block_hidden_calls">Blokeatu ezkutuko zenbakietako deiak</string>
+    <string name="block_hidden_messages">Blokeatu ezkutuko zenbakien mezuak</string>
+    <string name="block_number">Blokeatu zenbakia</string>
+    <string name="block_numbers">Blokeatu zenbakiak</string>
+    <string name="block_unknown_calls">Blokeatu kontaktuetan ez dauden zenbakien deiak</string>
+    <string name="block_unknown_messages">Blokeatu kontaktuetan ez dauden zenbakien mezuak</string>
+    <string name="blocked_numbers">Blokeatutako zenbakiak</string>
+    <string name="bottom_navigation_bar_color">Beheko nabigazio-barraren kolorea</string>
+    <string name="bottomsheet_action_collapse">Tolestu</string>
+    <string name="bottomsheet_action_collapse_description">Tolestu pantailaren behealdean ainguratutako orria</string>
+    <string name="bottomsheet_action_expand">Zabaldu</string>
+    <string name="bottomsheet_action_expand_description">Zabaldu pantailaren behealdean ainguratutako orria</string>
+    <string name="bottomsheet_action_expand_halfway">Zabaldu erdiraino</string>
+    <string name="bottomsheet_action_half_expand_description">Zabaldu pantailaren behealdean ainguratutako orriaren erdia</string>
+    <string name="bottomsheet_drag_handle_content_description">Arrastatzeko kontrol-puntua</string>
+    <string name="bottomsheet_state_collapsed">Tolestuta</string>
+    <string name="bottomsheet_state_expanded">Zabalduta</string>
+    <string name="bottomsheet_state_half_expanded">Erdi zabalduta</string>
+    <string name="calculator_short">Kalkulagailua</string>
+    <string name="calendar_short">Egutegia</string>
+    <string name="call">Deitu</string>
+    <string name="call_contact">Kontaktuari deitu</string>
+    <string name="call_from_sim_1">Deitu 1. SIMetik</string>
+    <string name="call_from_sim_2">Deitu 2. SIMetik</string>
+    <string name="call_history_tab">Deien historia</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Erantzun"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Bideoa"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Baztertu"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Amaitu deia"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Sarrerako deia"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Deia abian da"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Sarrerako dei bat bistaratzen"</string>
+    <string name="call_person">%s deitu</string>
+    <string name="camera">Kamera</string>
+    <string name="camera_short">Kamera</string>
+    <string name="cancel">Utzi</string>
+    <string name="cannot_be_undone">Ekintza hau ezin da desegin.</string>
+    <string name="cannot_hide_files">Android 11tik hasita, ezin dituzu horrelako fitxategiak eta karpetak ezkutatu</string>
+    <string name="cannot_rename_folder">Ezin da karpeta honi izena aldatu</string>
+    <string name="change_color">Aldatu kolorea</string>
+    <string name="change_cover_image">Aldatu azaleko argazkia</string>
+    <string name="change_date_and_time_format">Aldatu data- eta ordu-formatua</string>
+    <string name="change_filter">Aldatu iragazkia</string>
+    <string name="change_order">Aldatu ordena</string>
+    <string name="change_view_type">Aldatu ikuspegi mota</string>
+    <string name="changing_color_description">Kolorea aldatzen baduzu Pertsonalizatutako gaiara aldatuko da</string>
+    <string name="character_counter_content_description">%1$d/%2$d karaktere idatzi dira</string>
+    <string name="character_counter_overflowed_content_description">Karaktere-muga gainditu da: %1$d/%2$d</string>
+    <string name="choose_contact">Aukeratu kontaktua</string>
+    <string name="choose_file">Aukeratu fitxategia</string>
+    <string name="choose_photo">Hautatu argazkia</string>
+    <string name="choose_video">Aukeratu bideoa</string>
+    <string name="clear_cache">Garbitu cachea</string>
+    <string name="clear_text_end_icon_content_description">Garbitu testua</string>
+    <string name="click_select_destination">Egin klik hemen helburua hautatzeko</string>
+    <string name="clock_short">Erlojua</string>
+    <string name="close">Itxi</string>
+    <string msgid="406453423630273620" name="close_drawer">"Itxi nabigazio-menua"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Itxi orria"</string>
+    <string name="color_customization">Begiratu eta sentitu</string>
+    <string name="column_count">Zutabe kopurua</string>
+    <string name="commonmark_title">CommonMark (Markdown analizatzailea)</string>
+    <string name="commons_csv_title">Apache Commons CSV (CSV analizatzailea)</string>
+    <string name="confirm_calling_person">Berretsi %s deitzea</string>
+    <string name="confirm_create_doc_for_new_folder_text">Sakatu \'&lt;b>Gorde&lt;/b>\' hurrengo pantailaren behealdean karpeta berria sortzeko.</string>
+    <string msgid="5912733858573823945" name="confirm_device_credential_password">"Erabili pasahitza"</string>
+    <string name="confirm_folder_access_title">Berretsi karpetarako sarbidea</string>
+    <string name="confirm_selection">Berretsi hautaketa</string>
+    <string name="confirm_storage_access_android_text">Mesedez, baimendu aplikazioari hurrengo pantailan hautatutako biltegian sartzea beheko \'Erabili karpeta hau\' sakatuta.</string>
+    <string name="confirm_storage_access_android_text_specific">Mesedez, baimendu hurrengo pantailako \'&lt;b>%s&lt;/b>\' atzitzea beheko \'&lt;b>Erabili karpeta hau&lt;/b>\' sakatuta.</string>
+    <string name="confirm_storage_access_restricted_text">Sistemaren murrizketak direla eta, karpeta hau ez dago erabilgarri.</string>
+    <string name="confirm_storage_access_restricted_text_not_found">Ezin izan da fitxategi-kudeatzeko sistemako aplikaziorik aurkitu.</string>
+    <string name="confirm_storage_access_restricted_text_open_system">Sistemaren aplikazioan ireki</string>
+    <string name="confirm_storage_access_text">Hautatu SD txartelaren karpeta nagusia hurrengo pantailan, idazteko baimena emateko</string>
+    <string name="confirm_storage_access_text_sd">SD txartela ez badakusazu, saiatu honekin</string>
+    <string name="confirm_storage_access_title">Baieztatu kanpoko biltegiratzea atzitzea</string>
+    <string name="confirm_usb_storage_access_text">Hautatu USB gailuaren karpeta nagusia hurrengo pantailan, baimena emateko</string>
+    <string name="contact_details">Kontaktuaren xehetasunak</string>
+    <string name="contacts_short">Kontaktuak</string>
+    <string name="contacts_tab">Kontaktuak</string>
+    <string name="contributors">Laguntzaileak</string>
+    <string name="contributors_label"><![CDATA[Zerrenda honek Fossify suiteko edozein aplikaziori nabarmen lagundu dioten guztiak biltzen ditu, ez hau bakarrik. Itzulpenak boluntarioek kudeatzen dituzte,\n\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Esan iezaguzu zuk ere lagundu nahi baduzu. Itzultzeko gida <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">webgune honetan</a> helbidean dago, edo jar zaitez gurekin harremanetan <a href="mailto:hello@fossify.org">hello@fossify.org-en galderarik baduzu</a>.\n\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Eskerrik asko laguntzaile guztiei eta gainerako laguntzaileei!]]></string>
+    <string name="copy">Kopiatu</string>
+    <string name="copy_failed">Ezin izan dira fitxategiak kopiatu</string>
+    <string name="copy_move">Kopiatu / Mugitu</string>
+    <string name="copy_move_failed">Errorea gertatu da</string>
+    <string name="copy_number_to_clipboard">Kopiatu zenbakia arbelera</string>
+    <string name="copy_to">Kopiatu hona</string>
+    <string name="copy_to_clipboard">Kopiatu arbelera</string>
+    <string name="copying">Kopiatu…</string>
+    <string name="copying_success">Fitxategiak ondo kopiatu dira</string>
+    <string name="copying_success_one">Fitxategia ongi kopiatu da</string>
+    <string name="copying_success_partial">Fitxategi batzuk ezin izan dira kopiatu</string>
+    <string name="copyright">v %1$s \nCopyright © Fossify %2$d</string>
+    <string name="could_not_create_file">Ezin izan da %s fitxategia sortu</string>
+    <string name="could_not_create_folder">Ezin izan da %s karpeta sortu</string>
+    <string name="create_new">Sortu berria</string>
+    <string name="create_new_contact">Sortu kontaktu berria</string>
+    <string name="create_new_folder">Sortu karpeta berria</string>
+    <string name="create_new_playlist">Sortu erreprodukzio-zerrenda</string>
+    <string name="create_playlist_from_folder">Sortu erreprodukzio-zerrenda berria karpetatik</string>
+    <string name="create_playlist_from_queue">Sortu erreprodukzio-zerrenda ilaratik</string>
+    <string name="create_playlist_label">Erreprodukzio-zerrenda berri bat sor dezakezu nahi dituzun artistak, albumak edo abestiak hautatuz eta Menua -> Gehitu erreprodukzio-zerrendari erabiliz.</string>
+    <string name="create_shortcut">Sortu lasterbidea</string>
+    <string name="cropper_title">Android Image Cropper (irudia moztu eta biratu)</string>
+    <string name="cryptocurrency">Criptomoneta</string>
+    <string name="custom">Pertsonalizatuta</string>
+    <string name="customize_colors">Pertsonalizatu itxurak</string>
+    <string name="customize_notifications">Pertsonalizatu jakinarazpenak</string>
+    <string name="customize_widget_colors">Pertsonalizatu widgeten koloreak</string>
+    <string name="dark_red">Gorri iluna</string>
+    <string name="dark_theme">Iluna</string>
+    <string name="date_added">Gehitutako data</string>
+    <string name="date_created">Sortze data</string>
+    <string name="date_taken">Ateratze-data</string>
+    <string name="date_time_pattern_info">Eredu hauek erabil ditzakezu fitxategia automatikoki izendatzeko: \n \n%Y - urtea \n%M - hilabetea \n%D - eguna \n%h - ordu \n%m - minutu \n%s - segundo</string>
+    <string name="days_letter">%dd</string>
+    <string name="days_raw">egunak</string>
+    <string name="december">Abendua</string>
+    <string name="december_short">Abe.</string>
+    <string name="default_color">Lehenetsia</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Sarrerak ez du balio"</string>
+    <string msgid="4776854077120974966" name="default_error_msg">"Errore ezezaguna"</string>
+    <string name="default_notification_channel_name">Orain erreproduzitzen</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Leiho gainerakorra"</string>
+    <string name="default_tab_to_open">Aplikazioa hasterakoan irekiko den fitxa</string>
+    <string name="delete">Ezabatu</string>
+    <string name="delete_current_song">Ezabatu uneko abestia</string>
+    <string name="delete_song_warning">OHARRA: Honek hautatutako fitxategiak ezabatuko ditu gailutik, erreprodukzio-zerrenda guztiak barne.</string>
+    <string name="delete_the_files_too">Ezabatu fitxategiak ere</string>
+    <string name="deleting_folder">\'%s\' karpeta ezabatzen</string>
+    <string name="deletion_confirmation">Ziur zaude %s ezabatu nahi d(it)uzula?</string>
+    <string name="deletion_confirmation_short">%s ezabatu?</string>
+    <string name="descending">Beherantz</string>
+    <string name="destination">Helburua</string>
+    <string name="details">Xehetasunak</string>
+    <string name="developer_description">Trepeta pertsonalizagarriak dituzten Android aplikazio soil eta irekiko talde bat, iragarkirik eta alferrikako baimenik gabe.</string>
+    <string name="development">Garapena</string>
+    <string name="device_os">Gailuaren SE: %s</string>
+    <string name="dial_number">Markatzeko zenbakia</string>
+    <string name="dialer_short">Markatzailea</string>
+    <string name="direct_children_count">Azpiko elementuen kopurua</string>
+    <string name="disable_shuffle">Desgaitu nahasketa</string>
+    <string name="discard">Baztertu</string>
+    <string name="disclaimer">Erantzukizuna</string>
+    <string name="dismiss">Baztertu</string>
+    <string name="do_not_ask_again">Ez galdetu berriro saio honetan</string>
+    <string name="do_not_show_again">Ez erakutsi berriro</string>
+    <string name="donate">Dohaintza egin</string>
+    <string name="donate_short">Lagundu iezaguzu &lt;a href=https://play.google.com/store/apps/details?id=org.fossify.thankyou>Fossify Eskerrik asko&lt;/a> erosiz, aplikazioen eginbide guztiak ere desblokeatuko ditu kolorea barne. pertsonalizazioa.</string>
+    <string name="donate_to_fossify">Dohaintza egin Fossify-ri</string>
+    <string name="download">Deskargatu</string>
+    <string name="draw_short">Marrazketa</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Goitibeherako menua"</string>
+    <string name="duration">Iraupena</string>
+    <string name="during_day_at">Egunean zehar ordun honetan: %1$02d:%2$02d</string>
+    <string name="during_day_at_hh_mm">Egunean zehar ordu honetan: hh:mm</string>
+    <string name="edit">Editatu</string>
+    <string name="edit_contact">Editatu kontaktua</string>
+    <string name="edit_with">Editatu honekin</string>
+    <string name="eight">Zortzi</string>
+    <string name="email">Eposta</string>
+    <string name="email_label">Bidali zure iritziak edo iradokizunak hona</string>
+    <string name="empty_and_disable_recycle_bin">Hustu eta desgaitu zakarrontzia</string>
+    <string name="empty_name">Sartu izena</string>
+    <string name="empty_password">Sartu pasahitza</string>
+    <string name="empty_password_new">Sartu pasahitz bat</string>
+    <string name="empty_playlist">Uneko erreprodukzio-zerrenda hutsik dago</string>
+    <string name="empty_recycle_bin">Hustu zakarrontzia</string>
+    <string name="empty_recycle_bin_confirmation">Ziur zaude zakarrontzia hustu nahi duzula? Fitxategiak behin betiko galduko dira.</string>
+    <string name="enable_automatic_backups">Gaitu babeskopia automatikoak</string>
+    <string name="enable_pull_to_refresh">Gaitu behera egin freskatzeko goiko aldetik</string>
+    <string name="enable_shuffle">Gaitu nahasketa</string>
+    <string name="enables_more_customization">Gehiago pertsonalizatzeko aukera ematen du</string>
+    <string name="enter_password">Sartu pasahitza</string>
+    <string name="enter_pin">Sartu PINa</string>
+    <string name="equalizer">Ekualizadorea</string>
+    <string name="error">Errorea: %s</string>
+    <string name="error_a11y_label">Errorea: ez du balio</string>
+    <string name="error_icon_content_description">Errorea</string>
+    <string name="error_message_authentication_expired">Aplikazioa erabiltzeko, hasi saioa</string>
+    <string name="error_message_bad_value">Emandako informazioa ez da zuzena</string>
+    <string name="error_message_concurrent_stream_limit">Gailu gehiegitatik jasotzen ari da soinua</string>
+    <string name="error_message_content_already_playing">Dagoeneko ari da erreproduzitzen eduki hori</string>
+    <string name="error_message_disconnected">Multimedia-aplikaziotik deskonektatu da</string>
+    <string name="error_message_end_of_playlist">Ez dago beste ezer ilaran</string>
+    <string name="error_message_fallback">Arazoren bat izan da. Saiatu geroago.</string>
+    <string name="error_message_info_cancelled">Ezin izan da amaitu ekintza. Saiatu berriro.</string>
+    <string name="error_message_invalid_state">Ezin da egin halakorik une honetan</string>
+    <string name="error_message_io">Emandako informazioaren edo emaitzaren errorea</string>
+    <string name="error_message_not_available_in_region">Ezin da eskuratu eduki hori lurralde honetan</string>
+    <string name="error_message_not_supported">Aplikazio honek ezin du egin halakorik</string>
+    <string name="error_message_parental_control_restricted">Eduki hori blokeatuta dago</string>
+    <string name="error_message_permission_denied">Sarbidea ukatu da</string>
+    <string name="error_message_premium_account_required">Premium-eko sarbidea behar da</string>
+    <string name="error_message_setup_required">Konfiguratu egin behar da</string>
+    <string name="error_message_skip_limit_reached">Ezin da saltatu pista gehiagorik</string>
+    <string name="espresso_title">Espresso (proben laguntzailea)</string>
+    <string name="evalex_title">EvalEx (espresio matematikoen ebaluazioa)</string>
+    <string name="event_bus_title">Event Bus (komunikazioa aplikazioaren barruan)</string>
+    <string name="every_day">Egunero</string>
+    <string name="exclude">Baztertu</string>
+    <string name="exclude_folder">Baztertu karpeta</string>
+    <string name="exclude_folder_description">Karpeta bat baztertzeak barruan dauden audio-fitxategi guztiak bistaratzea eragotziko du. Erreprodukzio-zerrendetan eskuz gehitutako fitxategiek ez dute eraginik izango.</string>
+    <string name="excluded">(baztertuta)</string>
+    <string name="excluded_folders">Baztertutako karpetak</string>
+    <string name="exif">EXIF</string>
+    <string name="exif_removed">EXIF balioak behar bezala kendu dira</string>
+    <string name="exo_download_completed">Osatu da deskarga</string>
+    <string name="exo_download_description">Deskargak</string>
+    <string name="exo_download_downloading">Deskargatzen</string>
+    <string name="exo_download_failed">Ezin izan da deskargatu</string>
+    <string name="exo_download_notification_channel_name">Deskargak</string>
+    <string name="exo_download_paused">Deskargak pausatuta daude</string>
+    <string name="exo_download_paused_for_network">Deskargak sare mugikorrera konektatzeko zain daude</string>
+    <string name="exo_download_paused_for_wifi">Deskargak wifira konektatzeko zain daude</string>
+    <string name="exo_download_removing">Deskargak kentzen</string>
+    <string name="exoplayer_title">ExoPlayer (bideo-erreproduzigailua)</string>
+    <string name="export_blocked_numbers">Esportatu blokeatutako zenbakiak</string>
+    <string name="export_playlist">Esportatu erreprodukzio-zerrenda</string>
+    <string name="export_settings">Esportatu ezarpenak</string>
+    <string name="exporting">Esportatzen…</string>
+    <string name="exporting_failed">Esportazioak huts egin du</string>
+    <string name="exporting_some_entries_failed">Sarrera batzuk esportatzeak huts egin du</string>
+    <string name="exporting_successful">Ondo esportatu da</string>
+    <string name="exposed_dropdown_menu_content_description">Erakutsi goitibeherako menua</string>
+    <string name="exposure_time">Esposizio-denbora</string>
+    <string name="extension">Luzapena</string>
+    <string name="extension_cannot_be_empty">Luzapenak ezin du hutsik egon</string>
+    <string name="extra_large">Oso handia</string>
+    <string name="f_number">F-zenbakia</string>
+    <string msgid="4562557128765735254" name="face_or_screen_lock_prompt_message">"Aurrera egiteko, erabili aurpegia edo pantailaren blokeoa"</string>
+    <string msgid="2282389249605674226" name="face_prompt_message">"Aurrera egiteko, erabili aurpegia"</string>
+    <string name="faq_10_text_commons">Saiatu Google Play aplikazioaren cachea garbitzen eta gailua berrabiarazi. Google Play-ren arazoren bat da, ez aplikazioarena.</string>
+    <string name="faq_10_title_commons">Aplikazioa erosi dut, baina ezin dut beste gailu batean deskargatu.</string>
+    <string name="faq_1_text">Uneko edo gehienezko iraupen testuetan klik egin dezakezu bilatze barraren ondoan, horrek abestia atzera mugituko du, edo aurrera.</string>
+    <string name="faq_1_text_commons">Litekeena da aplikazioa SD txartelera eraman duzulako. Kasu horretan, emandako aplikazioen trepetak ezkutatzen dituen Android sistemaren muga bat dago. Irtenbide bakarra zure gailuaren ezarpenen bidez aplikazioa Barne Biltegira eramatea da.</string>
+    <string name="faq_1_title">Nola aurreratu ditzaket azkar abestiak\?</string>
+    <string name="faq_1_title_commons">Zer dela eta ez dut aplikazioen trepeta hau trepeten zerrendan ikusten?</string>
+    <string name="faq_2_text_commons"><![CDATA["Bai, noski. Aplikazioen berri zabal dezakezu edo iritzi eta balorazio onak eman. Aplikazioak hizkuntza berri batera itzultzen ere lagundu dezakezu edo lehendik dauden itzulpen batzuk eguneratu besterik ez duzu egin. \n                             Itzultzeko gida <a href=https://github.com/FossifyOrg/General-Discussion#contributing-translations>webgune honetan</a> helbidean dago, edo Galderarik baduzu, jarri gurekin harremanetan <a href=mailto:hello@fossify.org>hello@fossify.org</a> helbidera."]]></string>
+    <string name="faq_2_title_commons">Lagundu nahi zaitut, baina ezin dut dirurik eman. Ba al dago beste ezer egin dezaket?</string>
+    <string name="faq_3_text_commons">Ezin duzu. Fitxategiak baieztapen leihoaren ostean ezabatzen dira, ez dago zakarrontzirik.</string>
+    <string name="faq_3_title_commons">Fitxategi batzuk errorez ezabatu ditut, nola berreskura ditzaket?</string>
+    <string name="faq_4_text_commons">Bai, trepeta bat hasierako pantailan arrastatzean trepeten konfigurazio pantaila bat agertzen da. Koloretako karratuak ikusiko dituzu beheko ezkerreko izkinan, sakatu besterik ez duzu kolore berri bat hautatzeko. Gradua erabil dezakezu alfa doitzeko ere.</string>
+    <string name="faq_4_title_commons">Ez zaizkit widgetaren koloreak gustatzen, aldatu ditzaket?</string>
+    <string name="faq_5_text_commons">Benetan ezabatu badira, ezin dituzu leheneratu. Hala ere, lehenespenez zakarrontzia aktibatuta dago eta fitxategiak zakarrontzira eramango ditu ezabatu beharrean.</string>
+    <string name="faq_5_title_commons">Leheneratu al ditzaket nolabait ezabatutako fitxategiak?</string>
+    <string name="faq_6_text_commons">Arazo hau zure abiarazleak ikonoen pertsonalizazioa guztiz onartzen ez duenean sortzen da. Saiatu aplikazioa abiarazten Google Play edo trepeta baten bidez, eskuragarri badago. Abiarazi ondoren, lehenetsi #106D1F ikono berdearen kolore lehenetsia. Muturreko kasuetan, baliteke aplikazioa berriro instalatzea beharrezkoa izatea.</string>
+    <string name="faq_6_title_commons">Aplikazioa abiarazteko ikonoa desagertu egin da. Zer egin dezaket?</string>
+    <string name="faq_7_text_commons">Ordainketak Google-k kudeatzen ditu osorik, eta noizean behin haien sistemak akatsak izaten ditu. Garbitu Google Play aplikazioaren cachea eta berrabiarazi gailua, eta saiatu berriro deskargatzen.</string>
+    <string name="faq_7_title_commons">Dirua nire bankuko kontutik kendu da, baina ezin dut aplikazioa deskargatu. Zer egin dezaket?</string>
+    <string name="faq_9_text_commons">Hori egiteko modu anitz daude. Lehenengoa hautaketa modua abiaraztea da elementu bat luze sakatuz, eta ondoren besteetan klik laburra eginez, hauek hautatzeko. Bigarren modua ordenagailuetan elementuak saguarekin hautatzearen antzekoa da, abiarazi hautatze modua elementu bat luze sakatuz, eta hatza behera arrastatu beste elementu batzuk aukeratzeko. Elementu bat baino gehiago hautatzeko hirugarren modua elementu bat luze sakatzea da, gero beste bat luze sakatzea eta tartean dagoen guztia hautatzen da. Elementu guztiak hautatu nahi badituzu, sakatu luze elementu bat, eta egin klik goiko ezkerreko izkinan dagoen hautatutako elementuen kontagailuan. Horrek dena hautatu edo desautatuko du.</string>
+    <string name="faq_9_title_commons">Nola hauta dezaket hainbat elementu batera?</string>
+    <string name="favorites">Gogokoak</string>
+    <string name="favorites_tab">Gogokoak</string>
+    <string name="february">Otsaila</string>
+    <string name="february_short">Ots.</string>
+    <string name="fee_up_to_pct">Gehienez %1$d%%ko kuota</string>
+    <string name="fetching_songs">Abestiak eskuratzen…</string>
+    <string name="file">Fitxategia</string>
+    <string name="file_already_exists">\"%s\" fitxategia jada badago</string>
+    <string name="file_already_exists_overwrite">\"%s\" fitxategia jada badago. Gainidatzi?</string>
+    <string name="file_manager_short">Fitxategi-kudeatzailea</string>
+    <string name="file_operations">Fitxategi-operazioak</string>
+    <string name="file_saved">Fitxategia ondo gorde da</string>
+    <string name="filename">Fitxategi-izena</string>
+    <string name="filename_cannot_be_empty">Fitxategi-izenak ezin du hutsik egon</string>
+    <string name="filename_invalid_characters">Fitxategi-izenak karaktere baliogabeak ditu</string>
+    <string name="filename_invalid_characters_placeholder">\'%s\' fitxategi-izenak karaktere baliogabeak ditu</string>
+    <string name="filename_without_json">Fitxategi-izena (.json gabe)</string>
+    <string name="filename_without_m3u">Fitxategi-izena (.m3u gabe)</string>
+    <string name="filename_without_txt">Fitxategi-izena (.txt gabe)</string>
+    <string name="filename_without_zip">Fitxategi-izena (.zip gabe)</string>
+    <string name="files_count">Fitxategiak guztira</string>
+    <string name="files_restored_successfully">Fitxategiak ondo leheneratu dira</string>
+    <string name="files_tab">Fitxategiak</string>
+    <string name="filter">Iragazkia</string>
+    <string name="filters_title">Android Photo Filters (irudien filtroak)</string>
+    <string name="fingerprint">Hatz-marka</string>
+    <string msgid="5462024216548165325" name="fingerprint_dialog_icon_description">"Hatz-markaren ikonoa"</string>
+    <string msgid="1072308044213194243" name="fingerprint_dialog_touch_sensor">"Sakatu hatz-marken sentsorea"</string>
+    <string msgid="8216738333501875566" name="fingerprint_error_hw_not_available">"Hatz-marken hardwarea ez dago erabilgarri."</string>
+    <string msgid="6306988885793029438" name="fingerprint_error_hw_not_present">"Gailu honek ez du hatz-marken sentsorerik"</string>
+    <string msgid="7291787166416782245" name="fingerprint_error_lockout">"Saiakera gehiegi egin dira. Saiatu berriro geroago."</string>
+    <string msgid="7520712796891883488" name="fingerprint_error_no_fingerprints">"Ez da erregistratu hatz-markarik."</string>
+    <string msgid="7627716295344353987" name="fingerprint_error_user_canceled">"Erabiltzaileak bertan behera utzi du hatz-marka bidezko eragiketa."</string>
+    <string msgid="3873359464293253009" name="fingerprint_not_recognized">"Ez da ezagutu"</string>
+    <string msgid="8382576858490514495" name="fingerprint_or_screen_lock_prompt_message">"Aurrera egiteko, erabili hatz-marka edo pantailaren blokeoa"</string>
+    <string msgid="7449360011861769080" name="fingerprint_prompt_message">"Aurrera egiteko, erabili hatz-marka"</string>
+    <string name="fingerprint_setup_successfully">Babesa ondo ezarri da. Berrinstalatu aplikazioa berrezartzean arazorik baduzu.</string>
+    <string name="first_name">Izena</string>
+    <string name="five">Bost</string>
+    <string name="flashlight_short">Linterna</string>
+    <string name="focal_length">Foku-distantzia</string>
+    <string name="folder">Karpeta</string>
+    <string name="folder_already_exists">\"%s\" karpeta jada badago</string>
+    <string name="folder_contains_no_audio">Hautatutako karpetak ez du audio fitxategirik barruan</string>
+    <string name="folders">Karpetak</string>
+    <string name="follow_us">Jarrai gaitzazu</string>
+    <string name="font">Letra mota</string>
+    <string name="font_monospace">Tarte bakarrekoa</string>
+    <string name="font_size">Letra-tamaina</string>
+    <string name="force_portrait_mode">Behartu modu bertikala</string>
+    <string name="foreground_color">Aurreko planoaren kolorea</string>
+    <string name="format_phone_numbers">Eman formatu telefono-zenbakiei</string>
+    <string name="four">Lau</string>
+    <string name="frequently_asked_questions">Maiz egindako galderak</string>
+    <string name="friday">Ostirala</string>
+    <string name="friday_letter">O</string>
+    <string name="friday_short">Or</string>
+    <string name="full_name">Izen-abizenak</string>
+    <string name="gallery_short">Galeria</string>
+    <string name="general_settings">Orokorra</string>
+    <string msgid="3791785319221634505" name="generic_error_no_device_credential">"Ez da ezarri PIN koderik, eredurik edo pasahitzik."</string>
+    <string msgid="1807436368654974044" name="generic_error_no_keyguard">"Gailuak ez du onartzen PIN, eredu edo pasahitzik."</string>
+    <string msgid="7309881387583143581" name="generic_error_user_canceled">"Erabiltzaileak bertan behera utzi du autentifikazioa"</string>
+    <string name="genre">Generoa</string>
+    <string name="genres">Generoak</string>
+    <string name="gesture_views_title">Gesture Views (zoom egin daitezkeen irudiak)</string>
+    <string name="gif_drawable_title">Gif Drawable (GIFak kargatzeko)</string>
+    <string name="glide_title">Glide (irudiak kargatzea eta cachean gordetzea)</string>
+    <string name="global_theme_success">Koloreak ondo eguneratu dira. \'Shared\' deituriko gai berria gehitu da, erabili hori aplikazio guztien koloreak eguneratzeko etorkizunean.</string>
+    <string name="go_to_settings">Joan ezarpenetara</string>
+    <string name="gps_coordinates">GPS koordinatuak</string>
+    <string name="grant_permission">Baimena eman</string>
+    <string name="grid">Sareta</string>
+    <string name="groups_tab">Taldeak</string>
+    <string name="gson_title">Gson (JSON analizatzailea)</string>
+    <string name="hello">Kaixo :)</string>
+    <string name="help_us">Lagundu iezaguzu</string>
+    <string name="hide">Ezkutatu</string>
+    <string name="hide_folder">Ezkutatu karpeta</string>
+    <string name="hide_line_numbers">Ezkutatu lerro-zenbakiak</string>
+    <string name="hide_the_recycle_bin">Ezkutatu zakarrontzia</string>
+    <string name="hide_year">Ezkutatu urtea</string>
+    <string name="home">Etxea</string>
+    <string name="home_fax">Etxeko faxa</string>
+    <string name="hours_letter">%dordu</string>
+    <string name="hours_raw">orduak</string>
+    <string name="icon_content_description">Leihoko ikonoa</string>
+    <string name="import_blocked_numbers">Inportatu blokeatutako zenbakiak</string>
+    <string name="import_playlist">Inportatu erreprodukzio-errenda</string>
+    <string name="import_settings">Inportatu ezarpenak</string>
+    <string name="importing">Inportatzen…</string>
+    <string name="importing_failed">Inportazioak huts egin du</string>
+    <string name="importing_some_entries_failed">Sarrera batzuk inportatzeak huts egin du</string>
+    <string name="importing_successful">Ondo inportatu da</string>
+    <string name="in_april">apirilean</string>
+    <string name="in_august">abuztuan</string>
+    <string name="in_december">abenduan</string>
+    <string name="in_february">otsailean</string>
+    <string name="in_january">urtarrilean</string>
+    <string name="in_july">uztailean</string>
+    <string name="in_june">ekaninean</string>
+    <string name="in_march">martxoan</string>
+    <string name="in_may">maiatzean</string>
+    <string name="in_november">azaroan</string>
+    <string name="in_october">urrian</string>
+    <string msgid="6827826412747255547" name="in_progress">"Abian"</string>
+    <string name="in_september">irailean</string>
+    <string name="increase_column_count">Gehitu errenkadak</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Erdi-markatuta"</string>
+    <string name="indicator_fast_scroll_title">Indicator Fast Scroll (letrak korritze-barran)</string>
+    <string name="insert_pattern">Sartu eredua</string>
+    <string name="insert_text_here">Txertatu testua hemen</string>
+    <string name="internal">Bernekoa</string>
+    <string name="internal_storage">Barne biltegiratzea</string>
+    <string name="invalid_destination">Ezin izan da hautatutako helburua idatzi</string>
+    <string name="invalid_file_format">Fitxategi-formatu baliogabea</string>
+    <string name="invalid_font_file">Baliorik gabeko letra mota fitxategia</string>
+    <string name="invalid_name">Izenak baliogabeko karaktereak ditu</string>
+    <string name="invalid_password">Pasahitz okerra</string>
+    <string name="invite_friends">Gonbidatu lagunak</string>
+    <string name="invite_via">Gonbidatu honen bidez</string>
+    <string name="iso_speed">ISO abiadura</string>
+    <string name="it_is_free">%s arte dohainik da. Hori baino lehen deskargatuz gero, betiko dohainik erabili ahal izango duzu.</string>
+    <string name="item_view_role_description">Fitxa</string>
+    <string name="items_selected">Hautatutako elementuak</string>
+    <string name="january">Urtarrila</string>
+    <string name="january_short">Urt.</string>
+    <string name="joda_title">Joda-Time (Java data ordezkapena)</string>
+    <string name="jsoup_title">jsoup (HTML analizatzailea)</string>
+    <string name="july">Uztaila</string>
+    <string name="july_short">Uzt.</string>
+    <string name="june">Ekaina</string>
+    <string name="june_short">Eka.</string>
+    <string name="keep_both">Biak gorde</string>
+    <string name="keep_last_modified">Mantendu azken aldatutako balio zaharra fitxategi-eragiketetan</string>
+    <string name="keyboard_short">Teklatua</string>
+    <string name="known_issues">Errore ezagunak</string>
+    <string name="kotlin_title">Kotlin (programazio-hizkuntza)</string>
+    <string name="label">Etiketa</string>
+    <string name="label_with_badge">%1$s %2$s</string>
+    <string name="landscape_column_count">Paisaia-zutabeen kopurua</string>
+    <string name="language">Hizkuntza</string>
+    <string name="large">Handia</string>
+    <string name="last_modified">Azenen aldaketa</string>
+    <string name="last_used_tab">Erabilitako azkena</string>
+    <string name="later">Beranduago</string>
+    <string name="launcher_short">Abiarazlea</string>
+    <string name="leak_canary_title">Leak Canary (memoria faltaren hautemailea)</string>
+    <string name="light_theme">Argia</string>
+    <string name="list">Zerrenda</string>
+    <string name="list_view">Zerrenda ikuspegia</string>
+    <string name="little_to_no_fee">Kuota txikia</string>
+    <string name="loading">Kargatzen…</string>
+    <string name="loading_files">Fitxategiak kargatzen…</string>
+    <string name="lock_folder">Blokeatu karpeta</string>
+    <string name="lock_folder_notice">Protekzio hau aplikazio honetan soilik funtzionatuko du, ez du balio it is not supposed to replace a real systemwide folder encryption.</string>
+    <string name="m3_loading_indicator_content_description">Kargatzen</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Luzapen-menua</string>
+    <string name="m3_overflow_linear_layout_button_tooltip_text">Aukera gehiago</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Tolestu pantailaren behealdean ainguratutako orria"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Baztertu pantailaren behealdean ainguratutako orria"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Arrastatzeko kontrol-puntua"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Zabaldu pantailaren behealdean ainguratutako orria"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Pantailaren behealdean ainguratutako orria"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Idatzitako data"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Idatzitako data: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"Data ez dator bat espero den ereduarekin: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Ez da onartzen data: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"Espero den urte tartetik (%1$s-%2$s) kanpo dago data"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Data"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"Bat ere ez"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Hautatu data bat"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Hautatutako data"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Oraingo hautapena: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Joan %1$s. urtera"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"Bat ere ez"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Egin gora/behera iraganeko urteak erakusteko"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Egin gora/behera etorkizuneko urteak erakusteko"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Aldatu egutegiaren idazketa-metodora"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"Pasatu hatza urte bat hautatzeko. Bestela, sakatu hau eguna hautatzeko pantailara itzultzeko."</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Aldatu testua idazteko modura"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Aldatu hurrengo hilabetera"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Aldatu aurreko hilabetera"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"Joan urte-hautatzailera"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Hautatu data bat"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"Gaur"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"Urte-hautatzailea ikusgai dago"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Idatzitako data tarteak ez du balio"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Idatzi datak"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"Barrutian"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Amaiera-data"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Egin gora/behera hurrengo hilabetea erakusteko"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Egin gora/behera aurreko hilabetea erakusteko"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Hasiera-data"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Hautatu datak"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Leihoa"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Tolestuta"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Zabalduta"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Zabaldu/Tolestu goitibeherako menua"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Tolestu tresna-barra"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Zabaldu tresna-barra"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Bilatu"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Baztertu"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Alerta"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Iradokizunak daude behean"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Idatzi ordua"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AM"</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Hautatu ordua"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Ordua"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Hautatu ordua"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"%1$d"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"ordurako"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Minutua"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Hautatu minutuak"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d minutu"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"minutuetarako"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Hautatu AM edo PM"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"PM"</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Ordua idazteko, aldatu testua idazteko modura"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Aldatu erloju modura ordua zehazteko"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Erakutsi aholkua"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Aholkua"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Itxi erraila"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Nabigazio-erraila"</string>
+    <string name="m3u_parser_title">M3U Parser (m3u erreprodukzio zerrendak)</string>
+    <string name="main_number">Nagusia</string>
+    <string name="main_screen">Pantaila nagusia</string>
+    <string name="make_sure_latest">Horretaz gain, aplikazioaren azken bertsioa erabiltzen ari zarela egiaztatu.</string>
+    <string name="mammoth_title">Mammoth (DOCX bihurgailua)</string>
+    <string name="manage_automatic_backups">Kudeatu babeskopia automatikoak</string>
+    <string name="manage_blocked_numbers">Kudeatu blokeatutako zenbakiak</string>
+    <string name="manage_excluded_folders">Kudeatu baztertutako karpetak</string>
+    <string name="manage_playlists">Kudeatu erreprodukzio-zerrendak</string>
+    <string name="manage_shown_tabs">Kudeatu erakutsitako fitxak</string>
+    <string name="march">Martxoa</string>
+    <string name="march_short">Mar.</string>
+    <string name="material_clock_toggle_content_description">Hautatu AM edo PM</string>
+    <string name="material_hour_24h_suffix">%1$s ordu</string>
+    <string name="material_hour_selection">Hautatu ordua</string>
+    <string name="material_hour_suffix">%1$s(r)ak dira</string>
+    <string name="material_minute_selection">Hautatu minutuak</string>
+    <string name="material_minute_suffix">%1$s minutu</string>
+    <string name="material_slider_range_end">Barrutiaren amaiera</string>
+    <string name="material_slider_range_start">Barrutiaren hasiera</string>
+    <string name="material_slider_value">Balioa</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Aldatu erloju modura ordua zehazteko.</string>
+    <string name="material_timepicker_clock_mode_tooltip">Aldatu erloju modura</string>
+    <string name="material_timepicker_hour">Ordua</string>
+    <string name="material_timepicker_hour_error">Orduak 1-12 izan behar du</string>
+    <string name="material_timepicker_hour_error_24h">Orduak 0-23 izan behar du</string>
+    <string name="material_timepicker_minute">Minutua</string>
+    <string name="material_timepicker_minute_error">Minutuak 0-59 izan behar du</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Hautatu ordua</string>
+    <string name="material_timepicker_text_input_mode_description">Ordua idazteko, aldatu testua idazteko metodora.</string>
+    <string name="material_timepicker_text_input_mode_tooltip">Aldatu testua idazteko modura</string>
+    <string name="maximum_share_reached">Ezin duzu hainbeste eduki partekatu aldi berean</string>
+    <string name="may">Maiatza</string>
+    <string name="may_short">Mai.</string>
+    <string name="maybe">Agian</string>
+    <string name="media3_controls_pause_description">Pausatu</string>
+    <string name="media3_controls_play_description">Erreproduzitu</string>
+    <string name="media3_controls_seek_back_description">Atzeratu</string>
+    <string name="media3_controls_seek_forward_description">Aurreratu</string>
+    <string name="media3_controls_seek_to_next_description">Joan hurrengo elementura</string>
+    <string name="media3_controls_seek_to_previous_description">Joan aurreko elementura</string>
+    <string name="medium">Ertaina</string>
+    <string name="merge">Konbinatu</string>
+    <string name="middle_name">Bigarren izena</string>
+    <string name="migrating">Migratzea</string>
+    <string name="minutes_letter">%dm</string>
+    <string name="minutes_raw">minutuak</string>
+    <string name="mobile">Mugikorra</string>
+    <string name="monday">Astelehena</string>
+    <string name="monday_letter">A</string>
+    <string name="monday_short">Al</string>
+    <string name="more_fossify_apps">Fossify aplikazio gehiago</string>
+    <string name="more_info">Informazio gehiago</string>
+    <string name="more_options">Aukera gehiago</string>
+    <string name="move">Mugitu</string>
+    <string name="move_items_into_recycle_bin">Mugitu ezabatutako elementuak zakarrontzira</string>
+    <string name="move_to">Mugitu hona</string>
+    <string name="move_to_bottom">Mugitu beheko aldera</string>
+    <string name="move_to_recycle_bin_confirmation">Ziur zaude %s zakarrontzira mugitu nahi d(it)uzula?</string>
+    <string name="move_to_top">Mugitu goiko aldera</string>
+    <string name="moving">Mugitzen…</string>
+    <string name="moving_recycle_bin_items_disabled">Elementuak zakarrontzitik mugitzea desgaituta dago. Erabili Leheneratu.</string>
+    <string name="moving_success">Fitxategiak ondo mugitu dira</string>
+    <string name="moving_success_one">Fitxategia ongi mugitu da</string>
+    <string name="moving_success_partial">Fitxategi batzuk ezin izan dira mugitu</string>
+    <string name="mtrl_badge_numberless_content_description">Jakinarazpen berria</string>
+    <string name="mtrl_button_collapsed_content_description">Tolestuta</string>
+    <string name="mtrl_button_expanded_content_description">Zabalduta</string>
+    <string name="mtrl_button_overflow_icon_content_description">Luzapen-menua</string>
+    <string name="mtrl_button_snackbar_close_content_description">Itxi</string>
+    <string name="mtrl_checkbox_state_description_checked">Markatuta</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Erdi-markatuta</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Markatu gabe</string>
+    <string name="mtrl_chip_close_icon_content_description">Kendu %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns1:ignore="PluralsCandidate">%1$d jakinarazpen berri baino gehiago</string>
+    <string name="mtrl_picker_a11y_next_month">Aldatu hurrengo hilabetera</string>
+    <string name="mtrl_picker_a11y_prev_month">Aldatu aurreko hilabetera</string>
+    <string name="mtrl_picker_announce_current_range_selection">Hasiera-dataren hautapena: %1$s – Amaiera-dataren hautapena: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Oraingo hautapena: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">bat ere ez</string>
+    <string name="mtrl_picker_cancel">Utzi</string>
+    <string name="mtrl_picker_confirm">Ados</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Hautatu data</string>
+    <string name="mtrl_picker_date_header_unselected">Hautatutako data</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Amaiera-data: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Formatuak ez du balio.</string>
+    <string name="mtrl_picker_invalid_format_example">Adibidea: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Erabili: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Tarteak ez du balio.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Joan aurtengo ikuspegira %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Joan %1$d. urtera</string>
+    <string name="mtrl_picker_next_month_tooltip">Hurrengo hilabetea</string>
+    <string name="mtrl_picker_out_of_range">Onartutako barrutitik kanpo: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Egutegiaren ikuspegia</string>
+    <string name="mtrl_picker_pane_title_year_view">Urte-ikuspegia</string>
+    <string name="mtrl_picker_prev_month_tooltip">Aurreko hilabetea</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Hasiera-data – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Amaiera-data</string>
+    <string name="mtrl_picker_range_header_selected">%1$s-%2$s</string>
+    <string name="mtrl_picker_range_header_title">Hautatu barrutia</string>
+    <string name="mtrl_picker_range_header_unselected">Hasiera-data – Amaiera-data</string>
+    <string name="mtrl_picker_save">Gorde</string>
+    <string name="mtrl_picker_start_date_description">Hasiera-data: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Data</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Amaiera-data</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Hasiera-data</string>
+    <string name="mtrl_picker_text_input_day_abbr">e</string>
+    <string name="mtrl_picker_text_input_month_abbr">h</string>
+    <string name="mtrl_picker_text_input_year_abbr">u</string>
+    <string name="mtrl_picker_today_description">Gaur %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Aldatu egutegiaren idazketa-metodora</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode_tooltip">Aldatu egutegira</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Aldatu Calendar-en ikuspegira</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Aldatu testua idazteko modura</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode_tooltip">Aldatu testu-idazketara</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Aldatu urtearen ikuspegira</string>
+    <string name="mtrl_timepicker_cancel">Utzi</string>
+    <string name="mtrl_timepicker_confirm">Ados</string>
+    <string name="music_player_short">Musika erreproduzigailua</string>
+    <string name="must_make_default_caller_id_app">Ezin dira blokeatu zenbaki ezezagunak deitzailearen identifikadorearen baimenik gabe.</string>
+    <string name="must_make_default_dialer">Blokeatutako zenbakiak erabiltzeko aplikazio honek markatzaile-aplikazio lehenetsia izan behar du.</string>
+    <string name="name">Izena</string>
+    <string name="name_taken">Izen hori duen fitxategi edo karpeta bat badago</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Nabigazio-menua"</string>
+    <string name="never">Inoiz ez</string>
+    <string name="new_app"><![CDATA[
+            Aupa,<br><br>
+            hainbat aplikazio berri argitaratu berri dira:<br><br>
+            <a href="%1$s">%2$s</a><br><br>
+            <a href="%3$s">%4$s</a><br><br>
+            <a href="%5$s">%6$s</a><br><br>
+            Izenburuetan edota ikonoetan klik eginez deskargatu ditzakezu.<br><br>
+            Eskerrik asko
+        ]]></string>
+    <string name="next">Hurrengoa</string>
+    <string name="next_track">Hurrengoa:</string>
+    <string name="nine">Bederatzi</string>
+    <string name="no">Ez</string>
+    <string name="no_access_to_contacts">Aplikazioak ezingo da kontaktuetan sartu</string>
+    <string name="no_app_found">Ez da baliozko aplikaziorik aurkitu</string>
+    <string name="no_audio_permissions">Audiorako baimena behar da</string>
+    <string name="no_browser_found">Ez da nabigatzailerik aurkitu</string>
+    <string name="no_camera_permissions">Kamerarako baimena behar da</string>
+    <string name="no_contacts_found">Ez da kontakturik aurkitu</string>
+    <string name="no_contacts_permission">Kontaktuetarako baimena behar da</string>
+    <string name="no_email_client_found">Ez da posta-bezerorik aurkitu</string>
+    <string name="no_entries_for_exporting">Ez da esportatzeko sarrerarik aurkitu</string>
+    <string name="no_entries_for_importing">Ez da inportatzeko sarrerarik aurkitu</string>
+    <string name="no_files_selected">Fitxategirik ez da hautatu</string>
+    <string name="no_fingerprints_registered">Ez duzu hatz-markarik erregistratu, gehitu batzuk zeure gailuko ezarpenetan</string>
+    <string name="no_items_found">Elementurik ez da aurkitu.</string>
+    <string name="no_new_entries_for_importing">Ez da inportatzeko sarrera berririk aurkitu</string>
+    <string name="no_new_items">Ez da elementu berririk aurkitu</string>
+    <string name="no_permission">Baimenik ez</string>
+    <string name="no_phone_call_permission">Aplikazioak ez du telefono-deiak hasteko baimenik, eman ezazu gailuaren ezarpenetan</string>
+    <string name="no_phone_number_found">Ez da telefono zenbakirik aurkitu</string>
+    <string name="no_reminder">Abisurik ez</string>
+    <string name="no_sound">Soinurik ez</string>
+    <string name="no_space">Helburuak ez du espazio nahikorik.\n%1$s behar da, %2$s erabilgarri</string>
+    <string name="no_storage_permissions">Biltegiratzerako baimena behar da</string>
+    <string name="none">Bat ere ez</string>
+    <string name="not_blocking_anyone">Ez duzu inor blokeatu.</string>
+    <string msgid="6610465462668679431" name="not_selected">"Hautatu gabe"</string>
+    <string name="notes">Oharrak</string>
+    <string name="notes_short">Oharrak</string>
+    <string name="nothing">Ezer ez</string>
+    <string name="notification">Jakinarazpena</string>
+    <string name="notification_sound">Jakinarazpen soinua</string>
+    <string name="notifications">Jakinarazpenak</string>
+    <string name="notifications_disabled">Aplikazio honen jakinarazpenak desgaituta daude. Gailuko ezarpenetan gaitu ditzakezu.</string>
+    <string name="november">Azaroa</string>
+    <string name="november_short">Aza.</string>
+    <string name="number">Zenbakia</string>
+    <string name="number_of_items">Elementu kopurua</string>
+    <string name="number_picker_title">Number Picker (zenbakien hautatzaile pertsonalizagarria)</string>
+    <string name="october">Urria</string>
+    <string name="october_short">Urr.</string>
+    <string name="ok">Ados</string>
+    <string name="on_contact_click">Kontaktua sakatzean</string>
+    <string name="one">Bat</string>
+    <string name="open_biometric_dialog">Ireki ID biometrikoa egiaztatzeko elkarrizketa-koadroa</string>
+    <string name="open_playlist">Ireki erreprodukzio-zerrenda</string>
+    <string name="open_the_recycle_bin">Ireki zakarrontzia</string>
+    <string name="open_with">Ireki honekin</string>
+    <string name="other">Beste bat</string>
+    <string name="other_help">Bestelako laguntza</string>
+    <string name="otto_title">Otto (gertaera busa)</string>
+    <string name="out_of_memory_error">Memoriarik gabe errorea</string>
+    <string name="overwrite">Gainidatzi</string>
+    <string name="pager">Bilagailua</string>
+    <string name="password">Pasahitza</string>
+    <string name="password_protect_file_deletion">Babestu pasahitzarekin fitxategien ezabatzea eta mugitzea</string>
+    <string name="password_protect_hidden_items">Babestu pasahitzarekin ezkutatutako elementuen bistaratzea</string>
+    <string name="password_protect_whole_app">Babestu pasahitzarekin aplikazio osoa</string>
+    <string name="password_toggle_content_description">Erakutsi pasahitza</string>
+    <string name="path">Bide-izena</string>
+    <string name="pattern">Eredua</string>
+    <string name="pattern_renaming">Eredua</string>
+    <string name="pattern_title">PatternLockView (eredu-babesa)</string>
+    <string name="pdf_view_pager_title">PDFViewPager (PDF ikustailea)</string>
+    <string name="pdf_viewer_title">Android PdfViewer (PDF ikustailea)</string>
+    <string name="permission_required">Baimena beharrezkoa</string>
+    <string name="phone_storage">Telefono memoria</string>
+    <string name="phone_storage_hidden">Telefono memoria (beste aplikazioentzat ikustezina)</string>
+    <string name="photoview_title">PhotoView (zoom egin ditzakezun GIFak)</string>
+    <string name="picasso_title">Picasso (irudiak kargatzea eta cachean gordetzea)</string>
+    <string name="pin">PINa</string>
+    <string name="pin_item">Ainguratu elementua</string>
+    <string name="pin_must_be_4_digits_long">PINak gutxienez 4 digitu izan behar ditu</string>
+    <string name="place_finger">Jarri hatza hatz-markaren sensorean</string>
+    <string name="platforms">Plataformak</string>
+    <string name="play_next">Erreproduzitu hurrengoa</string>
+    <string name="playback_speed">Jotzeko abiadura</string>
+    <string name="playlist_empty">Zure erreprodukzio-zerrenda hutsik dago</string>
+    <string name="playlist_name_exists">Izen hori duen erreprodukzio-zerrenda bat existitzen da dagoeneko</string>
+    <string name="playlists">Erreprodukzio-zerrendak</string>
+    <string name="playpause">Erreproduzitu / Pausatu</string>
+    <string name="please_enter_pin">Sartu PINa, mesedez</string>
+    <string name="please_select_destination">Hautatu helburua</string>
+    <string name="portrait_column_count">Erretratu-zutabeen kopurua</string>
+    <string name="prepend_filenames">Gehitu testua fitxategi-izenen aurretik</string>
+    <string name="prevent_phone_from_sleeping">Eragotzi mugikorra lo geratzea aplikazio hau atzeko planoan dagoen bitartean</string>
+    <string name="previous">Aurrekoa</string>
+    <string name="primary_color">Kolore nagusia</string>
+    <string name="print">Inprimatu</string>
+    <string name="privacy_policy">Pribatutasun politika</string>
+    <string name="pro_app_refund">Ez ahaztu 2 orduko epean ordaindutako edozein aplikazio desinstalatzen baduzu, dirua automatikoki itzuliko zaizula. Geroago itzulketa bat nahi baduzu, jarri gurekin harremanetan hello@fossify.org helbidera eta lortuko duzu. Horrek erraztu egiten du probatzea :)</string>
+    <string name="proceed_with_deletion">Ziur zaude ezabatzearekin jarraitu nahi duzula?</string>
+    <string name="properties">Propietateak</string>
+    <string name="protection_setup_successfully">Pasahitza ondo ezarri da. Berrinstalatu aplikazioa ahazten baduzu.</string>
+    <string name="purchase">Erosi</string>
+    <string name="purchase_simple_thank_you">Erosi Fossify Thank You</string>
+    <string name="purchase_thank_you"><![CDATA[Erosi <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> funtzio hau erabiltzeko eta garatzaileari laguntzeko. Eskerrik asko!]]></string>
+    <string name="quality">Kalitatea</string>
+    <string name="random">Ausazkoa</string>
+    <string msgid="5941395253238309765" name="range_end">"Barrutiaren amaiera"</string>
+    <string msgid="7097486360902471446" name="range_start">"Barrutiaren hasiera"</string>
+    <string name="rate_this_app">Baloratu aplikazio hau</string>
+    <string name="read_faq">Irakurri FAQ atala</string>
+    <string name="read_it">Irakurri</string>
+    <string name="recent_files_tab">Azken fitxategiak</string>
+    <string name="record_audio">Grabatu audioa</string>
+    <string name="record_video">Grabatu bideoa</string>
+    <string name="recycle_bin">Zakarrontzia</string>
+    <string name="recycle_bin_cleaning_interval">Zakarrontzia garbitzeko denbora-tartea</string>
+    <string name="recycle_bin_emptied">Zakarrontzia ondo hustu da</string>
+    <string name="recycle_bin_empty">Zakarrontzia hutsik dago</string>
+    <string name="redo">Berregin</string>
+    <string name="reduce_column_count">Gutxitu errenkadak</string>
+    <string name="reminder_triggers_in">Oroigarria azaltzeko geratzen den denbora:\n%s</string>
+    <string name="reminder_warning">Ziurtatu oroigarria ondo dabilela. Arazoak egon daitezke bateria aurreztearekin zerikusia duten sistemaren murrizketak direla-eta.</string>
+    <string name="remove">Kendu</string>
+    <string name="remove_all">Kendu guztiak</string>
+    <string name="remove_all_description">Kendu karpeta guztiak baztertutako zerrendatik? Honek ez ditu karpetak ezabatuko.</string>
+    <string name="remove_current_song">Kendu uneko abestia erreprodukzio-zerrendatik</string>
+    <string name="remove_exif">Kendu EXIF</string>
+    <string name="remove_exif_confirmation">Ziur EXIF balioak kendu nahi dituzula GPS koordenatuak, kamera-modeloa, etab.?</string>
+    <string name="remove_from_favorites">Kendu gogokoetatik</string>
+    <string name="remove_from_playlist">Kendu erreprodukzio-zerrendatik</string>
+    <string name="remove_from_playlist_description">Honek \"%s\" erreprodukzio-zerrendako elementuak kenduko ditu soilik, bertako fitxategiak ez dira ezabatuko.</string>
+    <string name="remove_from_queue">Kendu ilaratik</string>
+    <string name="remove_playlist">Kendu erreprodukzio-zerrenda</string>
+    <string name="remove_playlist_description">Honek hautatutako erreprodukzio-zerrendak kenduko ditu soilik, ez bertako fitxategiak.</string>
+    <string name="remove_playlist_description_placeholder">Honek \"%s\" erreprodukzio-zerrenda kenduko du soilik, ez bertako fitxategiak.</string>
+    <string name="rename">Berrizendatu</string>
+    <string name="rename_date_time_pattern">%Y - urtea\n%M - hilabetea\n%D - eguna\n%h - ordua\n%m - minutua\n%s - segundoa\n%i - 1 baino gehiago den zenbakia</string>
+    <string name="rename_file">Berrizendatu fitxategia</string>
+    <string name="rename_file_error">Ezin izan da fitxategi hori berrizendatu</string>
+    <string name="rename_folder">Berrizendatu karpeta</string>
+    <string name="rename_folder_empty">Karpetaren izenak ezin du hutsik egon</string>
+    <string name="rename_folder_error">Ezin izan da karpeta hori berrizendatu</string>
+    <string name="rename_folder_exists">Izen hori duen karpeta badago</string>
+    <string name="rename_folder_ok">Karpeta ondo berrizendatu da</string>
+    <string name="rename_folder_root">Ezin da biltegiratzearen erro-karpeta berrizendatu</string>
+    <string name="rename_in_sd_card_system_restriction">Sistemak ez du onartzen karpeta honetan izena aldatzea</string>
+    <string name="rename_internal_system_restriction">Ezin dira karpetak zuzenean aldatu barruko biltegian, azpikarpetak soilik</string>
+    <string name="rename_playlist">Aldatu izena erreprodukzio-zerrendari</string>
+    <string name="rename_song">Berrizendatu abestia</string>
+    <string name="rename_song_empty">Mesedez, bete itzazu eremu guztiak</string>
+    <string name="rename_song_error">Errore bat gertatu da berrizendatzerakoan</string>
+    <string name="renaming_folder">Karpeta berrizendatzen</string>
+    <string name="reorder_items_by_dragging">Berrantolatu elementuak arrastatuz</string>
+    <string name="repeat_off">Ez errepikatu</string>
+    <string name="repeat_pattern">Errepikatu eredua</string>
+    <string name="repeat_pin">Errpeikatu PIN</string>
+    <string name="repeat_playlist">Errepikatu guztiak</string>
+    <string name="repeat_song">Errepikatu uneko abestia</string>
+    <string name="reprint_title">Reprint (hatz-markaren babesa)</string>
+    <string name="request_the_required_permissions">Eskatu behar diren baimenak</string>
+    <string name="requires_fossify_thank_you">Fossify Thank You behar du</string>
+    <string name="rescan_media">Eskaneatu berriro multimediak</string>
+    <string name="resize">Aldatu tamaina</string>
+    <string name="resolution">Bereizmena</string>
+    <string name="restore_all_files">Leheneratu fitxategi guztiak</string>
+    <string name="restore_defaults">Berrezarri lehenetsiak</string>
+    <string name="restore_selected_files">Leheneratu hautatutako fitxategiak</string>
+    <string name="restore_this_file">Leheneratu fitxategi hau</string>
+    <string name="robolectric_title">Robolectric (probarako frameworka)</string>
+    <string name="root">Erroa</string>
+    <string name="row_count">Errenkada kopurua</string>
+    <string name="rtl_viewpager_title">RtlViewPager (eskuinetik ezkerrerantz hatza-pasatzeko)</string>
+    <string name="sanselan_title">Apache Sanselan (irudien metadatuak irakurtzeko)</string>
+    <string name="saturday">Larunbata</string>
+    <string name="saturday_letter">L</string>
+    <string name="saturday_short">Lr</string>
+    <string name="save">Gorde</string>
+    <string name="save_as">Gorde honela</string>
+    <string name="save_before_closing">Gorde gabeko aldaketak dituzu. Gorde atera baino lehen?</string>
+    <string name="saving">Gordetzen…</string>
+    <string name="saving_label">Gordetzen</string>
+    <string name="scanning">Eskaneatzen…</string>
+    <string msgid="5659570757430909869" name="screen_lock_prompt_message">"Aurrera egiteko, desblokeatu pantailaren blokeoa"</string>
+    <string name="scrolling">Korritzea</string>
+    <string name="sd_card">SD txartela</string>
+    <string name="sd_card_usb_same">SD txartelaren eta USB gailuaren bideak ezin dira berdinak izan</string>
+    <string name="search">Bilatu</string>
+    <string name="search_albums">Bilatu albumak</string>
+    <string name="search_apps">Bilatu aplikazioak</string>
+    <string name="search_artists">Bilatu artistak</string>
+    <string name="search_calls">Bilatu deiak</string>
+    <string name="search_contacts">Bilatu kontaktuak</string>
+    <string name="search_conversations">Bilatu elkarrizketak</string>
+    <string name="search_events">Bilatu gertaerak</string>
+    <string name="search_favorites">Bilatu gogokoak</string>
+    <string name="search_files">Bilatu fitxategiak</string>
+    <string name="search_files_and_folders">Bilatu fitxategiak eta karpetak</string>
+    <string name="search_folders">Bilatu fitxategiak</string>
+    <string name="search_groups">Bilatu taldeak</string>
+    <string name="search_history">Bilaketa-historia</string>
+    <string name="search_in_placeholder">Bilatu %s-n</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Bilatu"</string>
+    <string name="search_playlists">Bilatu erreprodukzio-zerrendak</string>
+    <string name="search_recordings">Bilatu grabazioak</string>
+    <string name="search_text">Bilatu testua</string>
+    <string name="search_tracks">Bilatu pistak</string>
+    <string name="searchview_clear_text_content_description">Garbitu testua</string>
+    <string name="searchview_navigation_content_description">Atzera</string>
+    <string name="seconds_letter">%ds</string>
+    <string name="seconds_raw">segundoak</string>
+    <string name="security">Segurtasuna</string>
+    <string name="select_a_different_color">Hautatu kolore ezberdina</string>
+    <string name="select_all">Hautatu denak</string>
+    <string name="select_destination">Hautatu helburua</string>
+    <string name="select_file">Hautatu fitxategia</string>
+    <string name="select_folder">Hautatu karpeta</string>
+    <string name="select_font_file">Aukeratu letra moten fitxategia…</string>
+    <string name="select_photo">Hautatu argazkia</string>
+    <string name="select_storage">Hautatu biltegiratzea</string>
+    <string name="select_text">Hautatu testua</string>
+    <string msgid="6043586758067023" name="selected">"Hautatuta"</string>
+    <string name="send_email">Bidali posta elektronikoa</string>
+    <string name="send_sms">Bidali SMS</string>
+    <string name="september">Iraila</string>
+    <string name="september_short">Irai</string>
+    <string name="set_as">Ezarri honela</string>
+    <string name="set_as_default">Ezarri lehenetsi gisa</string>
+    <string name="settings">Ezarpenak</string>
+    <string name="settings_exported_successfully">Ezarpenak ondo esportatu dira</string>
+    <string name="settings_imported_successfully">Ezarpenak ondo inportatu dira</string>
+    <string name="seven">Zazpi</string>
+    <string name="share">Partekatu</string>
+    <string name="share_text">Aupa, zatoz %1$s ikustera %2$s-en</string>
+    <string name="share_via">Partekatu honen bidez</string>
+    <string name="shared">Partekatuta</string>
+    <string name="shortcut">Lasterbidea</string>
+    <string name="show_album_cover">Erakutsi albumaren azala pantaila nagusian</string>
+    <string name="show_call_confirmation_dialog">Erakutsi egiaztatze mezua dei bat hasi baino lehen</string>
+    <string name="show_filename">Erakutsi fitxategiaren izena abestiaren izenburu gisa</string>
+    <string name="show_hidden_items">Erakutsi ezkutatutako elementuak</string>
+    <string name="show_info_bubble">Erakutsi informazio-burbuila elementu higigarrietan korritze-barra arrastatuz</string>
+    <string name="show_line_numbers">Erakutsi lerro-zenbakiak</string>
+    <string name="show_search">Erakutsi bilaketa-barra</string>
+    <string name="show_the_recycle_bin">Erakutsi zakarrontzia</string>
+    <string name="shuffle_disabled">Nahastea ezgaituta</string>
+    <string name="shuffle_enabled">Nahastea gaituta</string>
+    <string name="side_sheet_accessibility_pane_title">Alboko orria</string>
+    <string name="sideloaded_app"><![CDATA[
+            Badirudi zure aplikazioaren bertsioa hondatuta dagoela. Deskargatu bertsio originala <a href="%s">hemen</a>.
+        ]]></string>
+    <string name="simple_renaming">Berrizendatze sinplea</string>
+    <string name="six">Sei</string>
+    <string name="size">Tamaina</string>
+    <string name="skip">Saltatu</string>
+    <string name="skip_delete_confirmation">Saltatu ezabatzeko konfirmazio elkarrizketa-koadroa beti</string>
+    <string name="skip_the_recycle_bin">Saltatu zakarrontzia, ezabatu fitxategiak zuzenean</string>
+    <string name="sleep_timer">Temporizadorea</string>
+    <string name="small">Txikia</string>
+    <string name="sms_messenger_short">SMS mezularia</string>
+    <string name="sms_mms_title">SMS MMS (SMSen eta MMSen kudeaketa)</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Alerta"</string>
+    <string name="snooze">Atzeratu</string>
+    <string name="snooze_time">Atzeratze-denbora</string>
+    <string name="social">Soziala</string>
+    <string name="solarized">Eguzkitsua</string>
+    <string name="song_title">Abestiaren izenburua</string>
+    <string name="sort_by">Ordenatze-irizpidea</string>
+    <string name="sort_numeric_parts">Ordenatu zenbakizko zatiak balio errealaren arabera</string>
+    <string name="sort_randomly">Ordenatu ausaz</string>
+    <string name="source">Jatorria</string>
+    <string name="source_and_destination_same">Jatorria eta helburuak ezin dute berdina izan</string>
+    <string name="source_file_doesnt_exist">%s iturburu-fitxategia ez dago</string>
+    <string name="start_free_trial">Hasi doako proba garaia</string>
+    <string name="start_name_with_surname">Hasi izen-abizenarekin</string>
+    <string name="start_week_on">Astearen hasiera</string>
+    <string name="startup">Abioa</string>
+    <string msgid="4139871816613051306" name="state_empty">"Hutsik"</string>
+    <string msgid="5834637030682409883" name="state_off">"Desaktibatuta"</string>
+    <string msgid="1490883874751719580" name="state_on">"Aktibatuta"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="stetho_title">Stetho (datu-baseen arazketa)</string>
+    <string name="stop_playback_after_current_song">Gelditu erreprodukzioa uneko abestiaren ondoren</string>
+    <string name="stop_showing_excluded">Utzi baztertutakoak erakusten</string>
+    <string name="stop_showing_hidden">Ez erakutsi ezkutatutako multimedia</string>
+    <string name="storage">Biltegiratzea</string>
+    <string name="string_to_add">Gehitzeko testua</string>
+    <string name="subsampling_title">Subsampling Scale Image View (zoom bidezko irudi ikustailea)</string>
+    <string name="sunday">Igandea</string>
+    <string name="sunday_first">Hasi astea igandean</string>
+    <string name="sunday_letter">I</string>
+    <string name="sunday_short">Ig</string>
+    <string name="support">Laguntza</string>
+    <string name="surname">Abizena</string>
+    <string name="swap_prev_next">Trukatu aurreko/hurrengo entzungailuen botoiak</string>
+    <string msgid="2561197295334830845" name="switch_role">"Aldatu"</string>
+    <string name="system_default">Sistema lehenetsia</string>
+    <string name="system_folder_copy_restriction">Sistemak ez du onartzen karpeta honetan kopiatzea, aukeratu beste bat</string>
+    <string name="system_folder_restriction">Sistemak ez du funtzionamendurik onartzen karpeta honetan, mesedez aukeratu beste bat</string>
+    <string name="system_service_disabled">Fitxategiak eta karpetak hautatzeko sistema-zerbitzua ez dago erabilgarri</string>
+    <string name="system_sounds">Sistemako soinuak</string>
+    <string msgid="1672349317127674378" name="tab">"Fitxa"</string>
+    <string name="take_photo">Atera argazkia</string>
+    <string msgid="5946805113151406391" name="template_percent">"Ehuneko <ns2:g id="PERCENTAGE">%1$d</ns2:g>."</string>
+    <string name="temporarily_show_excluded">Erakutsi aldi baterako baztertuta</string>
+    <string name="temporarily_show_hidden">Erakutsi ezkutatutakoak aldi baterako</string>
+    <string name="text">Testua</string>
+    <string name="text_color">Testuaren kolorea</string>
+    <string name="thank_you">Eskerrik asko</string>
+    <string name="thank_you_short">Eskerrik asko</string>
+    <string name="theme">Aplikazioaren gaia</string>
+    <string name="theme_and_colors">Gaia eta koloreak</string>
+    <string name="third_party_licences">Hirugarrenen lizentziak</string>
+    <string name="three">Hiru</string>
+    <string name="thumbnails">Miniaturak</string>
+    <string name="thursday">Osteguna</string>
+    <string name="thursday_letter">O</string>
+    <string name="thursday_short">Og</string>
+    <string name="time_remaining">Falta den denbora: \n%s</string>
+    <string name="title">Izenburua</string>
+    <string name="title_is_not_available">Izenburua eskuragarri ez badago</string>
+    <string name="today">Gaur</string>
+    <string name="toggle_filename">Aldatu fitxategi-izenaren ikusgaitasuna</string>
+    <string name="tomorrow">Bihar</string>
+    <string name="too_many_incorrect_attempts">Desblokeatzeko saiakera oker gehiegi. \nSaiatu berriro %d segundo barru.</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"aholkua"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"erakutsi aholkua"</string>
+    <string name="track_count">Abesti kopurua</string>
+    <string name="track_number">Abestiaren zenbakia</string>
+    <string name="track_on_disk">%1$d.%2$s</string>
+    <string name="track_queue">Abestien ilara</string>
+    <string name="tracks">Abestiak</string>
+    <string name="translation">Itzulpena</string>
+    <string name="translation_arabic">Arabiera</string>
+    <string name="translation_azerbaijani">Azerbaijanera</string>
+    <string name="translation_basque">Euskara</string>
+    <string name="translation_belarusian">Bielorrusiera</string>
+    <string name="translation_bengali">Bengalera</string>
+    <string name="translation_breton">Bretainiera</string>
+    <string name="translation_bulgarian">Bulgariera</string>
+    <string name="translation_catalan">Katalan</string>
+    <string name="translation_central_kurdish">Kurduera</string>
+    <string name="translation_chinese_cn">Txinera (Sinplifikatua)</string>
+    <string name="translation_chinese_hk">Txinera (Hong Kong)</string>
+    <string name="translation_chinese_tw">Txinera (Tradizionala)</string>
+    <string name="translation_chuvash">Chuvashera</string>
+    <string name="translation_croatian">Kroaziera</string>
+    <string name="translation_czech">Txekiera</string>
+    <string name="translation_danish">Daniera</string>
+    <string name="translation_dutch">Nederlandera</string>
+    <string name="translation_english">Ingelesa</string>
+    <string name="translation_esperanto">Esperantoa</string>
+    <string name="translation_finnish">Finlandiera</string>
+    <string name="translation_french">Frantsesa</string>
+    <string name="translation_galician">Galiziera</string>
+    <string name="translation_german">Aleman</string>
+    <string name="translation_greek">Greziera</string>
+    <string name="translation_gujarati">Gujaratera</string>
+    <string name="translation_hebrew">Hebreera</string>
+    <string name="translation_hindi">Hindi</string>
+    <string name="translation_hungarian">Hungariera</string>
+    <string name="translation_indonesian">Indonesiera</string>
+    <string name="translation_italian">Italiera</string>
+    <string name="translation_japanese">Japoniera</string>
+    <string name="translation_kabyle">Kabylera</string>
+    <string name="translation_korean">Koreera</string>
+    <string name="translation_latvian">Letoniera</string>
+    <string name="translation_lithuanian">Lituaniera</string>
+    <string name="translation_nepali">Nepalera</string>
+    <string name="translation_norwegian">Norvegiera</string>
+    <string name="translation_persian">Persiera</string>
+    <string name="translation_polish">Poloniera</string>
+    <string name="translation_portuguese">Portugesa</string>
+    <string name="translation_romanian">Errumaniera</string>
+    <string name="translation_russian">Errusiera</string>
+    <string name="translation_serbian">Serbiera</string>
+    <string name="translation_slovak">Eslovakiera</string>
+    <string name="translation_slovenian">Esloveniera</string>
+    <string name="translation_spanish">Espainiera</string>
+    <string name="translation_swedish">Suediera</string>
+    <string name="translation_tamil">Tamilera</string>
+    <string name="translation_turkish">Turkiera</string>
+    <string name="translation_ukrainian">Ukrainera</string>
+    <string name="translation_vietnamese">Vietnamiera</string>
+    <string name="translation_welsh">Galesera</string>
+    <string name="transparent">Gardena</string>
+    <string name="transparent_color">Kolore gardena</string>
+    <string name="trial_expired">Proba garaia iraungi da</string>
+    <string name="trial_expires_soon">Zure proba garaia laster iraungiko da.</string>
+    <string name="tuesday">Asteartea</string>
+    <string name="tuesday_letter">A</string>
+    <string name="tuesday_short">Ar</string>
+    <string name="two">Bi</string>
+    <string name="type_2_characters">Idatzi gutxienez 2 karaktere bilatzen hasteko.</string>
+    <string name="unblock">Desblokeatu</string>
+    <string name="unblock_contact">Desblokeatu kontaktua</string>
+    <string name="unblock_contact_fail">Ezin izan da desblokeatu kontaktua</string>
+    <string name="unblock_contact_success">Desblokeatu da kontaktua</string>
+    <string name="undo">Desegin</string>
+    <string name="undo_changes">Desegin aldaketak</string>
+    <string name="undo_changes_confirmation">Ziur zaude aldaketak desegin nahi dituzula?</string>
+    <string name="uneven_grid">Sare irregularra</string>
+    <string name="unhide">Erakutsi</string>
+    <string name="unhide_folder">Erakutsi karpeta</string>
+    <string name="unknown">Ezezaguna</string>
+    <string name="unknown_error_occurred">Errore ezezaguna gertatu da</string>
+    <string name="unlock_folder">Deblokeatu karpeta</string>
+    <string name="unlock_for_one_final_day">Desblokeatu aplikazio azken egun batez</string>
+    <string name="unpin_item">Askatu elementua</string>
+    <string name="update_thank_you">Eguneratu Fossify Eskerrik Asko azken bertsiora</string>
+    <string name="updating">Eguneratzen…</string>
+    <string name="upgrade">Bertsio-berritu</string>
+    <string name="upgrade_calendar">Eskuz biltegiratutako gertaerak migratu behar dituzu .ics fitxategi batean esportatuz, eta gero inportatuz. Esportazio- eta inportazio-botoiak pantaila nagusiaren menuan aurki ditzakezu.</string>
+    <string name="usb">USB</string>
+    <string name="usb_detected">Badirudi USB gailuren bat konektatuta duzula zure gailura. Fitxategiak ondo agertzen direla ziurtatzeko, baimen gehigarriak eman behar dituzu.</string>
+    <string name="use_24_hour_time_format">Erabili 24 orduko ordu-formatua</string>
+    <string msgid="6524145989441579428" name="use_biometric_label">"Erabili sistema biometrikoak"</string>
+    <string msgid="5385448280139639016" name="use_biometric_or_screen_lock_label">"Erabili sistema biometrikoak edo pantailaren blokeoa"</string>
+    <string name="use_custom_sorting">Erabili pertsonalizatutako ordenatzea</string>
+    <string name="use_default">Erabili lehenetsia</string>
+    <string name="use_english_language">Erabili ingelesa</string>
+    <string msgid="6533512708069459542" name="use_face_label">"Erabili aurpegia"</string>
+    <string msgid="2116180187159450292" name="use_face_or_screen_lock_label">"Erabili aurpegia edo pantailaren blokeoa"</string>
+    <string msgid="6961788485681412417" name="use_fingerprint_label">"Erabili hatz-marka"</string>
+    <string msgid="7577690399303139443" name="use_fingerprint_or_screen_lock_label">"Erabili hatz-marka edo pantailaren blokeoa"</string>
+    <string name="use_for_this_album">Erabili album honetarako soilik</string>
+    <string name="use_for_this_folder">Erabili karpeta hau soilik</string>
+    <string name="use_for_this_playlist">Erabili erreprodukzio-zerrenda honetarako soilik</string>
+    <string name="use_same_snooze">Erabili atzeratze-denbora berdina beti</string>
+    <string msgid="5459869335976243512" name="use_screen_lock_label">"Erabili pantailaren blokeoa"</string>
+    <string name="value">Balioa</string>
+    <string name="value_cannot_be_empty">Balioa ezin da hutsik egon</string>
+    <string name="value_copied_to_clipboard">Balioa arbelera kopiatu da</string>
+    <string name="value_copied_to_clipboard_show">Balioa arbelera kopiatu da:\n%s</string>
+    <string name="version_placeholder">%s bertsioa</string>
+    <string name="vibrate_on_button_press">Dardara egin botoia sakatzean</string>
+    <string name="view_contact">Ikusi kontaktuaren xehetasunak</string>
+    <string name="view_contact_details">Ikusi kontaktuaren xehetasunak</string>
+    <string name="visibility">Ikusgaitasuna</string>
+    <string name="voice_recorder_short">Grabagailua</string>
+    <string name="volume">Bolumena</string>
+    <string name="wallpapers">Horma-irudiak</string>
+    <string name="website">Webgunea</string>
+    <string name="website_label">Iturburu-kodeak ikusteko joan hona</string>
+    <string name="wednesday">Asteazkena</string>
+    <string name="wednesday_letter">A</string>
+    <string name="wednesday_short">Az</string>
+    <string name="week_number_short">aste</string>
+    <string name="welcome_to_app_name">Ongi etorri %s-ra!</string>
+    <string name="whats_new">Zer berri</string>
+    <string name="whats_new_disclaimer">* hemen eguneraketa handienak agertzen dira soilik, hobekuntza txikiak ere beti egoten dira</string>
+    <string name="white">Zuria</string>
+    <string name="widgets">Trepetak</string>
+    <string name="work">Lana</string>
+    <string name="work_fax">Laneko faxa</string>
+    <string name="wrong_folder_selected">Karpeta okerra hautatu da, mesedez hautatu \'%s\' bidea</string>
+    <string name="wrong_pattern">Okerreko eredua</string>
+    <string name="wrong_pin">Okerreko PIN</string>
+    <string name="wrong_root_selected">Okerreko karpeta hautatu da, hautatu SD txartelaren erro-karpeta</string>
+    <string name="wrong_root_selected_usb">Karpeta okerra hautatu da, hautatu USB gailuaren erro-karpeta</string>
+    <string name="year">Urtea</string>
+    <string name="yes">Bai</string>
+    <string name="yesterday">Atzo</string>
+    <string name="your_sounds">Zure soinuak</string>
+    <string name="zero">Zero</string>
+    <string name="zip4j_title">Zip4j (ZIP konpresio eta deskonpresioa)</string>
+</resources>

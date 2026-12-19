@@ -1,0 +1,1220 @@
+-- Merging decision tree log ---
+provider#androidx.core.content.FileProvider
+INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:190:9-198:20
+	android:grantUriPermissions
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:194:13-47
+	android:authorities
+		INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:192:13-60
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:193:13-37
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:191:13-62
+manifest
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:2:1-465:12
+INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:2:1-465:12
+INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:2:1-465:12
+INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:2:1-465:12
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:2:1-86:12
+MERGED from [com.google.android.material:material:1.14.0] /home/runner/.gradle/caches/9.9.1/transforms/fff4e09676996eb1928ce6a19100bab9/transformed/material-1.14.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] /home/runner/.gradle/caches/9.9.1/transforms/4b32e2edc396a721d68700c47a8d04c3/transformed/constraintlayout-2.2.2/AndroidManifest.xml:2:1-9:12
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/runner/.gradle/caches/9.9.1/transforms/368ac52aa1ee7be5087b1b1c1a750248/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.github.tibbi:RecyclerView-FastScroller:5a95285b1f] /home/runner/.gradle/caches/9.9.1/transforms/84b74f6c87c5751db7b1c19834453a4a/transformed/jetified-RecyclerView-FastScroller-5a95285b1f/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.biometric:biometric-ktx:1.4.0-alpha02] /home/runner/.gradle/caches/9.9.1/transforms/cbcf8d6bf53a99244f45e8b1831f0f6d/transformed/jetified-biometric-ktx-1.4.0-alpha02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.biometric:biometric:1.4.0-alpha02] /home/runner/.gradle/caches/9.9.1/transforms/0f1931d5f3541eccf03a743631da79ae/transformed/biometric-1.4.0-alpha02/AndroidManifest.xml:17:1-27:12
+MERGED from [com.github.tibbi.reprint:tests:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/1add6525020658d0fc2e9e62c60275c1/transformed/jetified-tests-2cb206415d/AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.tibbi.reprint:rxjava:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/a4264149c40574ea89a01ffda659af04/transformed/jetified-rxjava-2cb206415d/AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.tibbi.reprint:rxjava2:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/d3ff88755554fac9968d53b150470c58/transformed/jetified-rxjava2-2cb206415d/AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.tibbi.reprint:core:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/882eaf73f371bf9f3d956b3123c601e5/transformed/jetified-core-2cb206415d/AndroidManifest.xml:2:1-9:12
+MERGED from [com.github.aritraroy.patternLockView:patternlockview-reactive:a90b0d4bf0] /home/runner/.gradle/caches/9.9.1/transforms/e68e90ac66045ee0f557687bdb00f50d/transformed/jetified-patternlockview-reactive-a90b0d4bf0/AndroidManifest.xml:2:1-12:12
+MERGED from [com.github.aritraroy.patternLockView:patternlockview:a90b0d4bf0] /home/runner/.gradle/caches/9.9.1/transforms/7b2b68fba42faf8fc8013fbf34497ef5/transformed/jetified-patternlockview-a90b0d4bf0/AndroidManifest.xml:2:1-12:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/runner/.gradle/caches/9.9.1/transforms/0126d809da54bf1ba6d7aecde3bd2a28/transformed/jetified-appcompat-resources-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/runner/.gradle/caches/9.9.1/transforms/cd80edd8c4d0cee6a201c15a5deccf29/transformed/appcompat-1.7.1/AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.bumptech.glide:glide:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/ec5c4d0ce872f448d568008ee8cfdcde/transformed/jetified-glide-5.0.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/ff05765aa1fe8583f0ebd91509662eb0/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] /home/runner/.gradle/caches/9.9.1/transforms/9cbdedc98d6bc973ef395c143ac02546/transformed/jetified-fragment-ktx-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.6.1] /home/runner/.gradle/caches/9.9.1/transforms/ce7bf8fb3b859d8fdc3e156fba7ad78b/transformed/fragment-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/06e1978724bdff4c23fce620889525e9/transformed/jetified-activity-ktx-1.12.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/8e76918416ee3fac6577dac0cb5aa989/transformed/jetified-activity-1.12.4/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/ef4c0abd46dd6efbb07feb97970b2d3a/transformed/jetified-material3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/9e029ba2b10232a73caa3a892b009144/transformed/jetified-activity-compose-1.12.4/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media3:media3-exoplayer:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/67edaf691442b8b92a13c7f712196276/transformed/jetified-media3-exoplayer-1.11.1/AndroidManifest.xml:17:1-25:12
+MERGED from [androidx.media3:media3-datasource:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/0612f667760afc75c0f25cb8b28021d6/transformed/jetified-media3-datasource-1.11.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-extractor:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/1118794350458acfc3157663fdfbc393/transformed/jetified-media3-extractor-1.11.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/069facf51e32cdbd2e51aaa85b69944c/transformed/jetified-media3-container-1.11.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/f939caa552d3294abba782cdf3024146/transformed/jetified-media3-decoder-1.11.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/0e8119e0c8456e5fd6d58270f9f6fe76/transformed/jetified-media3-database-1.11.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/97af33c4776ec7bd771f8bb33d74d7df/transformed/jetified-media3-common-1.11.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:17:1-46:12
+MERGED from [androidx.media:media:1.8.0] /home/runner/.gradle/caches/9.9.1/transforms/8853167fa19690070a998bbad0cf3194/transformed/media-1.8.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/c100f71fe55de11a64f49e48c817d756/transformed/swiperefreshlayout-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.documentfile:documentfile:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/0acdca922c454163be1c1d9a3acacc12/transformed/documentfile-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/runner/.gradle/caches/9.9.1/transforms/9c87428caf7cf3113a8123f6dd710686/transformed/jetified-graphics-shapes-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/570cdbb1b7a8398ccdfe949aa093335b/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/f24960eaae5d93be2bba31de0a2b19f7/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/e5b658e9000952f25427d6564adb1c28/transformed/jetified-lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] /home/runner/.gradle/caches/9.9.1/transforms/edb45dd2cfa8ddf1cc40a25ebfbba12e/transformed/jetified-navigationevent/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] /home/runner/.gradle/caches/9.9.1/transforms/558097905026b089a478ba960d2eaf11/transformed/jetified-navigationevent-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/99bd00477b493d4e590e16106708d323/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/4df57b786312604a196173c25f0a2b9f/transformed/jetified-foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/67d7a4e03d9917cadaf28e759cb3e1fb/transformed/jetified-animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/c84274e690ecd897f9d09c2dfad1853f/transformed/jetified-foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/79f8048f63e4224857ad8adc6ed05993/transformed/jetified-animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/48044d42fd2a7a2d1e60e917067ee973/transformed/jetified-runtime-annotation/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/a19163f2cdf832d77bdd143c11313c6f/transformed/jetified-ui-tooling-preview/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/baee3e9f8fc9bc9a98e78519bab24ef5/transformed/jetified-ui-geometry/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/93cb2d588b73c5bf49fb8059f311c06c/transformed/jetified-ui-util/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/66fd7cfddfcde4f5f44257b41881d72b/transformed/jetified-ui-unit/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/bc9d979d9502a29a667ffa6f79dc38cc/transformed/jetified-ui-text/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/ff04b823914b12d86830e800b0a48854/transformed/jetified-ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/604c8cbcdb943ab08d41a707bdf40551/transformed/jetified-runtime/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/d111bc74520fdaf1ce8f6819445140c6/transformed/jetified-runtime-saveable/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/abe26c885e069b57b1f48e75062b0ae3/transformed/jetified-savedstate-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/16a05c9e992444b288d947de273b8726/transformed/jetified-savedstate-ktx-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/9f6a0d1360264139c7189931c023fcc2/transformed/jetified-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/4ce581f789141c960b5dbac2ec63f152/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/83cd6b1478f74e4b2c62a31be7bd8a3d/transformed/jetified-lifecycle-viewmodel/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/068f8eb5f6ba9b9a71998a603a184106/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/36ea91db48d5ed07872c38de5a622bef/transformed/jetified-lifecycle-viewmodel-savedstate/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/6a55b30046a133bb2d4d31b968de2c39/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/664539b25eefb0eb4c12e4e17fc465a2/transformed/jetified-core-ktx-1.18.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/runner/.gradle/caches/9.9.1/transforms/2c2b42d037208c9cec34c92b21ea69a8/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /home/runner/.gradle/caches/9.9.1/transforms/46cc41c2bd7b48c157ca25d98a584434/transformed/recyclerview-1.2.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/b806e82dee83f2e96b8dcd4a733f6f6c/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/c04c9fe06dd8837e1dd2971e1945d485/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/5fa52f98140e6a876548222d8e245517/transformed/customview-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.5.0] /home/runner/.gradle/caches/9.9.1/transforms/9b66e6be7b31bde4f32b877141a0956f/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/49539cf864e829167332144f472bd30f/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/e6d7e57e5983687d9b6560c9488700d9/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/dac495d9fb596d459947f536c96c6dbd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/75cae2a0cd71e276f3b3b9bba715ce82/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/runner/.gradle/caches/9.9.1/transforms/c2717cadcfe0aa9184f8000df63c7e47/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/6fdc90e17d1ae37f8596ebd01235e698/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/9c0f213ed4aa2c9bb4937a412920f3ec/transformed/jetified-lifecycle-runtime/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/6d39849b95cac355c27a787d1b276ba1/transformed/jetified-lifecycle-runtime-ktx/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/500706d03d797b5818e2ae2308a26c39/transformed/jetified-lifecycle-runtime-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/3d09bd916ea34f1dce12cd57c3daac04/transformed/jetified-lifecycle-service-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/14ca10433c741f4bf5a6cac032f362a5/transformed/jetified-lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/b1906abcf4eff819fce61a7da6ea699b/transformed/jetified-lifecycle-viewmodel-compose/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/runner/.gradle/caches/9.9.1/transforms/09e5b0fbc262bc30af98300122974a36/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/runner/.gradle/caches/9.9.1/transforms/0179ebdc639064ecd551d6339ec4ba64/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/689a3d6b7c1889b3e85b060ad9f5143e/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-viewbinding:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/fec443992741a8971cf7b598cd726bab/transformed/jetified-ui-viewbinding-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.databinding:viewbinding:9.5.1] /home/runner/.gradle/caches/9.9.1/transforms/3619b09c7f37bd7205d2c0a873600861/transformed/jetified-viewbinding-9.5.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/8c57b3136282d8261b131857059d48c1/transformed/jetified-room-ktx-2.8.5/AndroidManifest.xml:17:1-22:12
+MERGED from [io.github.oshai:kotlin-logging-android-debug:5.1.0] /home/runner/.gradle/caches/9.9.1/transforms/eb2b1706dff756709a0630556fbb295a/transformed/jetified-kotlin-logging-debug/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] /home/runner/.gradle/caches/9.9.1/transforms/4fb54d798ac676318311a10c551eecbe/transformed/exifinterface-1.4.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/9f43f282d8ff5168ab193e6f5b7cf64f/transformed/jetified-startup-runtime-1.2.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/0a60202a9d54e3c4cd7afe2db6338326/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/34c774b5df2add3f13eb3fb1ad7a27a0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/a0798b3daaac19349b50d47eeea6968d/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/9e63ae4faf9d33971649d43fb5ffdced/transformed/jetified-gifdecoder-5.0.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/runner/.gradle/caches/9.9.1/transforms/1e74566e8de461902ffd67581515cda7/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/f4116633acefe6bde6bf98181c1f7dfa/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/runner/.gradle/caches/9.9.1/transforms/8acfa683b0bc3345800499670fd0c264/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/runner/.gradle/caches/9.9.1/transforms/c04b435128fd500b50a8333f4df6736d/transformed/jetified-sqlite-framework/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/runner/.gradle/caches/9.9.1/transforms/1369c6bb4fec058ea583847e6c220069/transformed/jetified-sqlite/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/runner/.gradle/caches/9.9.1/transforms/f6e4a97368cac23ba348cf202702e7bd/transformed/jetified-annotation-experimental-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/04bcde2e265d2a14598d223e6edd8eb6/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [org.greenrobot:eventbus:3.3.1] /home/runner/.gradle/caches/9.9.1/transforms/1b853080df2e6ed35b39a1827e39a3aa/transformed/jetified-eventbus-3.3.1/AndroidManifest.xml:2:1-9:12
+MERGED from [me.grantland:autofittextview:0.2.1] /home/runner/.gradle/caches/9.9.1/transforms/435cced05a6edff1c595ee5107919567/transformed/jetified-autofittextview-0.2.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.github.naveensingh:rtl-viewpager:2.0.2] /home/runner/.gradle/caches/9.9.1/transforms/2a7a391ed3a538eef917041af4f35115/transformed/jetified-rtl-viewpager-2.0.2/AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/28d67e851b38dbef8f2539fbafeac65a/transformed/jetified-disklrucache-5.0.7/AndroidManifest.xml:2:1-7:12
+MERGED from [io.reactivex.rxjava2:rxandroid:2.0.0] /home/runner/.gradle/caches/9.9.1/transforms/e0ce3e044572239eaead96619525e74a/transformed/jetified-rxandroid-2.0.0/AndroidManifest.xml:15:1-21:12
+	package
+		INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:2:11-69
+	android:installLocation
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:4:5-35
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:6:5-68
+MERGED from [androidx.media3:media3-exoplayer:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/67edaf691442b8b92a13c7f712196276/transformed/jetified-media3-exoplayer-1.11.1/AndroidManifest.xml:23:5-68
+MERGED from [androidx.media3:media3-exoplayer:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/67edaf691442b8b92a13c7f712196276/transformed/jetified-media3-exoplayer-1.11.1/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:6:22-65
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:7:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:8:5-92
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:8:22-89
+uses-permission#android.permission.MODIFY_AUDIO_SETTINGS
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:9:5-80
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:9:22-77
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:10:5-75
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:10:22-72
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:11:5-77
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:11:22-74
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:12:5-14:38
+	android:maxSdkVersion
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:14:9-35
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:13:9-65
+uses-permission#android.permission.USE_FINGERPRINT
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:16:5-18:31
+REJECTED from [androidx.biometric:biometric:1.4.0-alpha02] /home/runner/.gradle/caches/9.9.1/transforms/0f1931d5f3541eccf03a743631da79ae/transformed/biometric-1.4.0-alpha02/AndroidManifest.xml:25:5-74
+REJECTED from [com.github.tibbi.reprint:core:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/882eaf73f371bf9f3d956b3123c601e5/transformed/jetified-core-2cb206415d/AndroidManifest.xml:7:5-74
+	tools:node
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:18:9-28
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:17:9-58
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:20:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/67edaf691442b8b92a13c7f712196276/transformed/jetified-media3-exoplayer-1.11.1/AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-exoplayer:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/67edaf691442b8b92a13c7f712196276/transformed/jetified-media3-exoplayer-1.11.1/AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/97af33c4776ec7bd771f8bb33d74d7df/transformed/jetified-media3-common-1.11.1/AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/97af33c4776ec7bd771f8bb33d74d7df/transformed/jetified-media3-common-1.11.1/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:20:22-76
+uses-permission#android.permission.INTERNET
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:21:5-67
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:21:22-64
+uses-feature#android.hardware.faketouch
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:23:5-25:36
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:13:5-15:36
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:13:5-15:36
+	android:required
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:25:9-33
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:24:9-50
+uses-feature#android.hardware.screen.portrait
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:27:5-29:36
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:16:5-18:36
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:16:5-18:36
+	android:required
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:29:9-33
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:28:9-56
+application
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:31:5-464:19
+INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:31:5-464:19
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:33:5-84:19
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:33:5-84:19
+MERGED from [com.google.android.material:material:1.14.0] /home/runner/.gradle/caches/9.9.1/transforms/fff4e09676996eb1928ce6a19100bab9/transformed/material-1.14.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.14.0] /home/runner/.gradle/caches/9.9.1/transforms/fff4e09676996eb1928ce6a19100bab9/transformed/material-1.14.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] /home/runner/.gradle/caches/9.9.1/transforms/4b32e2edc396a721d68700c47a8d04c3/transformed/constraintlayout-2.2.2/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] /home/runner/.gradle/caches/9.9.1/transforms/4b32e2edc396a721d68700c47a8d04c3/transformed/constraintlayout-2.2.2/AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/runner/.gradle/caches/9.9.1/transforms/368ac52aa1ee7be5087b1b1c1a750248/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:7:5-20
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/runner/.gradle/caches/9.9.1/transforms/368ac52aa1ee7be5087b1b1c1a750248/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:22:5-44:19
+MERGED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:22:5-44:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/9f43f282d8ff5168ab193e6f5b7cf64f/transformed/jetified-startup-runtime-1.2.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/9f43f282d8ff5168ab193e6f5b7cf64f/transformed/jetified-startup-runtime-1.2.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/runner/.gradle/caches/9.9.1/transforms/8acfa683b0bc3345800499670fd0c264/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/runner/.gradle/caches/9.9.1/transforms/8acfa683b0bc3345800499670fd0c264/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+	android:requestLegacyExternalStorage
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:38:9-52
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:35:9-31
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:33:18-44
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:37:9-50
+	android:appCategory
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:34:9-36
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:39:9-48
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:36:9-43
+	android:allowBackup
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:33:9-35
+	android:theme
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:40:9-40
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:32:9-51
+activity#org.fossify.musicplayer.activities.SplashActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:46:9-49:50
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:48:13-37
+	android:theme
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:49:13-47
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:47:13-54
+activity#org.fossify.musicplayer.activities.MainActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:51:9-55:47
+	android:launchMode
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:55:13-44
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:54:13-36
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:53:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:52:13-52
+activity#org.fossify.musicplayer.activities.WidgetConfigureActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:57:9-65:20
+	android:screenOrientation
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:60:13-49
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:59:13-36
+	android:theme
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:61:13-55
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:58:13-63
+intent-filter#action:name:android.appwidget.action.APPWIDGET_CONFIGURE
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:62:13-64:29
+action#android.appwidget.action.APPWIDGET_CONFIGURE
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:63:17-87
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:63:25-84
+activity#org.fossify.commons.activities.AboutActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:67:9-72:69
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:72:13-66
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:71:13-42
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:70:13-37
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:69:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:68:13-72
+activity#org.fossify.commons.activities.CustomizationActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:74:9-79:73
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:79:13-70
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:78:13-53
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:77:13-37
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:76:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:75:13-80
+activity#org.fossify.musicplayer.activities.SettingsActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:81:9-92:20
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:86:13-66
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:85:13-45
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:84:13-36
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:83:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:82:13-56
+intent-filter#action:name:android.intent.action.APPLICATION_PREFERENCES+category:name:android.intent.category.DEFAULT
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:88:13-91:29
+action#android.intent.action.APPLICATION_PREFERENCES
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:89:17-88
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:89:25-85
+category#android.intent.category.DEFAULT
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:90:17-76
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:90:27-73
+activity#org.fossify.musicplayer.activities.ExcludedFoldersActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:94:9-99:73
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:99:13-70
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:98:13-53
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:97:13-37
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:96:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:95:13-63
+activity#org.fossify.musicplayer.activities.EqualizerActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:101:9-106:69
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:106:13-66
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:105:13-46
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:104:13-37
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:103:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:102:13-57
+activity#org.fossify.musicplayer.activities.AlbumsActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:108:9-113:69
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:113:13-66
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:112:13-43
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:111:13-37
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:110:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:109:13-77
+activity#org.fossify.musicplayer.activities.TracksActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:115:9-120:94
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:120:13-91
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:119:13-43
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:118:13-37
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:117:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:116:13-54
+activity#org.fossify.musicplayer.activities.TrackActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:122:9-151:20
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:126:13-66
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:125:13-36
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:124:13-48
+	android:theme
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:127:13-52
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:123:13-53
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.DEFAULT+data:mimeType:application/itunes+data:mimeType:application/ogg+data:mimeType:application/x-ogg+data:mimeType:audio/*+data:scheme:content
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:129:13-138:29
+action#android.intent.action.VIEW
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:130:17-69
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:130:25-66
+data
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+	android:scheme
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:23-47
+	android:mimeType
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.DEFAULT+data:mimeType:application/itunes+data:mimeType:application/ogg+data:mimeType:application/x-ogg+data:mimeType:audio/*+data:scheme:file
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:140:13-149:29
+activity#org.fossify.musicplayer.activities.QueueActivity
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:153:9-158:70
+	android:parentActivityName
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:158:13-67
+	android:label
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:157:13-48
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:156:13-37
+	android:configChanges
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:155:13-48
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:154:13-53
+service#org.fossify.musicplayer.playback.PlaybackService
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:160:9-168:19
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:162:13-36
+	android:foregroundServiceType
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:163:13-58
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:161:13-53
+intent-filter#action:name:android.media.browse.MediaBrowserService+action:name:androidx.media3.session.MediaLibraryService
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:164:13-167:29
+action#androidx.media3.session.MediaLibraryService
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:165:17-86
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:165:25-83
+action#android.media.browse.MediaBrowserService
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:166:17-83
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:166:25-80
+receiver#org.fossify.musicplayer.helpers.MyWidgetProvider
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:170:9-180:20
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:172:13-36
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:173:13-56
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:171:13-53
+intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:174:13-176:29
+action#android.appwidget.action.APPWIDGET_UPDATE
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:175:17-84
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:175:25-81
+meta-data#android.appwidget.provider
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:177:13-179:55
+	android:resource
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:179:17-52
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:178:17-58
+receiver#androidx.media3.session.MediaButtonReceiver
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:182:9-188:20
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:184:13-36
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:183:13-71
+intent-filter#action:name:android.intent.action.MEDIA_BUTTON
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:185:13-187:29
+action#android.intent.action.MEDIA_BUTTON
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:186:17-77
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:186:25-74
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Red
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:200:9-212:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:202:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:203:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:206:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:205:13-56
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:204:13-51
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:201:13-58
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+action#android.intent.action.MAIN
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Pink
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:214:9-226:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:216:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:217:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:220:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:219:13-57
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:218:13-52
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:215:13-59
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Purple
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:228:9-240:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:230:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:231:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:234:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:233:13-59
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:232:13-54
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:229:13-61
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Deep_purple
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:242:9-254:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:244:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:245:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:248:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:247:13-64
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:246:13-59
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:243:13-66
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Indigo
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:256:9-268:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:258:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:259:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:262:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:261:13-59
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:260:13-54
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:257:13-61
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Blue
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:270:9-282:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:272:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:273:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:276:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:275:13-57
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:274:13-52
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:271:13-59
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Light_blue
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:284:9-296:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:286:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:287:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:290:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:289:13-63
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:288:13-58
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:285:13-65
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Cyan
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:298:9-310:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:300:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:301:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:304:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:303:13-57
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:302:13-52
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:299:13-59
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Teal
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:312:9-324:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:314:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:315:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:318:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:317:13-57
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:316:13-52
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:313:13-59
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Green
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:326:9-338:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:328:13-35
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:329:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:332:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:331:13-52
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:330:13-47
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:327:13-60
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Light_green
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:340:9-352:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:342:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:343:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:346:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:345:13-64
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:344:13-59
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:341:13-66
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Lime
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:354:9-366:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:356:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:357:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:360:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:359:13-57
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:358:13-52
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:355:13-59
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Yellow
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:368:9-380:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:370:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:371:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:374:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:373:13-59
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:372:13-54
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:369:13-61
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Amber
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:382:9-394:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:384:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:385:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:388:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:387:13-58
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:386:13-53
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:383:13-60
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Orange
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:396:9-407:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:398:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:399:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:402:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:401:13-59
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:400:13-54
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:397:13-61
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Deep_orange
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:409:9-421:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:411:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:412:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:415:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:414:13-64
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:413:13-59
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:410:13-66
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Brown
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:423:9-435:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:425:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:426:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:429:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:428:13-58
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:427:13-53
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:424:13-60
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Blue_grey
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:437:9-449:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:439:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:440:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:443:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:442:13-62
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:441:13-57
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:438:13-64
+activity-alias#org.fossify.musicplayer.activities.SplashActivity.Grey_black
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:451:9-463:26
+	android:enabled
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:453:13-36
+	android:exported
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:454:13-36
+	android:targetActivity
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:457:13-64
+	android:roundIcon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:456:13-63
+	android:icon
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:455:13-58
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:452:13-65
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:195:13-197:58
+	android:resource
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:197:17-55
+	android:name
+		ADDED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:196:17-67
+uses-sdk
+INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:6:5-44
+MERGED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.material:material:1.14.0] /home/runner/.gradle/caches/9.9.1/transforms/fff4e09676996eb1928ce6a19100bab9/transformed/material-1.14.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.14.0] /home/runner/.gradle/caches/9.9.1/transforms/fff4e09676996eb1928ce6a19100bab9/transformed/material-1.14.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] /home/runner/.gradle/caches/9.9.1/transforms/4b32e2edc396a721d68700c47a8d04c3/transformed/constraintlayout-2.2.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.2] /home/runner/.gradle/caches/9.9.1/transforms/4b32e2edc396a721d68700c47a8d04c3/transformed/constraintlayout-2.2.2/AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/runner/.gradle/caches/9.9.1/transforms/368ac52aa1ee7be5087b1b1c1a750248/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:5:5-44
+MERGED from [com.airbnb.android:lottie:6.7.1] /home/runner/.gradle/caches/9.9.1/transforms/368ac52aa1ee7be5087b1b1c1a750248/transformed/jetified-lottie-6.7.1/AndroidManifest.xml:5:5-44
+MERGED from [com.github.tibbi:RecyclerView-FastScroller:5a95285b1f] /home/runner/.gradle/caches/9.9.1/transforms/84b74f6c87c5751db7b1c19834453a4a/transformed/jetified-RecyclerView-FastScroller-5a95285b1f/AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.tibbi:RecyclerView-FastScroller:5a95285b1f] /home/runner/.gradle/caches/9.9.1/transforms/84b74f6c87c5751db7b1c19834453a4a/transformed/jetified-RecyclerView-FastScroller-5a95285b1f/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.biometric:biometric-ktx:1.4.0-alpha02] /home/runner/.gradle/caches/9.9.1/transforms/cbcf8d6bf53a99244f45e8b1831f0f6d/transformed/jetified-biometric-ktx-1.4.0-alpha02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.biometric:biometric-ktx:1.4.0-alpha02] /home/runner/.gradle/caches/9.9.1/transforms/cbcf8d6bf53a99244f45e8b1831f0f6d/transformed/jetified-biometric-ktx-1.4.0-alpha02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.biometric:biometric:1.4.0-alpha02] /home/runner/.gradle/caches/9.9.1/transforms/0f1931d5f3541eccf03a743631da79ae/transformed/biometric-1.4.0-alpha02/AndroidManifest.xml:20:5-44
+MERGED from [androidx.biometric:biometric:1.4.0-alpha02] /home/runner/.gradle/caches/9.9.1/transforms/0f1931d5f3541eccf03a743631da79ae/transformed/biometric-1.4.0-alpha02/AndroidManifest.xml:20:5-44
+MERGED from [com.github.tibbi.reprint:tests:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/1add6525020658d0fc2e9e62c60275c1/transformed/jetified-tests-2cb206415d/AndroidManifest.xml:5:5-44
+MERGED from [com.github.tibbi.reprint:tests:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/1add6525020658d0fc2e9e62c60275c1/transformed/jetified-tests-2cb206415d/AndroidManifest.xml:5:5-44
+MERGED from [com.github.tibbi.reprint:rxjava:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/a4264149c40574ea89a01ffda659af04/transformed/jetified-rxjava-2cb206415d/AndroidManifest.xml:5:5-44
+MERGED from [com.github.tibbi.reprint:rxjava:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/a4264149c40574ea89a01ffda659af04/transformed/jetified-rxjava-2cb206415d/AndroidManifest.xml:5:5-44
+MERGED from [com.github.tibbi.reprint:rxjava2:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/d3ff88755554fac9968d53b150470c58/transformed/jetified-rxjava2-2cb206415d/AndroidManifest.xml:5:5-44
+MERGED from [com.github.tibbi.reprint:rxjava2:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/d3ff88755554fac9968d53b150470c58/transformed/jetified-rxjava2-2cb206415d/AndroidManifest.xml:5:5-44
+MERGED from [com.github.tibbi.reprint:core:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/882eaf73f371bf9f3d956b3123c601e5/transformed/jetified-core-2cb206415d/AndroidManifest.xml:5:5-44
+MERGED from [com.github.tibbi.reprint:core:2cb206415d] /home/runner/.gradle/caches/9.9.1/transforms/882eaf73f371bf9f3d956b3123c601e5/transformed/jetified-core-2cb206415d/AndroidManifest.xml:5:5-44
+MERGED from [com.github.aritraroy.patternLockView:patternlockview-reactive:a90b0d4bf0] /home/runner/.gradle/caches/9.9.1/transforms/e68e90ac66045ee0f557687bdb00f50d/transformed/jetified-patternlockview-reactive-a90b0d4bf0/AndroidManifest.xml:8:5-10:41
+MERGED from [com.github.aritraroy.patternLockView:patternlockview-reactive:a90b0d4bf0] /home/runner/.gradle/caches/9.9.1/transforms/e68e90ac66045ee0f557687bdb00f50d/transformed/jetified-patternlockview-reactive-a90b0d4bf0/AndroidManifest.xml:8:5-10:41
+MERGED from [com.github.aritraroy.patternLockView:patternlockview:a90b0d4bf0] /home/runner/.gradle/caches/9.9.1/transforms/7b2b68fba42faf8fc8013fbf34497ef5/transformed/jetified-patternlockview-a90b0d4bf0/AndroidManifest.xml:8:5-10:41
+MERGED from [com.github.aritraroy.patternLockView:patternlockview:a90b0d4bf0] /home/runner/.gradle/caches/9.9.1/transforms/7b2b68fba42faf8fc8013fbf34497ef5/transformed/jetified-patternlockview-a90b0d4bf0/AndroidManifest.xml:8:5-10:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/runner/.gradle/caches/9.9.1/transforms/0126d809da54bf1ba6d7aecde3bd2a28/transformed/jetified-appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] /home/runner/.gradle/caches/9.9.1/transforms/0126d809da54bf1ba6d7aecde3bd2a28/transformed/jetified-appcompat-resources-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/runner/.gradle/caches/9.9.1/transforms/cd80edd8c4d0cee6a201c15a5deccf29/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] /home/runner/.gradle/caches/9.9.1/transforms/cd80edd8c4d0cee6a201c15a5deccf29/transformed/appcompat-1.7.1/AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:glide:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/ec5c4d0ce872f448d568008ee8cfdcde/transformed/jetified-glide-5.0.7/AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:glide:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/ec5c4d0ce872f448d568008ee8cfdcde/transformed/jetified-glide-5.0.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/ff05765aa1fe8583f0ebd91509662eb0/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/ff05765aa1fe8583f0ebd91509662eb0/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] /home/runner/.gradle/caches/9.9.1/transforms/9cbdedc98d6bc973ef395c143ac02546/transformed/jetified-fragment-ktx-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.6.1] /home/runner/.gradle/caches/9.9.1/transforms/9cbdedc98d6bc973ef395c143ac02546/transformed/jetified-fragment-ktx-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.1] /home/runner/.gradle/caches/9.9.1/transforms/ce7bf8fb3b859d8fdc3e156fba7ad78b/transformed/fragment-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.6.1] /home/runner/.gradle/caches/9.9.1/transforms/ce7bf8fb3b859d8fdc3e156fba7ad78b/transformed/fragment-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/06e1978724bdff4c23fce620889525e9/transformed/jetified-activity-ktx-1.12.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/06e1978724bdff4c23fce620889525e9/transformed/jetified-activity-ktx-1.12.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/8e76918416ee3fac6577dac0cb5aa989/transformed/jetified-activity-1.12.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/8e76918416ee3fac6577dac0cb5aa989/transformed/jetified-activity-1.12.4/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/ef4c0abd46dd6efbb07feb97970b2d3a/transformed/jetified-material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/ef4c0abd46dd6efbb07feb97970b2d3a/transformed/jetified-material3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/9e029ba2b10232a73caa3a892b009144/transformed/jetified-activity-compose-1.12.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.12.4] /home/runner/.gradle/caches/9.9.1/transforms/9e029ba2b10232a73caa3a892b009144/transformed/jetified-activity-compose-1.12.4/AndroidManifest.xml:5:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/67edaf691442b8b92a13c7f712196276/transformed/jetified-media3-exoplayer-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/67edaf691442b8b92a13c7f712196276/transformed/jetified-media3-exoplayer-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/0612f667760afc75c0f25cb8b28021d6/transformed/jetified-media3-datasource-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/0612f667760afc75c0f25cb8b28021d6/transformed/jetified-media3-datasource-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/1118794350458acfc3157663fdfbc393/transformed/jetified-media3-extractor-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/1118794350458acfc3157663fdfbc393/transformed/jetified-media3-extractor-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/069facf51e32cdbd2e51aaa85b69944c/transformed/jetified-media3-container-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/069facf51e32cdbd2e51aaa85b69944c/transformed/jetified-media3-container-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/f939caa552d3294abba782cdf3024146/transformed/jetified-media3-decoder-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/f939caa552d3294abba782cdf3024146/transformed/jetified-media3-decoder-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/0e8119e0c8456e5fd6d58270f9f6fe76/transformed/jetified-media3-database-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/0e8119e0c8456e5fd6d58270f9f6fe76/transformed/jetified-media3-database-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/97af33c4776ec7bd771f8bb33d74d7df/transformed/jetified-media3-common-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/97af33c4776ec7bd771f8bb33d74d7df/transformed/jetified-media3-common-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.8.0] /home/runner/.gradle/caches/9.9.1/transforms/8853167fa19690070a998bbad0cf3194/transformed/media-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.8.0] /home/runner/.gradle/caches/9.9.1/transforms/8853167fa19690070a998bbad0cf3194/transformed/media-1.8.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/c100f71fe55de11a64f49e48c817d756/transformed/swiperefreshlayout-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/c100f71fe55de11a64f49e48c817d756/transformed/swiperefreshlayout-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/0acdca922c454163be1c1d9a3acacc12/transformed/documentfile-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/0acdca922c454163be1c1d9a3acacc12/transformed/documentfile-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/runner/.gradle/caches/9.9.1/transforms/9c87428caf7cf3113a8123f6dd710686/transformed/jetified-graphics-shapes-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] /home/runner/.gradle/caches/9.9.1/transforms/9c87428caf7cf3113a8123f6dd710686/transformed/jetified-graphics-shapes-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/570cdbb1b7a8398ccdfe949aa093335b/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/570cdbb1b7a8398ccdfe949aa093335b/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/f24960eaae5d93be2bba31de0a2b19f7/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/f24960eaae5d93be2bba31de0a2b19f7/transformed/lifecycle-livedata-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/e5b658e9000952f25427d6564adb1c28/transformed/jetified-lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/e5b658e9000952f25427d6564adb1c28/transformed/jetified-lifecycle-livedata-core-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] /home/runner/.gradle/caches/9.9.1/transforms/edb45dd2cfa8ddf1cc40a25ebfbba12e/transformed/jetified-navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.2] /home/runner/.gradle/caches/9.9.1/transforms/edb45dd2cfa8ddf1cc40a25ebfbba12e/transformed/jetified-navigationevent/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] /home/runner/.gradle/caches/9.9.1/transforms/558097905026b089a478ba960d2eaf11/transformed/jetified-navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.0.2] /home/runner/.gradle/caches/9.9.1/transforms/558097905026b089a478ba960d2eaf11/transformed/jetified-navigationevent-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/99bd00477b493d4e590e16106708d323/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/99bd00477b493d4e590e16106708d323/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/4df57b786312604a196173c25f0a2b9f/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/4df57b786312604a196173c25f0a2b9f/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/67d7a4e03d9917cadaf28e759cb3e1fb/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/67d7a4e03d9917cadaf28e759cb3e1fb/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/c84274e690ecd897f9d09c2dfad1853f/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/c84274e690ecd897f9d09c2dfad1853f/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/79f8048f63e4224857ad8adc6ed05993/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.8.1] /home/runner/.gradle/caches/9.9.1/transforms/79f8048f63e4224857ad8adc6ed05993/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/48044d42fd2a7a2d1e60e917067ee973/transformed/jetified-runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/48044d42fd2a7a2d1e60e917067ee973/transformed/jetified-runtime-annotation/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/a19163f2cdf832d77bdd143c11313c6f/transformed/jetified-ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/a19163f2cdf832d77bdd143c11313c6f/transformed/jetified-ui-tooling-preview/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/baee3e9f8fc9bc9a98e78519bab24ef5/transformed/jetified-ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/baee3e9f8fc9bc9a98e78519bab24ef5/transformed/jetified-ui-geometry/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/93cb2d588b73c5bf49fb8059f311c06c/transformed/jetified-ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/93cb2d588b73c5bf49fb8059f311c06c/transformed/jetified-ui-util/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/66fd7cfddfcde4f5f44257b41881d72b/transformed/jetified-ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/66fd7cfddfcde4f5f44257b41881d72b/transformed/jetified-ui-unit/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/bc9d979d9502a29a667ffa6f79dc38cc/transformed/jetified-ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/bc9d979d9502a29a667ffa6f79dc38cc/transformed/jetified-ui-text/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/ff04b823914b12d86830e800b0a48854/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/ff04b823914b12d86830e800b0a48854/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/604c8cbcdb943ab08d41a707bdf40551/transformed/jetified-runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/604c8cbcdb943ab08d41a707bdf40551/transformed/jetified-runtime/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/d111bc74520fdaf1ce8f6819445140c6/transformed/jetified-runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/d111bc74520fdaf1ce8f6819445140c6/transformed/jetified-runtime-saveable/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/abe26c885e069b57b1f48e75062b0ae3/transformed/jetified-savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/abe26c885e069b57b1f48e75062b0ae3/transformed/jetified-savedstate-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/16a05c9e992444b288d947de273b8726/transformed/jetified-savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/16a05c9e992444b288d947de273b8726/transformed/jetified-savedstate-ktx-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/9f6a0d1360264139c7189931c023fcc2/transformed/jetified-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/9f6a0d1360264139c7189931c023fcc2/transformed/jetified-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/4ce581f789141c960b5dbac2ec63f152/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/4ce581f789141c960b5dbac2ec63f152/transformed/lifecycle-viewmodel-2.10.0/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/83cd6b1478f74e4b2c62a31be7bd8a3d/transformed/jetified-lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/83cd6b1478f74e4b2c62a31be7bd8a3d/transformed/jetified-lifecycle-viewmodel/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/068f8eb5f6ba9b9a71998a603a184106/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/068f8eb5f6ba9b9a71998a603a184106/transformed/lifecycle-livedata-core-2.10.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/36ea91db48d5ed07872c38de5a622bef/transformed/jetified-lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/36ea91db48d5ed07872c38de5a622bef/transformed/jetified-lifecycle-viewmodel-savedstate/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/6a55b30046a133bb2d4d31b968de2c39/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/6a55b30046a133bb2d4d31b968de2c39/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/664539b25eefb0eb4c12e4e17fc465a2/transformed/jetified-core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/664539b25eefb0eb4c12e4e17fc465a2/transformed/jetified-core-ktx-1.18.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/runner/.gradle/caches/9.9.1/transforms/2c2b42d037208c9cec34c92b21ea69a8/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/runner/.gradle/caches/9.9.1/transforms/2c2b42d037208c9cec34c92b21ea69a8/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /home/runner/.gradle/caches/9.9.1/transforms/46cc41c2bd7b48c157ca25d98a584434/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] /home/runner/.gradle/caches/9.9.1/transforms/46cc41c2bd7b48c157ca25d98a584434/transformed/recyclerview-1.2.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/b806e82dee83f2e96b8dcd4a733f6f6c/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/b806e82dee83f2e96b8dcd4a733f6f6c/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/c04c9fe06dd8837e1dd2971e1945d485/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/c04c9fe06dd8837e1dd2971e1945d485/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/5fa52f98140e6a876548222d8e245517/transformed/customview-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/5fa52f98140e6a876548222d8e245517/transformed/customview-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/runner/.gradle/caches/9.9.1/transforms/9b66e6be7b31bde4f32b877141a0956f/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/runner/.gradle/caches/9.9.1/transforms/9b66e6be7b31bde4f32b877141a0956f/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/49539cf864e829167332144f472bd30f/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/49539cf864e829167332144f472bd30f/transformed/dynamicanimation-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/e6d7e57e5983687d9b6560c9488700d9/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/e6d7e57e5983687d9b6560c9488700d9/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/dac495d9fb596d459947f536c96c6dbd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/runner/.gradle/caches/9.9.1/transforms/dac495d9fb596d459947f536c96c6dbd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/75cae2a0cd71e276f3b3b9bba715ce82/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/75cae2a0cd71e276f3b3b9bba715ce82/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/runner/.gradle/caches/9.9.1/transforms/c2717cadcfe0aa9184f8000df63c7e47/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /home/runner/.gradle/caches/9.9.1/transforms/c2717cadcfe0aa9184f8000df63c7e47/transformed/jetified-graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/6fdc90e17d1ae37f8596ebd01235e698/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/6fdc90e17d1ae37f8596ebd01235e698/transformed/jetified-emoji2-views-helper-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/9c0f213ed4aa2c9bb4937a412920f3ec/transformed/jetified-lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/9c0f213ed4aa2c9bb4937a412920f3ec/transformed/jetified-lifecycle-runtime/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/6d39849b95cac355c27a787d1b276ba1/transformed/jetified-lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/6d39849b95cac355c27a787d1b276ba1/transformed/jetified-lifecycle-runtime-ktx/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/500706d03d797b5818e2ae2308a26c39/transformed/jetified-lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/500706d03d797b5818e2ae2308a26c39/transformed/jetified-lifecycle-runtime-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/3d09bd916ea34f1dce12cd57c3daac04/transformed/jetified-lifecycle-service-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/3d09bd916ea34f1dce12cd57c3daac04/transformed/jetified-lifecycle-service-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/14ca10433c741f4bf5a6cac032f362a5/transformed/jetified-lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/14ca10433c741f4bf5a6cac032f362a5/transformed/jetified-lifecycle-viewmodel-ktx-2.10.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/b1906abcf4eff819fce61a7da6ea699b/transformed/jetified-lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/b1906abcf4eff819fce61a7da6ea699b/transformed/jetified-lifecycle-viewmodel-compose/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/runner/.gradle/caches/9.9.1/transforms/09e5b0fbc262bc30af98300122974a36/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.6] /home/runner/.gradle/caches/9.9.1/transforms/09e5b0fbc262bc30af98300122974a36/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/runner/.gradle/caches/9.9.1/transforms/0179ebdc639064ecd551d6339ec4ba64/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.6] /home/runner/.gradle/caches/9.9.1/transforms/0179ebdc639064ecd551d6339ec4ba64/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/689a3d6b7c1889b3e85b060ad9f5143e/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/689a3d6b7c1889b3e85b060ad9f5143e/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-viewbinding:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/fec443992741a8971cf7b598cd726bab/transformed/jetified-ui-viewbinding-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-viewbinding:1.9.2] /home/runner/.gradle/caches/9.9.1/transforms/fec443992741a8971cf7b598cd726bab/transformed/jetified-ui-viewbinding-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:9.5.1] /home/runner/.gradle/caches/9.9.1/transforms/3619b09c7f37bd7205d2c0a873600861/transformed/jetified-viewbinding-9.5.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:9.5.1] /home/runner/.gradle/caches/9.9.1/transforms/3619b09c7f37bd7205d2c0a873600861/transformed/jetified-viewbinding-9.5.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/8c57b3136282d8261b131857059d48c1/transformed/jetified-room-ktx-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/8c57b3136282d8261b131857059d48c1/transformed/jetified-room-ktx-2.8.5/AndroidManifest.xml:20:5-44
+MERGED from [io.github.oshai:kotlin-logging-android-debug:5.1.0] /home/runner/.gradle/caches/9.9.1/transforms/eb2b1706dff756709a0630556fbb295a/transformed/jetified-kotlin-logging-debug/AndroidManifest.xml:5:5-44
+MERGED from [io.github.oshai:kotlin-logging-android-debug:5.1.0] /home/runner/.gradle/caches/9.9.1/transforms/eb2b1706dff756709a0630556fbb295a/transformed/jetified-kotlin-logging-debug/AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] /home/runner/.gradle/caches/9.9.1/transforms/4fb54d798ac676318311a10c551eecbe/transformed/exifinterface-1.4.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] /home/runner/.gradle/caches/9.9.1/transforms/4fb54d798ac676318311a10c551eecbe/transformed/exifinterface-1.4.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/9f43f282d8ff5168ab193e6f5b7cf64f/transformed/jetified-startup-runtime-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/9f43f282d8ff5168ab193e6f5b7cf64f/transformed/jetified-startup-runtime-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/0a60202a9d54e3c4cd7afe2db6338326/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/0a60202a9d54e3c4cd7afe2db6338326/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/34c774b5df2add3f13eb3fb1ad7a27a0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/34c774b5df2add3f13eb3fb1ad7a27a0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/a0798b3daaac19349b50d47eeea6968d/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/a0798b3daaac19349b50d47eeea6968d/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/9e63ae4faf9d33971649d43fb5ffdced/transformed/jetified-gifdecoder-5.0.7/AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/9e63ae4faf9d33971649d43fb5ffdced/transformed/jetified-gifdecoder-5.0.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/runner/.gradle/caches/9.9.1/transforms/1e74566e8de461902ffd67581515cda7/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/runner/.gradle/caches/9.9.1/transforms/1e74566e8de461902ffd67581515cda7/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/f4116633acefe6bde6bf98181c1f7dfa/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/f4116633acefe6bde6bf98181c1f7dfa/transformed/jetified-tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/runner/.gradle/caches/9.9.1/transforms/8acfa683b0bc3345800499670fd0c264/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/runner/.gradle/caches/9.9.1/transforms/8acfa683b0bc3345800499670fd0c264/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/runner/.gradle/caches/9.9.1/transforms/c04b435128fd500b50a8333f4df6736d/transformed/jetified-sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework-android:2.6.2] /home/runner/.gradle/caches/9.9.1/transforms/c04b435128fd500b50a8333f4df6736d/transformed/jetified-sqlite-framework/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/runner/.gradle/caches/9.9.1/transforms/1369c6bb4fec058ea583847e6c220069/transformed/jetified-sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-android:2.6.2] /home/runner/.gradle/caches/9.9.1/transforms/1369c6bb4fec058ea583847e6c220069/transformed/jetified-sqlite/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/runner/.gradle/caches/9.9.1/transforms/f6e4a97368cac23ba348cf202702e7bd/transformed/jetified-annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.5.0] /home/runner/.gradle/caches/9.9.1/transforms/f6e4a97368cac23ba348cf202702e7bd/transformed/jetified-annotation-experimental-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/04bcde2e265d2a14598d223e6edd8eb6/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /home/runner/.gradle/caches/9.9.1/transforms/04bcde2e265d2a14598d223e6edd8eb6/transformed/jetified-core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [org.greenrobot:eventbus:3.3.1] /home/runner/.gradle/caches/9.9.1/transforms/1b853080df2e6ed35b39a1827e39a3aa/transformed/jetified-eventbus-3.3.1/AndroidManifest.xml:5:5-7:41
+MERGED from [org.greenrobot:eventbus:3.3.1] /home/runner/.gradle/caches/9.9.1/transforms/1b853080df2e6ed35b39a1827e39a3aa/transformed/jetified-eventbus-3.3.1/AndroidManifest.xml:5:5-7:41
+MERGED from [me.grantland:autofittextview:0.2.1] /home/runner/.gradle/caches/9.9.1/transforms/435cced05a6edff1c595ee5107919567/transformed/jetified-autofittextview-0.2.1/AndroidManifest.xml:7:5-9:41
+MERGED from [me.grantland:autofittextview:0.2.1] /home/runner/.gradle/caches/9.9.1/transforms/435cced05a6edff1c595ee5107919567/transformed/jetified-autofittextview-0.2.1/AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.naveensingh:rtl-viewpager:2.0.2] /home/runner/.gradle/caches/9.9.1/transforms/2a7a391ed3a538eef917041af4f35115/transformed/jetified-rtl-viewpager-2.0.2/AndroidManifest.xml:20:5-44
+MERGED from [com.github.naveensingh:rtl-viewpager:2.0.2] /home/runner/.gradle/caches/9.9.1/transforms/2a7a391ed3a538eef917041af4f35115/transformed/jetified-rtl-viewpager-2.0.2/AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/28d67e851b38dbef8f2539fbafeac65a/transformed/jetified-disklrucache-5.0.7/AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.7] /home/runner/.gradle/caches/9.9.1/transforms/28d67e851b38dbef8f2539fbafeac65a/transformed/jetified-disklrucache-5.0.7/AndroidManifest.xml:5:5-44
+MERGED from [io.reactivex.rxjava2:rxandroid:2.0.0] /home/runner/.gradle/caches/9.9.1/transforms/e0ce3e044572239eaead96619525e74a/transformed/jetified-rxandroid-2.0.0/AndroidManifest.xml:19:5-43
+MERGED from [io.reactivex.rxjava2:rxandroid:2.0.0] /home/runner/.gradle/caches/9.9.1/transforms/e0ce3e044572239eaead96619525e74a/transformed/jetified-rxandroid-2.0.0/AndroidManifest.xml:19:5-43
+	android:targetSdkVersion
+		INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml
+queries
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:8:5-11:15
+package#org.fossify.thankyou.debug
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:9:9-62
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:9:18-59
+package#org.fossify.thankyou
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:10:9-56
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:10:18-53
+uses-permission#android.permission.USE_BIOMETRIC
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:20:5-22:31
+REJECTED from [androidx.biometric:biometric:1.4.0-alpha02] /home/runner/.gradle/caches/9.9.1/transforms/0f1931d5f3541eccf03a743631da79ae/transformed/biometric-1.4.0-alpha02/AndroidManifest.xml:22:5-72
+	tools:node
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:22:9-28
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:21:9-56
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:23:5-25:31
+REJECTED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	tools:node
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:25:9-28
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:24:9-81
+uses-permission#org.fossify.musicplayer.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:23:5-25:31
+REJECTED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+	tools:node
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:25:9-28
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:24:9-81
+uses-permission#com.samsung.android.providers.context.permission.WRITE_USE_APP_FEATURE_SURVEY
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:28:5-30:31
+	tools:node
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:30:9-28
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:29:9-101
+uses-permission#org.fossify.android.permission.WRITE_GLOBAL_SETTINGS
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:31:5-92
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:31:22-89
+provider#androidx.startup.InitializationProvider
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:34:9-42:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/9f43f282d8ff5168ab193e6f5b7cf64f/transformed/jetified-startup-runtime-1.2.0/AndroidManifest.xml:24:9-28:34
+MERGED from [androidx.startup:startup-runtime:1.2.0] /home/runner/.gradle/caches/9.9.1/transforms/9f43f282d8ff5168ab193e6f5b7cf64f/transformed/jetified-startup-runtime-1.2.0/AndroidManifest.xml:24:9-28:34
+	tools:node
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:38:13-31
+	android:authorities
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:36:13-68
+	android:exported
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:37:13-37
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:35:13-67
+meta-data#org.fossify.commons.helpers.FileSizeFormatterInitializer
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:39:13-41:52
+	android:value
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:41:17-49
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:40:17-88
+activity#org.fossify.commons.activities.ContributorsActivity
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:44:9-49:89
+	android:parentActivityName
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:49:13-86
+	android:label
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:48:13-49
+	android:exported
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:47:13-37
+	android:configChanges
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:46:13-48
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:45:13-79
+activity#org.fossify.commons.activities.FAQActivity
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:50:9-55:89
+	android:parentActivityName
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:55:13-86
+	android:label
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:54:13-63
+	android:exported
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:53:13-37
+	android:configChanges
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:52:13-48
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:51:13-70
+activity#org.fossify.commons.activities.LicenseActivity
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:56:9-61:89
+	android:parentActivityName
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:61:13-86
+	android:label
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:60:13-57
+	android:exported
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:59:13-37
+	android:configChanges
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:58:13-48
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:57:13-74
+activity#org.fossify.commons.activities.ManageBlockedNumbersActivity
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:62:9-67:62
+	android:label
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:67:13-59
+	android:exported
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:66:13-37
+	android:configChanges
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:64:13-48
+	android:enableOnBackInvokedCallback
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:65:13-55
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:63:13-87
+activity#org.fossify.commons.activities.DonationActivity
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:68:9-71:57
+	android:label
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:71:13-54
+	android:exported
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:70:13-37
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:69:13-75
+activity#org.fossify.commons.activities.AppLockActivity
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:72:9-74:40
+	android:exported
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:74:13-37
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:73:13-74
+receiver#org.fossify.commons.receivers.FossifyBroadcastReceiver
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:76:9-83:20
+	android:exported
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:78:13-36
+	tools:ignore
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:79:13-44
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:77:13-82
+intent-filter#action:name:org.fossify.android.GLOBAL_CONFIG_UPDATED
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:80:13-82:29
+action#org.fossify.android.GLOBAL_CONFIG_UPDATED
+ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:81:17-84
+	android:name
+		ADDED from [org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:81:25-81
+activity#androidx.media3.session.BluetoothValidationActivity
+ADDED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:25:9-43:20
+	android:excludeFromRecents
+		ADDED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:27:13-46
+	android:noHistory
+		ADDED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:29:13-37
+	android:exported
+		ADDED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:28:13-36
+	android:permission
+		ADDED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:30:13-73
+	android:theme
+		ADDED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:31:13-59
+	android:name
+		ADDED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:26:13-79
+intent-filter#action:name:android.intent.action.VIEW+data:host:media+data:mimeType:audio/*+data:pathPrefix:/internal/audio/media/+data:scheme:content
+ADDED from [androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:32:13-42:29
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+permission#org.fossify.musicplayer.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

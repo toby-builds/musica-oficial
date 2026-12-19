@@ -1,0 +1,10 @@
+org.fossify.musicplayer.app-updated_navigation_xml-0 /home/runner/work/musica-oficial/musica-oficial/app/build/generated/updated_navigation_xml/fossDebug
+org.fossify.musicplayer.app-fossDebug-1 /home/runner/work/musica-oficial/musica-oficial/app/build/intermediates/generated_locale_config_incremental_dir/fossDebug/generateFossDebugLocaleConfig
+org.fossify.musicplayer.app-packageFossDebugResources-2 /home/runner/work/musica-oficial/musica-oficial/app/build/intermediates/incremental/fossDebug/packageFossDebugResources/merged.dir
+org.fossify.musicplayer.app-packageFossDebugResources-3 /home/runner/work/musica-oficial/musica-oficial/app/build/intermediates/incremental/fossDebug/packageFossDebugResources/stripped.dir
+org.fossify.musicplayer.app-fossDebug-4 /home/runner/work/musica-oficial/musica-oficial/app/build/intermediates/merged_res/fossDebug/mergeFossDebugResources
+org.fossify.musicplayer.app-debug-5 /home/runner/work/musica-oficial/musica-oficial/app/src/debug/res
+org.fossify.musicplayer.app-foss-6 /home/runner/work/musica-oficial/musica-oficial/app/src/foss/res
+org.fossify.musicplayer.app-fossDebug-7 /home/runner/work/musica-oficial/musica-oficial/app/src/fossDebug/res
+org.fossify.musicplayer.app-main-8 /home/runner/work/musica-oficial/musica-oficial/app/src/main/res
+gradleHome-0 /home/runner/.gradle
