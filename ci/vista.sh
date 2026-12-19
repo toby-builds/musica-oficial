@@ -1,12 +1,20 @@
 #!/usr/bin/env bash
 # Corre dentro del emulador ya encendido: instala la app, la prueba en modo claro y en
 # modo oscuro, y saca las dos capturas de Escuchar.
+#
+# Se instala y se lanza la prueba a mano (no con la tarea de Gradle) porque Gradle
+# desinstala la app al terminar, y con la app desinstalada no se pueden sacar las
+# capturas de su almacenamiento interno.
 set -uo pipefail
 
 PAQUETE="org.fossify.musicplayer.debug"
+PRUEBA="${PAQUETE}.test"
+RUNNER="androidx.test.runner.AndroidJUnitRunner"
+CLASE="org.fossify.musicplayer.EscucharCapturaTest"
 
 sudo apt-get update -qq
 sudo apt-get install -y -qq ffmpeg fonts-dejavu-core python3-pil
+pip3 install --quiet --break-system-packages numpy 2>/dev/null || pip3 install --quiet numpy 2>/dev/null || true
 
 # Musica de prueba: dos carpetas con nombre real y una con identificador.
 python3 - <<'PY'
@@ -46,30 +54,57 @@ for f in $(find /tmp/musica-prueba -name 'pista*.mp3'); do
 done
 adb shell find /sdcard/Music -name '*.mp3'
 
+# El telefono de Toby esta en espanol; el emulador arranca en ingles. Se cambia el
+# idioma del sistema para que las capturas se vean como en su telefono.
+adb root >/dev/null 2>&1 || true
+adb wait-for-device
+adb shell "setprop persist.sys.locale es-VE" >/dev/null 2>&1 || true
+adb shell "setprop persist.sys.language es; setprop persist.sys.country VE" >/dev/null 2>&1 || true
+adb shell stop >/dev/null 2>&1 || true
+sleep 3
+adb shell start >/dev/null 2>&1 || true
+adb wait-for-device
+for i in $(seq 1 60); do
+  if [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = "1" ]; then break; fi
+  sleep 2
+done
+echo "idioma: $(adb shell getprop persist.sys.locale | tr -d '\r')"
+
 chmod +x gradlew
+set -o pipefail
+./gradlew --no-daemon :app:assembleFossDebug :app:assembleFossDebugAndroidTest > /tmp/build-prueba.log 2>&1
+ESTADO_BUILD=$?
+tail -15 /tmp/build-prueba.log
+if [ $ESTADO_BUILD -ne 0 ]; then
+  echo "No compilaron los APK de prueba"
+  exit 1
+fi
+
+APK=$(ls app/build/outputs/apk/foss/debug/*.apk | head -1)
+TAPK=$(ls app/build/outputs/apk/androidTest/foss/debug/*.apk | head -1)
+echo "app: $APK"
+echo "prueba: $TAPK"
 
 correr_prueba() {
   local modo="$1"
-  ./gradlew --no-daemon :app:connectedFossDebugAndroidTest \
-    -Pandroid.testInstrumentationRunnerArguments.class=org.fossify.musicplayer.EscucharCapturaTest > "/tmp/prueba-$modo.log" 2>&1
+  adb uninstall "$PRUEBA" >/dev/null 2>&1 || true
+  adb uninstall "$PAQUETE" >/dev/null 2>&1 || true
+  adb install -r -g "$APK" >/dev/null 2>&1 || adb install -r "$APK"
+  adb install -r "$TAPK" >/dev/null 2>&1
+  adb shell cmd locale set-app-locales "$PAQUETE" --locales es-VE >/dev/null 2>&1 || true
+  adb shell am instrument -w -e class "$CLASE" "$PRUEBA/$RUNNER" > "/tmp/instr-$modo.log" 2>&1
   local estado=$?
-  echo "salida de la prueba ($modo): $estado"
-  tail -40 "/tmp/prueba-$modo.log"
-  echo "--- resultados de la prueba ($modo)"
-  find app/build/outputs/androidTest-results -name '*.xml' -print -exec cat {} \; 2>/dev/null | head -80
+  cat "/tmp/instr-$modo.log"
   mkdir -p capturas
-  adb exec-out run-as "${PAQUETE}" cat files/capturas/escuchar.png > "capturas/$modo.png" 2>/dev/null || true
-  adb exec-out run-as "${PAQUETE}" cat files/capturas/escuchar.xml > "capturas/$modo.xml" 2>/dev/null || true
-  ls -l "capturas/$modo.png" "capturas/$modo.xml" 2>/dev/null || true
+  adb exec-out run-as "$PAQUETE" cat files/capturas/escuchar.png > "capturas/$modo.png" 2>/dev/null
+  adb exec-out run-as "$PAQUETE" cat files/capturas/escuchar.xml > "capturas/$modo.xml" 2>/dev/null
+  ls -l "capturas/$modo.png" "capturas/$modo.xml" 2>/dev/null
+  if grep -q 'FAILURES' "/tmp/instr-$modo.log"; then
+    echo "La prueba fallo en modo $modo"
+    return 1
+  fi
   return $estado
 }
-
-# La app de Toby esta en espanol y el emulador arranca en ingles: se le pone el idioma
-# a la app para que las capturas se vean como en su telefono.
-adb root >/dev/null 2>&1 || true
-sleep 2
-adb shell "cmd locale set-app-locales ${PAQUETE} --locales es-VE" 2>&1 || true
-adb shell "settings put system system_locales es-VE" 2>&1 || true
 
 echo "--- modo claro"
 adb shell cmd uimode night no
