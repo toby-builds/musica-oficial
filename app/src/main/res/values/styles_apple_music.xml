@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Estilo base del que cuelgan todos los AppleText.* -->
+    <style name="AppleText" />
+
     <style name="AppleText.LargeTitle">
         <item name="android:fontFamily">@font/inter</item>
         <item name="fontFamily">@font/inter</item>
