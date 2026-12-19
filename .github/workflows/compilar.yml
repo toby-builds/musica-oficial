@@ -43,15 +43,16 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
+          export GRADLE_OPTS="-Dorg.gradle.internal.http.connectionTimeout=120000 -Dorg.gradle.internal.http.socketTimeout=120000"
           intento=1
           until ./gradlew --no-daemon :app:assembleFossDebug 2>&1 | tee build.log; do
-            if [ "$intento" -ge 3 ]; then
-              echo "Gradle fallo tres veces"
+            if [ "$intento" -ge 4 ]; then
+              echo "Gradle fallo cuatro veces"
               exit 1
             fi
             intento=$((intento + 1))
-            echo "Reintento $intento: a veces el runner no alcanza a bajar el plugin de Android"
-            sleep 30
+            echo "Reintento $intento: el runner no alcanzo a bajar el plugin de Android"
+            sleep 60
           done
       - name: Guardar el registro
         if: always()
