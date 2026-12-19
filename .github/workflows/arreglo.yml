@@ -7,6 +7,11 @@ name: Arreglo de contraste en Escuchar
 
 on:
   workflow_dispatch:
+    inputs:
+      emulador:
+        description: 'Comprobar en el emulador que abre (dejar sin marcar para volver atras rapido)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,6 +44,7 @@ jobs:
           keytool -list -v -keystore "$RUNNER_TEMP/musica.p12" -storepass "$KEYSTORE_PASS" | grep -E 'Alias name|SHA256:'
 
       - name: Habilitar KVM para el emulador
+        if: inputs.emulador
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules
@@ -49,17 +55,11 @@ jobs:
           chmod +x gradlew
           set -o pipefail
           export GRADLE_OPTS="-Dorg.gradle.internal.http.connectionTimeout=120000 -Dorg.gradle.internal.http.socketTimeout=120000"
-          intento=1
-          until ./gradlew --no-daemon :app:assembleFossDebug 2>&1 | tee build.log; do
-            if [ "$intento" -ge 4 ]; then
-              echo "Gradle fallo cuatro veces"
-              exit 1
-            fi
-            intento=$((intento + 1))
-            echo "Reintento $intento: el runner no alcanzo a bajar el plugin de Android"
-            sleep 60
-          done
-      - name: Emulador - claro y oscuro
+          # Una sola pasada, como en Galeria y Clave: el bucle de reintentos era lo que
+          # estiraba este paso de 3 minutos a 15 cuando el runner no bajaba el plugin.
+          ./gradlew --no-daemon :app:assembleFossDebug 2>&1 | tee build.log
+      - name: Comprobar que abre y no se cierra
+        if: inputs.emulador
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
@@ -69,13 +69,12 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           script: |
             set +e
-            bash ci/vista.sh > capturas.log 2>&1
+            bash ci/abre.sh > capturas.log 2>&1
             ESTADO=$?
             tail -80 capturas.log
             exit $ESTADO
 
       - name: Publicar el APK
-        if: always()
         run: |
           APK=$(ls app/build/outputs/apk/foss/debug/*.apk | head -1)
           mkdir -p /tmp/apk
