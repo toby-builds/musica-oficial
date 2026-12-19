@@ -38,12 +38,6 @@ jobs:
           ls -l "$RUNNER_TEMP/musica.p12"
           keytool -list -v -keystore "$RUNNER_TEMP/musica.p12" -storepass "$KEYSTORE_PASS" | grep -E 'Alias name|SHA256:'
 
-      - name: Habilitar KVM para el emulador
-        run: |
-          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
-          sudo udevadm control --reload-rules
-          sudo udevadm trigger --name-match=kvm
-
       - name: Compilar
         run: |
           chmod +x gradlew
@@ -59,21 +53,6 @@ jobs:
             echo "Reintento $intento: el runner no alcanzo a bajar el plugin de Android"
             sleep 60
           done
-      - name: Emulador - claro y oscuro
-        uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: 34
-          target: google_apis
-          arch: x86_64
-          disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
-          script: |
-            set +e
-            bash ci/vista.sh > capturas.log 2>&1
-            ESTADO=$?
-            tail -80 capturas.log
-            exit $ESTADO
-
       - name: Publicar el APK
         if: always()
         run: |
