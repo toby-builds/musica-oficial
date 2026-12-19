@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "org.fossify.musicplayer.app-mergeFossDebugResources-71:/values-sat/values-sat.xml",
+            "map": [
+                {
+                    "source": "/home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/res/values-sat/values-sat.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "81",
+                        "endOffsets": "132"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "org.fossify.musicplayer.app-mergeFossDebugResources-71:/values-ldltr-v21/values-ldltr-v21.xml",
+            "map": [
+                {
+                    "source": "/home/runner/.gradle/caches/9.9.1/transforms/cd80edd8c4d0cee6a201c15a5deccf29/transformed/appcompat-1.7.1/res/values-ldltr-v21/values-ldltr-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "112",
+                        "endOffsets": "163"
+                    }
+                }
+            ]
+        }
+    ]
+}

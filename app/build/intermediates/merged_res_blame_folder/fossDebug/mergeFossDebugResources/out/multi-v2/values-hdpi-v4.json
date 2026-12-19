@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "org.fossify.musicplayer.app-mergeFossDebugResources-71:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/home/runner/.gradle/caches/9.9.1/transforms/cd80edd8c4d0cee6a201c15a5deccf29/transformed/appcompat-1.7.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1378 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools" xmlns:ns2="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="albums_plural">
+        <item quantity="one">%d Album</item>
+        <item quantity="other">%d Albummer</item>
+    </plurals>
+    <plurals name="by_days">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dage</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d timer</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutter</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="one">%d måned</item>
+        <item quantity="other">%d måneder</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="one">%d uge</item>
+        <item quantity="other">%d uger</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="one">%d år</item>
+        <item quantity="other">%d år</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="one">%d kolonne</item>
+        <item quantity="other">%d kolonner</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dage</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="one">%d dag før start</item>
+        <item quantity="other">%d dage før start</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="one">%d kontakt</item>
+        <item quantity="other">%d kontakter</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="one">%d element</item>
+        <item quantity="other">%d elementer</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="one">ADVARSEL: Du sletter en mappe</item>
+        <item quantity="other">ADVARSEL: Du sletter %d mapper</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="one">Sletter %d element</item>
+        <item quantity="other">Sletter %d elementer</item>
+    </plurals>
+    <plurals name="files_saved">
+        <item quantity="one">Fil gemt</item>
+        <item quantity="other">Filer gemt</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d timer</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="one">%d time før start</item>
+        <item quantity="other">%d timer før start</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dage</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="one">%d time</item>
+        <item quantity="other">%d timer</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutter</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="one">%d måned</item>
+        <item quantity="other">%d måneder</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="one">%d uge</item>
+        <item quantity="other">%d uger</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="one">%d år</item>
+        <item quantity="other">%d år</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%d element</item>
+        <item quantity="other">%d elementer</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="other">%d minutter</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="one">%d minut før start</item>
+        <item quantity="other">%d minutter før start</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="one">%d måned</item>
+        <item quantity="other">%d måneder</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="one">%d måned før start</item>
+        <item quantity="other">%d måneder før start</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="one">Flytter en fil til papirkurven</item>
+        <item quantity="other">Flytter %d filer til papirkurven</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d ny notifikation</item>
+    <item quantity="other">%d nye notifikationer</item>
+  </plurals>
+    <plurals name="row_counts">
+        <item quantity="one">%d række</item>
+        <item quantity="other">%d rækker</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="one">%d sekund</item>
+        <item quantity="other">%d sekunder</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="one">%d sekund før start</item>
+        <item quantity="other">%d sekunder før start</item>
+    </plurals>
+    <plurals name="tracks_plural">
+        <item quantity="one">%d Spor</item>
+        <item quantity="other">%d Spor</item>
+    </plurals>
+    <plurals name="trial_expires_days">
+        <item quantity="one">Din prøveperiode udløber om %d dag.</item>
+        <item quantity="other">Din prøveperiode udløber om %d dage.</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="one">%d uge</item>
+        <item quantity="other">%d uger</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="one">%d uge før start</item>
+        <item quantity="other">%d uger før start</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="one">%d år</item>
+        <item quantity="other">%d år</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="one">%d år før start</item>
+        <item quantity="other">%d år før start</item>
+    </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Find hjem"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Gå op"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Flere valgmuligheder"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Udfør"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Se alle"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Vælg en app"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"FRA"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"TIL"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"slet"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"enter"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Fn+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"mellemrum"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Menu+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Søg…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Ryd forespørgsel"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Søgeforespørgsel"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Søg"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Indsend forespørgsel"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Talesøgning"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Del med"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Del med <ns2:g id="APPLICATION_NAME">%s</ns2:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Skjul"</string>
+    <string name="about">Om</string>
+    <string name="about_footer">Udviklet med ❤️ i Slovakiet</string>
+    <string name="accent_color_black_and_white">Effektfarve på det sorte &amp; hvide udseende</string>
+    <string name="accent_color_white">Effektfarve på det hvide udseende</string>
+    <string name="access_storage_prompt">Giv venligst vores app adgang til alle dine filer, den fungerer muligvis ikke godt uden.</string>
+    <string name="add_a_blocked_number">Tilføj et blokeret nummer</string>
+    <string name="add_blocked_number_helper_text">Angiv et nummer eller mønster (fx *12345*, +1*8888) for at blokere alle opkald og beskeder fra numre, der matcher mønsteret.</string>
+    <string name="add_contact">Tilføj kontakt</string>
+    <string name="add_favorites">Tilføj favoritter</string>
+    <string name="add_file_to_playlist">Føj fil til playliste</string>
+    <string name="add_fingerprint">Tilføj fingeraftryk</string>
+    <string name="add_folder_to_playlist">Føj mappe til playliste</string>
+    <string name="add_new_sound">Tilføj en ny lyd</string>
+    <string name="add_number_to_contact">Føj nummer til kontakt</string>
+    <string name="add_password">Tilføj adgangskode</string>
+    <string name="add_to_existing_contact">Føj til en eksisterende kontakt</string>
+    <string name="add_to_favorites">Føj til favoritter</string>
+    <string name="add_to_playlist">Føj til playliste</string>
+    <string name="add_to_queue">Føj til kø</string>
+    <string name="additional_info">Yderligere info</string>
+    <string name="alarm">Alarm</string>
+    <string name="alarm_goes_off_in">Resterende tid før alarmen lyder:\n%s</string>
+    <string name="alarm_warning">Du anbefales sikre dig at alarmen virker som den skal inden du stoler på den. Den kan drille som følge af strømbesparende begrænsninger på systemet.</string>
+    <string name="album">Album</string>
+    <string name="album_count">Antal albummer</string>
+    <string name="albums">Albummer</string>
+    <string name="all_fossify_apps">Alle Fossify apps</string>
+    <string name="all_songs">Alle sange</string>
+    <string name="all_songs_cannot_be_deleted">Playlisten \"Alle sange\" kan ikke slettes</string>
+    <string name="all_tracks">Alle spor</string>
+    <string name="allow_access_more_media">Tillad adgang til flere medier</string>
+    <string name="allow_alarm_scheduled_messages">Appen skal have adgang til interne alarmer, ellers kan den ikke sende planlagte beskeder.</string>
+    <string name="allow_alarm_sleep_timer">Appen skal have adgang til interne alarmer, ellers kan den ikke slukke for applikationen efter søvntimeren.</string>
+    <string name="allow_full_screen_notifications_incoming_calls">Appen skal have tilladelse til at vise fuldskærmsnotifikationer, ellers risikerer du at misse indgående opkald.</string>
+    <string name="allow_full_screen_notifications_reminders">Appen skal have tilladelse til at vise fuldskærmsnotifikationer, ellers risikerer du at misse påmindelser.</string>
+    <string name="allow_location_permission">Appen skal have adgang til din placering, ellers kan den ikke kende den.</string>
+    <string name="allow_notifications_files">Appen skal have tilladelse til at vise notifikationer, ellers kan den ikke vise statuslinjen.</string>
+    <string name="allow_notifications_incoming_calls">Appen skal have tilladelse til at vise notifikationer, ellers kan den ikke vise indgående opkald.</string>
+    <string name="allow_notifications_incoming_messages">Appen skal have tilladelse til at vise notifikationer, ellers kan den ikke vise indgående beskeder.</string>
+    <string name="allow_notifications_music_player">Appen skal have tilladelse til at vise notifikationer, ellers kan den ikke afspille sange.</string>
+    <string name="allow_notifications_reminders">Appen skal have tilladelse til at vise notifikationer, ellers virker påmindelser ikke.</string>
+    <string name="allow_notifications_voice_recorder">Appen skal have tilladelse til at vise notifikationer, ellers kan den ikke optage lyd.</string>
+    <string name="altitude">Højde</string>
+    <string name="always">Altid</string>
+    <string name="an_error_occurred">Der opstod en fejl: %s</string>
+    <string name="android_lame_title">AndroidLame (mp3 encoder)</string>
+    <string name="anniversary">Årsdag</string>
+    <string name="apng_title">APNG Android (animeret WebP-understøttelse)</string>
+    <string name="app_corrupt">App defekt</string>
+    <string name="app_font">App-skrifttype</string>
+    <string name="app_icon_color">Farve til appens ikon</string>
+    <string name="app_icon_color_warning">Advarsel: Visse launchere håndterer muligvis ikke tilpasning af appikoner korrekt. Hvis ikonet forsvinder, kan du prøve at starte appen via Google Play eller en widget, hvis tilgængelig. Efter start skal du gendanne den grønne standardikonfarve #106D1F. I ekstreme tilfælde kan det være nødvendigt at geninstallere appen.</string>
+    <string name="app_launcher_name">Toby Music</string>
+    <string name="app_launcher_short">Appstarter</string>
+    <string name="app_on_sd_card">Det ser ud til at du har appen installeret på et SD-kort. Det gør at appens widget ikke er tilgængelig og ikke kan ses på listen med widgets. Dette skyldes en begrænsning i systemet, så hvis du vil bruge appens widgets må du flytte appen tilbage til det interne lager.</string>
+    <string name="app_version">Appversion: %s</string>
+    <string name="append">Tilføj \"_1\"</string>
+    <string name="append_filenames">Tilføj tekst efter filnavne</string>
+    <string name="apply_to_all">Anvend på alle</string>
+    <string name="apply_to_all_apps">Anvend tema på alle Fossify-apps</string>
+    <string name="april">April</string>
+    <string name="april_short">Apr</string>
+    <string name="are_you_sure_delete">Er du sikker på at du vil slette dette?</string>
+    <string name="are_you_sure_recycle_bin">Er du sikker på at du vil flytte dette til papirkurven?</string>
+    <string name="artist">Forfatter</string>
+    <string name="artist_name">Kunstnernavn</string>
+    <string name="artists">Kunstnere</string>
+    <string name="ascending">Stigende</string>
+    <string name="at_start">Ved start</string>
+    <string name="audio">Lyd</string>
+    <string name="audio_record_view_title">Audio Record View (audio-visualisering)</string>
+    <string name="august">August</string>
+    <string name="august_short">Aug</string>
+    <string name="authenticate">Godkend</string>
+    <string name="authentication_blocked">Godkendelse blokeret, prøv igen om lidt</string>
+    <string name="authentication_failed">Godkendelsen fejlede</string>
+    <string name="auto_light_dark_theme">Auto lyst / mørkt</string>
+    <string name="auto_theme">Auto</string>
+    <string msgid="389117264260014992" name="autofill">"Autofyld"</string>
+    <string name="autofittextview_title">AutoFitTextView (skalering af tekst)</string>
+    <string name="back">Tilbage</string>
+    <string name="background_color">Baggrundsfarve</string>
+    <string name="backups">Sikkerhedskopier</string>
+    <string name="badge_deprecated">(forældet)</string>
+    <string name="before_asking_question">Inden du stiller et spørgsmål bedes du først læse</string>
+    <string name="before_asking_question_read_faq">Inden du stiller et spørgsmål bedes du først tjekke appens indstillinger og læse de \"Ofte stillede spørgsmål\", måske finder du svaret der.</string>
+    <string msgid="2102429900219199821" name="biometric_or_screen_lock_prompt_message">"Brug biometri eller din skærmlås for at fortsætte"</string>
+    <string msgid="1160635338192065472" name="biometric_prompt_message">"Brug biometri for at fortsætte"</string>
+    <string name="biometrics">Biometri</string>
+    <string name="birthday">Fødselsdag</string>
+    <string name="black_white">Sort &amp; hvid</string>
+    <string name="block_confirmation">Er du sikker på, at du vil blokere \"%s\"?</string>
+    <string name="block_contact">Bloker kontakt</string>
+    <string name="block_contact_fail">Kontakten kunne ikke blokeres</string>
+    <string name="block_contact_success">Kontakt blokeret</string>
+    <string name="block_hidden_calls">Bloker opkald fra skjulte numre</string>
+    <string name="block_hidden_messages">Bloker beskeder fra skjulte numre</string>
+    <string name="block_number">Bloker nummer</string>
+    <string name="block_numbers">Bloker numre</string>
+    <string name="block_unknown_calls">Bloker opkald fra numre, der ikke er i kontakter</string>
+    <string name="block_unknown_messages">Bloker beskeder fra numre, der ikke er i kontakter</string>
+    <string name="blocked_numbers">Blokerede numre</string>
+    <string name="bottom_navigation_bar_color">Farve på nederste navigationslinje</string>
+    <string name="bottomsheet_action_collapse">Skjul</string>
+    <string name="bottomsheet_action_collapse_description">Skjul feltet i bunden</string>
+    <string name="bottomsheet_action_expand">Udvid</string>
+    <string name="bottomsheet_action_expand_description">Udvid feltet i bunden</string>
+    <string name="bottomsheet_action_expand_halfway">Udvid halvdelen</string>
+    <string name="bottomsheet_action_half_expand_description">Udvid feltet i bunden halvt</string>
+    <string name="bottomsheet_drag_handle_content_description">Håndtag</string>
+    <string name="bottomsheet_state_collapsed">Skjult</string>
+    <string name="bottomsheet_state_expanded">Udvidet</string>
+    <string name="bottomsheet_state_half_expanded">Halvt udvidet</string>
+    <string name="calculator_short">Lommeregner</string>
+    <string name="calendar_short">Kalender</string>
+    <string name="call">Opkald</string>
+    <string name="call_contact">Ring til kontakt</string>
+    <string name="call_from_sim_1">Opkald fra SIM 1</string>
+    <string name="call_from_sim_2">Opkald fra SIM 2</string>
+    <string name="call_history_tab">Opkaldshistorik</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Besvar"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Video"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Afvis"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Læg på"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Indgående opkald"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Igangværende opkald"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Et indgående opkald screenes"</string>
+    <string name="call_person">Ring til %s</string>
+    <string name="camera">Kamera</string>
+    <string name="camera_short">Kamera</string>
+    <string name="cancel">Annullér</string>
+    <string name="cannot_be_undone">Handlingen kan ikke fortrydes.</string>
+    <string name="cannot_hide_files">Fra og med Android 11 kan du ikke længere skjule filer og mapper på den måde</string>
+    <string name="cannot_rename_folder">Kan ikke omdøbe denne mappe</string>
+    <string name="change_color">Skift farve</string>
+    <string name="change_cover_image">Skift coverbillede</string>
+    <string name="change_date_and_time_format">Skift format på dato og tid</string>
+    <string name="change_filter">Skift filter</string>
+    <string name="change_order">Skift rækkefølge</string>
+    <string name="change_view_type">Skift visning</string>
+    <string name="changing_color_description">Ændring af farve vil også medføre skift til tilpasset udseende</string>
+    <string name="character_counter_content_description">Du har brugt %1$d ud af %2$d tegn</string>
+    <string name="character_counter_overflowed_content_description">Du har brugt %1$d tegn og dermed overskredet tegnbegrænsningen på %2$d.</string>
+    <string name="choose_contact">Vælg kontakt</string>
+    <string name="choose_file">Vælg fil</string>
+    <string name="choose_photo">Vælg foto</string>
+    <string name="choose_video">Vælg video</string>
+    <string name="clear_cache">Ryd cache</string>
+    <string name="clear_text_end_icon_content_description">Ryd tekst</string>
+    <string name="click_select_destination">Klik her for at vælge destination</string>
+    <string name="clock_short">Ur</string>
+    <string name="close">Luk</string>
+    <string msgid="406453423630273620" name="close_drawer">"Luk navigationsmenuen"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Luk arket"</string>
+    <string name="color_customization">Udseende og funktion</string>
+    <string name="column_count">Antal kolonner</string>
+    <string name="confirm_calling_person">Bekræft opkald til %s</string>
+    <string name="confirm_create_doc_for_new_folder_text">Tryk på \'&lt;b>Save&lt;/b>\' nederst på det næste skærmbillede for at oprette den nye mappe.</string>
+    <string msgid="5912733858573823945" name="confirm_device_credential_password">"Brug adgangskode"</string>
+    <string name="confirm_folder_access_title">Bekræft mappeadgang</string>
+    <string name="confirm_selection">Bekræft valg</string>
+    <string name="confirm_storage_access_android_text">Tillad appen at få adgang til det valgte lager på det næste skærmbillede ved at trykke på \'Brug denne mappe\' nederst.</string>
+    <string name="confirm_storage_access_android_text_specific">Tillad adgang til \"&lt;b>%s&lt;/b>\" på det næste skærmbillede ved at trykke på \"&lt;b>Brug denne mappe&lt;/b>\" nederst på skærmen.</string>
+    <string name="confirm_storage_access_restricted_text">På grund af systembegrænsninger er denne mappe ikke tilgængelig.</string>
+    <string name="confirm_storage_access_restricted_text_not_found">Der blev ikke fundet en app til systemfilhåndtering.</string>
+    <string name="confirm_storage_access_restricted_text_open_system">Åbn i systemappen</string>
+    <string name="confirm_storage_access_text">Vælg SD-kortets rodmappe på næste side for at give skriveadgang til den</string>
+    <string name="confirm_storage_access_text_sd">Hvis ikke du kan se SD-kortet kan du prøve dette</string>
+    <string name="confirm_storage_access_title">Bekræft adgang til eksternt lager</string>
+    <string name="confirm_usb_storage_access_text">Vælg rodmappen på USB-enheden på den næste skærm for at give adgang</string>
+    <string name="contact_details">Kontaktoplysninger</string>
+    <string name="contacts_short">Kontakter</string>
+    <string name="contacts_tab">Kontakter</string>
+    <string name="contributors">Bidragydere</string>
+    <string name="contributors_label"><![CDATA[
+            Denne liste indeholder alle, der har hjulpet med en app i Fossify-pakken, ikke kun denne. Oversættelser håndteres af frivillige,
+            så lad os vide, hvis du også vil hjælpe. Vejledningen til oversættelse findes på <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">denne hjemmeside</a>, eller send en mail til <a href="mailto:hello@fossify.org">hello@fossify.org</a>, hvis du har spørgsmål.
+            Tak til alle bidragydere og andre støtter!
+        ]]></string>
+    <string name="copy">Kopiér</string>
+    <string name="copy_failed">Kunne ikke kopiere filerne</string>
+    <string name="copy_move">Kopiér/flyt</string>
+    <string name="copy_move_failed">Der opstod en fejl</string>
+    <string name="copy_number_to_clipboard">Kopiér nummer til udklipsholder</string>
+    <string name="copy_to">Kopiér til</string>
+    <string name="copy_to_clipboard">Kopiér til udklipsholder</string>
+    <string name="copying">Kopierer…</string>
+    <string name="copying_success">Filerne blev kopieret</string>
+    <string name="copying_success_one">Filen blev kopieret</string>
+    <string name="copying_success_partial">Nogle filer blev ikke kopieret</string>
+    <string name="copyright">v %1$s\nCopyright © Fossify %2$d</string>
+    <string name="could_not_create_file">Kunne ikke oprette filen %s</string>
+    <string name="could_not_create_folder">Kunne ikke oprette mappen %s</string>
+    <string name="create_new">Opret ny</string>
+    <string name="create_new_contact">Opret ny kontakt</string>
+    <string name="create_new_folder">Opret ny mappe</string>
+    <string name="create_new_playlist">Opret ny playliste</string>
+    <string name="create_playlist_from_folder">Opret ny playliste fra mappe</string>
+    <string name="create_playlist_from_queue">Opret playliste fra kø</string>
+    <string name="create_playlist_label">Du kan oprette en ny playliste ved at vælge de ønskede kunstnere, albummer eller sange og trykke på Menu -> Føj til playliste.</string>
+    <string name="create_shortcut">Opret genvej</string>
+    <string name="cropper_title">Android Image Cropper (beskær og roter billede)</string>
+    <string name="cryptocurrency">Kryptovaluta</string>
+    <string name="custom">Tilpasset</string>
+    <string name="customize_colors">Redigér udseende</string>
+    <string name="customize_notifications">Tilpas notifikationer</string>
+    <string name="customize_widget_colors">Redigér widget-farver</string>
+    <string name="dark_red">Mørkerød</string>
+    <string name="dark_theme">Mørk</string>
+    <string name="date_added">Dato tilføjet</string>
+    <string name="date_created">Oprettelsesdato</string>
+    <string name="date_taken">Optagelsesdato</string>
+    <string name="date_time_pattern_info">Du kan bruge disse pladsholdere til automatisk at navngive din fil:\n\n%Y - år\n%M - måned\n%D - dag\n%h - time\n%m - minut\n%s - sekund</string>
+    <string name="days_letter">%dd</string>
+    <string name="days_raw">dage</string>
+    <string name="december">December</string>
+    <string name="december_short">Dec</string>
+    <string name="default_color">Standard</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Ugyldigt input"</string>
+    <string msgid="4776854077120974966" name="default_error_msg">"Ukendt fejl"</string>
+    <string name="default_notification_channel_name">Afspilles nu</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Pop op-vindue"</string>
+    <string name="default_tab_to_open">Tab for at åbne ved appstart</string>
+    <string name="delete">Slet</string>
+    <string name="delete_current_song">Slet nuværende sang</string>
+    <string name="delete_song_warning">ADVARSEL: Dette sletter de valgte filer fra enheden, inklusive alle playlister.</string>
+    <string name="delete_the_files_too">Slet også filerne</string>
+    <string name="deleting_folder">Sletter mappen \'%s\'</string>
+    <string name="deletion_confirmation">Er du sikker på at du vil slette %s?</string>
+    <string name="deletion_confirmation_short">Slet %s?</string>
+    <string name="descending">Faldende</string>
+    <string name="destination">Destination</string>
+    <string name="details">Detaljer</string>
+    <string name="developer_description">En gruppe simple, open source apps til Android med widgets, der kan tilpasses, uden reklamer og unødvendige tilladelser.</string>
+    <string name="development">Udvikling</string>
+    <string name="device_os">Enheds-OS: %s</string>
+    <string name="dial_number">Opkaldsnummer</string>
+    <string name="dialer_short">Opkald</string>
+    <string name="direct_children_count">Antal direkte underliggende</string>
+    <string name="disable_shuffle">Deaktiver bland</string>
+    <string name="discard">Kassér</string>
+    <string name="disclaimer">Forbehold</string>
+    <string name="dismiss">Slå fra</string>
+    <string name="do_not_ask_again">Spørg ikke igen i denne session</string>
+    <string name="do_not_show_again">Vis ikke dette igen</string>
+    <string name="donate">Donér</string>
+    <string name="donate_short">Støt os ved at købe &lt;a href=https://play.google.com/store/apps/details?id=org.fossify.thankyou>Fossify Thank you&lt;/a>. Det låser også op for alle appens funktioner, herunder tilpasning af farver.</string>
+    <string name="donate_to_fossify">Donér til Fossify</string>
+    <string name="download">Download</string>
+    <string name="draw_short">Tegn</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Rullemenu"</string>
+    <string name="duration">Varighed</string>
+    <string name="during_day_at">I løbet af dagen kl. %1$02d:%2$02d</string>
+    <string name="during_day_at_hh_mm">I løbet af dagen kl. hh:mm</string>
+    <string name="edit">Redigér</string>
+    <string name="edit_contact">Rediger kontakt</string>
+    <string name="edit_with">Redigér med</string>
+    <string name="eight">Otte</string>
+    <string name="email">E-mail</string>
+    <string name="email_label">Send feedback og forslag til</string>
+    <string name="empty_and_disable_recycle_bin">Tøm og deaktivér papirkurven</string>
+    <string name="empty_name">Skriv et navn</string>
+    <string name="empty_password">Indtast venligst adgangskoden</string>
+    <string name="empty_password_new">Indtast venligst en adgangskode</string>
+    <string name="empty_playlist">Den aktuelle playliste er tom</string>
+    <string name="empty_recycle_bin">Tøm papirkurven</string>
+    <string name="empty_recycle_bin_confirmation">Er du sikker på at du vil tømme papirkurven? Filerne vil ikke kunne genskabes.</string>
+    <string name="enable_automatic_backups">Aktivér automatisk backup</string>
+    <string name="enable_pull_to_refresh">Aktivér træk nedad for at genindlæse</string>
+    <string name="enable_shuffle">Aktivér bland</string>
+    <string name="enables_more_customization">Muliggør mere tilpasning</string>
+    <string name="enter_password">Enter password</string>
+    <string name="enter_pin">Indtast PIN</string>
+    <string name="equalizer">Equalizer</string>
+    <string name="error">Fejl: %s</string>
+    <string name="error_a11y_label">Fejl: ugyldig</string>
+    <string name="error_icon_content_description">Fejl</string>
+    <string name="error_message_authentication_expired">Log ind for at bruge denne app</string>
+    <string name="error_message_bad_value">Dataene for input er ikke korrekte</string>
+    <string name="error_message_concurrent_stream_limit">Du lytter på for mange enheder</string>
+    <string name="error_message_content_already_playing">Indholdet afspilles allerede</string>
+    <string name="error_message_disconnected">Forbindelsen til medieappen er afbrudt</string>
+    <string name="error_message_end_of_playlist">Der er ikke mere i køen</string>
+    <string name="error_message_fallback">Der er noget galt. Prøv igen senere.</string>
+    <string name="error_message_info_cancelled">Handlingen kunne ikke gennemføres. Prøv igen.</string>
+    <string name="error_message_invalid_state">Det er ikke muligt lige nu</string>
+    <string name="error_message_io">Fejl i input/output</string>
+    <string name="error_message_not_available_in_region">Indholdet er ikke tilgængeligt her</string>
+    <string name="error_message_not_supported">Det kan denne app ikke gøre</string>
+    <string name="error_message_parental_control_restricted">Indholdet er blokeret</string>
+    <string name="error_message_permission_denied">Adgangen blev nægtet</string>
+    <string name="error_message_premium_account_required">Dette kræver en Premium-konto</string>
+    <string name="error_message_setup_required">Konfiguration er påkrævet</string>
+    <string name="error_message_skip_limit_reached">Du kan ikke springe flere numre over</string>
+    <string name="espresso_title">Espresso (tester helper)</string>
+    <string name="evalex_title">EvalEx (math expression evaluation)</string>
+    <string name="event_bus_title">Event Bus (intern kommunikation i appen)</string>
+    <string name="every_day">Hver dag</string>
+    <string name="exclude">Ekskluder</string>
+    <string name="exclude_folder">Exkluder mappe</string>
+    <string name="exclude_folder_description">Ekskludering af en mappe forhindrer visning af alle lydfiler i den. Filer, der manuelt er føjet til playlister, påvirkes ikke.</string>
+    <string name="excluded">(ekskluderet)</string>
+    <string name="excluded_folders">Ekskluderede mapper</string>
+    <string name="exif">EXIF</string>
+    <string name="exif_removed">EXIF-værdierne er fjernet</string>
+    <string name="exo_download_completed">Downloaden er udført</string>
+    <string name="exo_download_description">Download</string>
+    <string name="exo_download_downloading">Downloader</string>
+    <string name="exo_download_failed">Download mislykkedes</string>
+    <string name="exo_download_notification_channel_name">Downloads</string>
+    <string name="exo_download_paused">Downloads er sat på pause</string>
+    <string name="exo_download_paused_for_network">Downloads venter på netværksforbindelse</string>
+    <string name="exo_download_paused_for_wifi">Downloads venter på Wi-Fi-netværk</string>
+    <string name="exo_download_removing">Fjerner downloads</string>
+    <string name="exoplayer_title">ExoPlayer (videoafspiller)</string>
+    <string name="export_blocked_numbers">Eksportér blokerede numre</string>
+    <string name="export_playlist">Eksportér playliste</string>
+    <string name="export_settings">Eksporter indstillinger</string>
+    <string name="exporting">Eksporterer…</string>
+    <string name="exporting_failed">Eksporten mislykkedes</string>
+    <string name="exporting_some_entries_failed">Eksporten mislykkedes delvist</string>
+    <string name="exporting_successful">Eksport gennemført</string>
+    <string name="exposed_dropdown_menu_content_description">Vis rullemenuen</string>
+    <string name="exposure_time">Eksponeringstid</string>
+    <string name="extension">Filtype</string>
+    <string name="extension_cannot_be_empty">Filtypen kan ikke være tom</string>
+    <string name="extra_large">Ekstra stor</string>
+    <string name="f_number">F-nummer</string>
+    <string msgid="4562557128765735254" name="face_or_screen_lock_prompt_message">"Brug din ansigts- eller skærmlås for at fortsætte"</string>
+    <string msgid="2282389249605674226" name="face_prompt_message">"Brug dit ansigt for at fortsætte"</string>
+    <string name="faq_10_text_commons">Prøv at rydde din Google Play-appcache og genstarte din enhed. Det er en fejl i Google Play, som ikke har noget med selve appen at gøre.</string>
+    <string name="faq_10_title_commons">Jeg har købt appen, men jeg kan ikke downloade den på en anden enhed.</string>
+    <string name="faq_1_text">Du kan trykke på den aktuelle eller maksimale tid ved søgelinjen for at spole sangen tilbage eller frem.</string>
+    <string name="faq_1_text_commons">Det er sikkert fordi du har flyttet appen til et SD-kort. Der er en begrænsning i Androidsystemet der i så fald skjuler appens widget. Eneste løsning er at flytte appen tilbage til det interne lager via indstillingerne på din enhed.</string>
+    <string name="faq_1_title">Hvordan kan jeg spole frem i sange\?</string>
+    <string name="faq_1_title_commons">Hvorfor kan jeg ikke se denne app\'s widget på listen med widgets?</string>
+    <string name="faq_2_text_commons"><![CDATA[
+            Ja, selvfølgelig. Du kan sprede budskabet om vores apps eller give god feedback og gode vurderinger. Du kan også hjælpe ved at oversætte apps til et nyt sprog eller blot opdatere nogle af de eksisterende oversættelser.
+            Vejledningen til oversættelse findes på <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">dette websted</a>, eller mail til os på adressen <a href="mailto:hello@fossify.org">hello@fossify.org</a>, hvis du har spørgsmål.
+        ]]></string>
+    <string name="faq_2_title_commons">Jeg vil gerne støtte dig, men jeg kan ikke donere penge. Er der andet jeg kan gøre?</string>
+    <string name="faq_3_text_commons">Det kan du desværre ikke. Filer er væk så snart sletningen er bekræftet, og der er ingen papirkurv.</string>
+    <string name="faq_3_title_commons">Jeg fik slettet nogle filer ved en fejl, hvordan kan jeg gendanne dem?</string>
+    <string name="faq_4_text_commons">Jep. Når du føjer en widget til din skærm kommer muligheden for at konfigurere den frem. I nederste venstre hjørne finder du farvede kvadrater, klik på dem og vælg en ny farve. Du kan justere alfa med skyderen.</string>
+    <string name="faq_4_title_commons">Jeg bryder mig ikke om farverne på widget\'en, kan jeg ændre dem?</string>
+    <string name="faq_5_text_commons">Nej, ikke hvis de virkelig er slettet. Men som standard er papirkurven aktiveret, i den opbevares \"slettede\" filer, så der vil du kunne finde dem igen.</string>
+    <string name="faq_5_title_commons">Kan jeg gendanne slettede filer?</string>
+    <string name="faq_6_text_commons">Dette problem opstår, når din launcher ikke fuldt ud understøtter tilpasning af ikoner. Prøv at starte appen via Google Play eller en widget, hvis tilgængelig. Efter start skal du gendanne den grønne standardikonfarve #106D1F. I ekstreme tilfælde kan det være nødvendigt at geninstallere appen.</string>
+    <string name="faq_6_title_commons">App-launcher\'ens ikon forsvandt. Hvad gør jeg?</string>
+    <string name="faq_7_text_commons">Betalinger håndteres af Google, men deres system fejler af og til. Ryd cachen til din Google Play-app og genstart din enhed. Prøv så at downloade appen igen.</string>
+    <string name="faq_7_title_commons">Pengene er trukket fra min bankkoto, men jeg kan ikke downloade appen. Hvad gør jeg nu?</string>
+    <string name="faq_9_text_commons">Der er flere måder at gøre det på. Den første er at starte valgtilstanden ved at trykke længe på et element og derefter klikke kort på andre elementer for at vælge dem. Den anden måde svarer til at vælge elementer på en pc med en mus. Du skal bare starte valgtilstanden ved at trykke længe på et element og derefter mens fingeren stadig er nede, trække den hen over andre elementer for at vælge dem. Den tredje måde at vælge flere elementer på er ved at trykke længe på et element og derefter trykke længe på et andet element, og alt derimellem bliver valgt. Hvis du vil vælge alle elementer, skal du blot trykke længe på et element og derefter klikke på tælleren for det valgte element øverst til venstre i hjørnet. Det vil vælge eller fravælge alting.</string>
+    <string name="faq_9_title_commons">Hvordan kan jeg vælge flere elementer på én gang?</string>
+    <string name="favorites">Favoritter</string>
+    <string name="favorites_tab">Foretrukne</string>
+    <string name="february">Februar</string>
+    <string name="february_short">Feb</string>
+    <string name="fee_up_to_pct">Gebyr på op til %1$d%%</string>
+    <string name="fetching_songs">Henter sange…</string>
+    <string name="file">Fil</string>
+    <string name="file_already_exists">Filen \"%s\" findes allerede</string>
+    <string name="file_already_exists_overwrite">Filen \"%s\" findes allerede. Overskriv?</string>
+    <string name="file_manager_short">Filhåndtering</string>
+    <string name="file_operations">Filoperationer</string>
+    <string name="file_saved">Fil gemt</string>
+    <string name="filename">Filnavn</string>
+    <string name="filename_cannot_be_empty">Filen skal have et navn</string>
+    <string name="filename_invalid_characters">Filnavnet indeholder ugyldige tegn</string>
+    <string name="filename_invalid_characters_placeholder">Filnavnet \"%s\" indeholder ugyldige tegn</string>
+    <string name="filename_without_json">Filnavn (uden .json)</string>
+    <string name="filename_without_m3u">Filnavn (uden .m3u)</string>
+    <string name="filename_without_txt">Filnavn (uden .txt)</string>
+    <string name="filename_without_zip">Filnavn (uden .zip)</string>
+    <string name="files_count">Antal filer i alt</string>
+    <string name="files_restored_successfully">Filerne blev gendannet</string>
+    <string name="files_tab">Filer</string>
+    <string name="filter">Filter</string>
+    <string name="filters_title">Android-fotofiltre (billedfiltre)</string>
+    <string name="fingerprint">Fingeraftryk</string>
+    <string msgid="1087209702421076105" name="fingerprint_acquired_imager_dirty">"Sensoren til registrering af fingeraftryk er beskidt. Tør den af, og prøv igen."</string>
+    <string msgid="4596546021310923214" name="fingerprint_acquired_insufficient">"Fingeraftrykket kunne ikke behandles. Prøv igen."</string>
+    <string msgid="735082772341716043" name="fingerprint_acquired_partial">"Der blev registreret et delvist fingeraftryk. Prøv igen."</string>
+    <string msgid="6470642383109155969" name="fingerprint_acquired_too_fast">"Du bevægede fingeren for hurtigt. Prøv igen."</string>
+    <string msgid="59250885689661653" name="fingerprint_acquired_too_slow">"Du bevægede fingeren for langsomt. Prøv igen."</string>
+    <string msgid="5462024216548165325" name="fingerprint_dialog_icon_description">"Ikon for fingeraftryk"</string>
+    <string msgid="1072308044213194243" name="fingerprint_dialog_touch_sensor">"Sæt finger på fingeraftrykssensor"</string>
+    <string msgid="4402024612660774395" name="fingerprint_error_canceled">"Fingeraftrykshandlingen blev annulleret."</string>
+    <string msgid="8216738333501875566" name="fingerprint_error_hw_not_available">"Hardwaren til fingeraftryk er ikke tilgængelig."</string>
+    <string msgid="6306988885793029438" name="fingerprint_error_hw_not_present">"Denne enhed har ingen fingeraftrykssensor"</string>
+    <string msgid="7291787166416782245" name="fingerprint_error_lockout">"Der var for mange forsøg Prøv igen senere."</string>
+    <string msgid="7520712796891883488" name="fingerprint_error_no_fingerprints">"Der er ikke registreret nogen fingeraftryk."</string>
+    <string msgid="1055819001126053318" name="fingerprint_error_no_space">"Fingeraftrykket kan ikke gemmes. Fjern et eksisterende fingeraftryk."</string>
+    <string msgid="3927186043737732875" name="fingerprint_error_timeout">"Registrering af fingeraftryk fik timeout. Prøv igen."</string>
+    <string msgid="6107816084103552441" name="fingerprint_error_unable_to_process">"Prøv igen."</string>
+    <string msgid="7627716295344353987" name="fingerprint_error_user_canceled">"Fingeraftrykshandlingen blev annulleret af brugeren."</string>
+    <string msgid="3873359464293253009" name="fingerprint_not_recognized">"Ikke genkendt"</string>
+    <string msgid="8382576858490514495" name="fingerprint_or_screen_lock_prompt_message">"Brug dit fingeraftryk eller din skærmlås for at fortsætte"</string>
+    <string msgid="7449360011861769080" name="fingerprint_prompt_message">"Brug dit fingeraftryk for at fortsætte"</string>
+    <string name="fingerprint_setup_successfully">Beskyttelsen er oprettet. Geninstaller appen hvis du har problemer med at gendanne den.</string>
+    <string msgid="4516019619850763049" name="fingerprints">"Fingeraftryk:"</string>
+    <string name="first_name">Fornavn</string>
+    <string name="five">Fem</string>
+    <string name="flashlight_short">Blitz</string>
+    <string name="focal_length">Brændvidde</string>
+    <string name="folder">Mappe</string>
+    <string name="folder_already_exists">Mappen \"%s\" findes allerede</string>
+    <string name="folder_contains_no_audio">Den valgte mappe indeholder ingen lydfiler</string>
+    <string name="folders">Mapper</string>
+    <string name="follow_us">Følg os</string>
+    <string name="font">Skrifttype</string>
+    <string name="font_monospace">Fastbredde</string>
+    <string name="font_size">Skriftstørrelse</string>
+    <string name="force_portrait_mode">Brug stående visning</string>
+    <string name="foreground_color">Forgrundsfarve</string>
+    <string name="format_phone_numbers">Formatér telefonnumre</string>
+    <string name="four">Fire</string>
+    <string name="frequently_asked_questions">Ofte stillede spørgsmål</string>
+    <string name="friday">Fredag</string>
+    <string name="friday_letter">F</string>
+    <string name="friday_short">Fre</string>
+    <string name="full_name">Fulde navn</string>
+    <string name="gallery_short">Galleri</string>
+    <string name="general_settings">Generelt</string>
+    <string msgid="3791785319221634505" name="generic_error_no_device_credential">"Der er ikke angivet pinkode, mønster eller adgangskode."</string>
+    <string msgid="1807436368654974044" name="generic_error_no_keyguard">"Denne enhed understøtter ikke pinkode, mønster eller adgangskode."</string>
+    <string msgid="7309881387583143581" name="generic_error_user_canceled">"Godkendelsen er annulleret af brugeren."</string>
+    <string name="genre">Genre</string>
+    <string name="genres">Genrer</string>
+    <string name="gesture_views_title">Gesture Views (billeder, der kan zoomes)</string>
+    <string name="gif_drawable_title">Gif Drawable (indlæser GIF\'er)</string>
+    <string name="glide_title">Glide (billedindlæsning og -caching)</string>
+    <string name="global_theme_success">Farverne er ændret. Et nyt udseende kaldet \"Tilpasset\" er tilføjet, brug det ved opdatering af alle app-farver fremover.</string>
+    <string name="go_to_settings">Gå til indstillingerne</string>
+    <string name="gps_coordinates">GPS-koordinater</string>
+    <string name="grant_permission">Giv tilladelse</string>
+    <string name="grid">Gitter</string>
+    <string name="groups_tab">Grupper</string>
+    <string name="gson_title">Gson (JSON parser)</string>
+    <string name="hello">Hej :)</string>
+    <string name="help_us">Hjælp os</string>
+    <string name="hide">Skjul</string>
+    <string name="hide_folder">Skjul mappe</string>
+    <string name="hide_line_numbers">Skjul linjenumre</string>
+    <string name="hide_the_recycle_bin">Skjul papirkurven</string>
+    <string name="hide_year">Skjul årstal</string>
+    <string name="home">Hjem</string>
+    <string name="home_fax">Hjemmefax</string>
+    <string name="hours_letter">%dt</string>
+    <string name="hours_raw">timer</string>
+    <string name="icon_content_description">Ikon for dialogboks</string>
+    <string name="import_blocked_numbers">Importér blokerede numre</string>
+    <string name="import_playlist">Importér playliste</string>
+    <string name="import_settings">Importer indstillinger</string>
+    <string name="importing">Importerer…</string>
+    <string name="importing_failed">Importen mislykkedes</string>
+    <string name="importing_some_entries_failed">Importen mislykkedes delvist</string>
+    <string name="importing_successful">Import gennemført</string>
+    <string name="in_april">i april</string>
+    <string name="in_august">i august</string>
+    <string name="in_december">i december</string>
+    <string name="in_february">i februar</string>
+    <string name="in_january">i januar</string>
+    <string name="in_july">i juli</string>
+    <string name="in_june">i juni</string>
+    <string name="in_march">i marts</string>
+    <string name="in_may">i maj</string>
+    <string name="in_november">i november</string>
+    <string name="in_october">i oktober</string>
+    <string msgid="6827826412747255547" name="in_progress">"I gang"</string>
+    <string name="in_september">i september</string>
+    <string name="increase_column_count">Flere kolonner</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Delvist markeret"</string>
+    <string name="indicator_fast_scroll_title">Hurtig indikatorrulle (bogstaver på rullepanel)</string>
+    <string name="insert_pattern">Indsæt mønster</string>
+    <string name="insert_text_here">Indsæt tekst her</string>
+    <string name="internal">Intern</string>
+    <string name="internal_storage">Intern lagring</string>
+    <string name="invalid_destination">Kunne ikke skrive til den valgte destination</string>
+    <string name="invalid_file_format">Ugyldigt filformat</string>
+    <string name="invalid_font_file">Ugyldig skrifttypefil</string>
+    <string name="invalid_name">Navnet indeholder ugyldige tegn</string>
+    <string name="invalid_password">Forkert adgangskode</string>
+    <string name="invite_friends">Invitér venner</string>
+    <string name="invite_via">Invitér via</string>
+    <string name="iso_speed">ISO</string>
+    <string name="it_is_free">Den er stadig gratis indtil: %s. Downloader du den indtil da kan du blive ved at bruge den gratis fremover.</string>
+    <string name="item_view_role_description">Fane</string>
+    <string name="items_selected">Elementer valgt</string>
+    <string name="january">Januar</string>
+    <string name="january_short">Jan</string>
+    <string name="joda_title">Joda-Time (Java-dato-erstatning)</string>
+    <string name="july">Juli</string>
+    <string name="july_short">Jul</string>
+    <string name="june">Juni</string>
+    <string name="june_short">Jun</string>
+    <string name="keep_both">Behold begge</string>
+    <string name="keep_last_modified">Behold den gamle senest ændrede værdi ved filoperationer</string>
+    <string name="keyboard_short">Tastatur</string>
+    <string name="known_issues">Kendte problemer</string>
+    <string name="kotlin_title">Kotlin (programmeringssprog)</string>
+    <string name="label">Etiket</string>
+    <string name="label_with_badge">%1$s %2$s</string>
+    <string name="landscape_column_count">Antal kolonner liggende format</string>
+    <string name="language">Sprog</string>
+    <string name="large">Stor</string>
+    <string name="last_modified">Senest ændret</string>
+    <string name="last_used_tab">Senest brugte</string>
+    <string name="later">Senere</string>
+    <string name="launcher_short">Launcher</string>
+    <string name="leak_canary_title">Leak Canary (detektering af pladsmangel)</string>
+    <string name="light_theme">Lys</string>
+    <string name="list">Liste</string>
+    <string name="list_view">Listevisning</string>
+    <string name="little_to_no_fee">Lidt eller intet gebyr</string>
+    <string name="loading">Indlæser…</string>
+    <string name="loading_files">Indlæser filer…</string>
+    <string name="lock_folder">Lås mappe</string>
+    <string name="lock_folder_notice">Denne beskyttelse virker kun i denne app, den er ikke beregnet som erstatning for rigtig kryptering af mapper på systemniveau.</string>
+    <string name="m3_loading_indicator_content_description">Indlæser</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Prikmenu</string>
+    <string name="m3_overflow_linear_layout_button_tooltip_text">Flere valgmuligheder</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Skjul felt i bunden"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Luk felt i bunden"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Håndtag"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Udvid felt i bunden"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Felt i bunden"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Angivet dato"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Angivet dato: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"Datoen svarer ikke til det forventede format: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Datoen er ikke tilladt: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"Datoen er uden for det forventede årsinterval: %1$s-%2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Dato"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"Ingen"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Vælg dato"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Valgt dato"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Aktuelt valg: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Gå til år %1$s"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"Ingen"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Rul for at se tidligere år"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Rul for at se senere år"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Skift til input-tilstand for kalender"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"Stryg for at vælge et år, eller tryk for at skifte tilbage til datovælgeren"</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Skift til input-tilstand for tekst"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Skift til næste måned"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Skift til forrige måned"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"Skift til valg af år"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Vælg dato"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"I dag"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"Årsvælgeren er synlig"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Det angivne datointerval er ugyldigt"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Angiv datoer"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"Inden for de valgte dage"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Slutdato"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Rul for at se næste måned"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Rul for at se forrige måned"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Startdato"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Vælg datoer"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Dialogboks"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Skjult"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Udvidet"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Skift visningen af rullemenuen"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Skjul værktøjslinjen"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Udvid værktøjslinjen"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Søg"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Afvis"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Underretning"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Forslag nedenfor"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Angiv tidspunkt"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AM"</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Vælg tidspunkt"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Time"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d timer"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Vælg time"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"kl. %1$d"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"til timer"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Minut"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Vælg minutter"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d minutter"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"til minutter"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Vælg AM eller PM"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"PM"</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Skift til input-tilstand for tekst for at angive tidspunkt"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Skift til urtilstand for at angive tidspunkt"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Se værktøjstip"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Værktøjstip"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Luk bjælke"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Navigationsbjælke"</string>
+    <string name="m3u_parser_title">M3U Parser (m3u playlist file handling)</string>
+    <string name="main_number">Hovednummer</string>
+    <string name="main_screen">Hovedskærm</string>
+    <string name="make_sure_latest">Sørg også for at du bruger den seneste version af appen.</string>
+    <string name="manage_automatic_backups">Administrer automatisk backup</string>
+    <string name="manage_blocked_numbers">Administrér blokerede numre</string>
+    <string name="manage_excluded_folders">Administrer ekskluderede mapper</string>
+    <string name="manage_playlists">Administrer playlister</string>
+    <string name="manage_shown_tabs">Administrer viste faner</string>
+    <string name="march">Marts</string>
+    <string name="march_short">Mar</string>
+    <string name="material_clock_toggle_content_description">Vælg AM eller PM</string>
+    <string name="material_hour_24h_suffix">%1$s timer</string>
+    <string name="material_hour_selection">Vælg time</string>
+    <string name="material_hour_suffix">klokken %1$s</string>
+    <string name="material_minute_selection">Vælg minutter</string>
+    <string name="material_minute_suffix">%1$s minutter</string>
+    <string name="material_slider_range_end">Slut på interval</string>
+    <string name="material_slider_range_start">Start på interval</string>
+    <string name="material_slider_value">Værdi</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Skift til urtilstand for at angive klokkeslæt.</string>
+    <string name="material_timepicker_clock_mode_tooltip">Skift til urtilstand</string>
+    <string name="material_timepicker_hour">Time</string>
+    <string name="material_timepicker_hour_error">Timetal skal være 1-12</string>
+    <string name="material_timepicker_hour_error_24h">Timetal skal være 0-23</string>
+    <string name="material_timepicker_minute">Minut</string>
+    <string name="material_timepicker_minute_error">Minuttal skal være 0-59</string>
+    <string name="material_timepicker_pm">e.m.</string>
+    <string name="material_timepicker_select_time">Vælg tidspunkt</string>
+    <string name="material_timepicker_text_input_mode_description">Skift til teksttilstand for at angive klokkeslæt.</string>
+    <string name="material_timepicker_text_input_mode_tooltip">Skift til input-tilstand for tekst</string>
+    <string name="maximum_share_reached">Du kan ikke dele så meget indhold ad gangen</string>
+    <string name="may">Maj</string>
+    <string name="may_short">Maj</string>
+    <string name="maybe">Måske</string>
+    <string name="media3_controls_pause_description">Sæt på pause</string>
+    <string name="media3_controls_play_description">Afspil</string>
+    <string name="media3_controls_seek_back_description">Hop tilbage</string>
+    <string name="media3_controls_seek_forward_description">Hop frem</string>
+    <string name="media3_controls_seek_to_next_description">Hop til næste element</string>
+    <string name="media3_controls_seek_to_previous_description">Hop til forrige element</string>
+    <string name="medium">Medium</string>
+    <string name="merge">Sammenflet</string>
+    <string name="middle_name">Mellemnavn</string>
+    <string name="migrating">Migrering</string>
+    <string name="minutes_letter">%dm</string>
+    <string name="minutes_raw">minutter</string>
+    <string name="mobile">Mobil</string>
+    <string name="monday">Mandag</string>
+    <string name="monday_letter">M</string>
+    <string name="monday_short">Man</string>
+    <string name="more_fossify_apps">Flere Fossify apps</string>
+    <string name="more_info">Yderligere oplysninger</string>
+    <string name="more_options">Flere muligheder</string>
+    <string name="move">Flyt</string>
+    <string name="move_items_into_recycle_bin">Flyt elementer til papirkurven i stedet for at slette dem</string>
+    <string name="move_to">Flyt til</string>
+    <string name="move_to_bottom">Flyt til bunden</string>
+    <string name="move_to_recycle_bin_confirmation">Er du sikker på at du vil flytte %s til papirkurven?</string>
+    <string name="move_to_top">Flyt til toppen</string>
+    <string name="moving">Flytter…</string>
+    <string name="moving_recycle_bin_items_disabled">Flytning af indhold i papirkurven er deaktiveret, gendan i stedet.</string>
+    <string name="moving_success">Filerne blev flyttet</string>
+    <string name="moving_success_one">Filen blev flyttet</string>
+    <string name="moving_success_partial">Nogle filer blev ikke flyttet</string>
+    <string name="mtrl_badge_numberless_content_description">Ny notifikation</string>
+    <string name="mtrl_button_collapsed_content_description">Skjult</string>
+    <string name="mtrl_button_expanded_content_description">Udvidet</string>
+    <string name="mtrl_button_overflow_icon_content_description">Prikmenu</string>
+    <string name="mtrl_button_snackbar_close_content_description">Luk</string>
+    <string name="mtrl_checkbox_state_description_checked">Markeret</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Delvist markeret</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Ikke markeret</string>
+    <string name="mtrl_chip_close_icon_content_description">Fjern %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns1:ignore="PluralsCandidate">Flere end %1$d nye notifikationer</string>
+    <string name="mtrl_picker_a11y_next_month">Skift til næste måned</string>
+    <string name="mtrl_picker_a11y_prev_month">Skift til forrige måned</string>
+    <string name="mtrl_picker_announce_current_range_selection">Valg af startdato: %1$s – Valg af slutdato: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Aktuelt valg: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">ingen</string>
+    <string name="mtrl_picker_cancel">Annuller</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Vælg dato</string>
+    <string name="mtrl_picker_date_header_unselected">Valgt dato</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Slutdato %1$s</string>
+    <string name="mtrl_picker_invalid_format">Ugyldigt format.</string>
+    <string name="mtrl_picker_invalid_format_example">Eksempel: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Brug: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Ugyldigt interval.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Gå til indeværende år %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Gå til år %1$d</string>
+    <string name="mtrl_picker_next_month_tooltip">Næste måned</string>
+    <string name="mtrl_picker_out_of_range">Uden for interval: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalendervisning</string>
+    <string name="mtrl_picker_pane_title_year_view">Årsvisning</string>
+    <string name="mtrl_picker_prev_month_tooltip">Forrige måned</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Startdato – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Slutdato</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Vælg interval</string>
+    <string name="mtrl_picker_range_header_unselected">Startdato – Slutdato</string>
+    <string name="mtrl_picker_save">Gem</string>
+    <string name="mtrl_picker_start_date_description">Startdato %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Dato</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Slutdato</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Startdato</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">å</string>
+    <string name="mtrl_picker_today_description">I dag %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Skift til input-tilstand for kalender</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode_tooltip">Skift til kalender</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Skift til kalendervisning</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Skift til input-tilstand for tekst</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode_tooltip">Skift til tekstindtastning</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Skift til årsvisning</string>
+    <string name="mtrl_timepicker_cancel">Annuller</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="music_player_short">Musikafspiller</string>
+    <string name="must_make_default_caller_id_app">Kan ikke blokere ukendte numre uden tilladelse fra den, der ringer op.</string>
+    <string name="must_make_default_dialer">Du skal gøre denne app til standardopkaldsappen for at gøre brug af blokerede numre.</string>
+    <string name="name">Navn</string>
+    <string name="name_taken">En fil eller mappe med det navn findes allerede</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Navigationsmenu"</string>
+    <string name="never">Aldrig</string>
+    <string name="new_app"><![CDATA[
+            Hej<br><br>
+            - synes lige du skulle vide at der er kommet en ny app:<br><br>
+            <a href="%1$s">%2$s</a><br><br>
+            <a href="%3$s">%4$s</a><br><br>
+            <a href="%5$s">%6$s</a><br><br>
+            Du kan downloade den med et klik på titlen.<br><br>
+            Tak
+        ]]></string>
+    <string name="next">Næste</string>
+    <string name="next_track">Næste:</string>
+    <string name="nine">Ni</string>
+    <string name="no">Nej</string>
+    <string name="no_access_to_contacts">Appen kunne ikke tilgå dine kontakter</string>
+    <string name="no_app_found">Ingen gyldig app fundet</string>
+    <string name="no_audio_permissions">Adgang til lyd påkrævet</string>
+    <string name="no_browser_found">Ingen browser fundet</string>
+    <string name="no_camera_permissions">Adgang til kamera påkrævet</string>
+    <string name="no_contacts_found">Ingen kontakter fundet</string>
+    <string name="no_contacts_permission">Adgang til kontakter påkrævet</string>
+    <string name="no_email_client_found">Ingen e-mailklient fundet</string>
+    <string name="no_entries_for_exporting">Der er ikke fundet indhold til eksport</string>
+    <string name="no_entries_for_importing">Der blev ikke fundet indhold til import</string>
+    <string name="no_files_selected">Ingen filer valgt</string>
+    <string name="no_fingerprints_registered">Du har ingen registrerede fingeraftryk, tilføj nogle i indstillingerne på din enhed</string>
+    <string name="no_items_found">Intet fundet.</string>
+    <string name="no_new_entries_for_importing">Der er ikke fundet nye poster til import</string>
+    <string name="no_new_items">Ingen nye elementer fundet</string>
+    <string name="no_permission">Ingen tilladelse</string>
+    <string name="no_phone_call_permission">Appen mangler tilladelse til at foretage opkald. Giv tilladelsen i enhedens indstillinger</string>
+    <string name="no_phone_number_found">Intet telefonnummer blev fundet</string>
+    <string name="no_reminder">Ingen påmindelse</string>
+    <string name="no_sound">Ingen lyd</string>
+    <string name="no_space">Der er ikke nok plads.\nPåkrævet: %1$s. Tilgængelig: %2$s</string>
+    <string name="no_storage_permissions">Lagringstilladelse er påkrævet</string>
+    <string name="none">Ingen</string>
+    <string name="not_blocking_anyone">Du blokerer ikke nogen.</string>
+    <string msgid="6610465462668679431" name="not_selected">"Ikke valgt"</string>
+    <string name="notes">Noter</string>
+    <string name="notes_short">Noter</string>
+    <string name="nothing">Intet</string>
+    <string name="notification">Underretning</string>
+    <string name="notification_sound">Notifikationslyd</string>
+    <string name="notifications">Notifikationer</string>
+    <string name="notifications_disabled">Notifikationer for denne app er deaktiveret. Gå til enhedens indstillinger for at aktivere dem.</string>
+    <string name="november">November</string>
+    <string name="november_short">Nov</string>
+    <string name="number">Nummer</string>
+    <string name="number_of_items">Antal enheder</string>
+    <string name="number_picker_title">Nummervælger (nummervælger, der kan tilpasses)</string>
+    <string name="october">Oktober</string>
+    <string name="october_short">Okt</string>
+    <string name="ok">OK</string>
+    <string name="on_contact_click">Ved klik på kontakt</string>
+    <string name="one">En</string>
+    <string name="open_biometric_dialog">Åbn dialogboksen til verifikation af biometrisk ID</string>
+    <string name="open_playlist">Åbn playliste</string>
+    <string name="open_the_recycle_bin">Åbn papirkurven</string>
+    <string name="open_with">Åbn med</string>
+    <string name="other">Andet</string>
+    <string name="other_help">Anden hjælp</string>
+    <string name="otto_title">Otto (event bus)</string>
+    <string name="out_of_memory_error">Fejl: Ikke mere plads</string>
+    <string name="overwrite">Overskriv</string>
+    <string name="pager">Personsøger</string>
+    <string name="password">Adgangskode</string>
+    <string name="password_protect_file_deletion">Beskyt mod sletning og flytning med en kode</string>
+    <string name="password_protect_hidden_items">Beskyt visning af skjulte elementer med en kode</string>
+    <string name="password_protect_whole_app">Beskyt hele appen med en adgangskode</string>
+    <string name="password_toggle_content_description">Vis adgangskode</string>
+    <string name="path">Sti</string>
+    <string name="pattern">Mønster</string>
+    <string name="pattern_renaming">Mønster</string>
+    <string name="pattern_title">PatternLockView (mønsterbeskyttelse)</string>
+    <string name="pdf_view_pager_title">PDFViewPager (PDF viser)</string>
+    <string name="pdf_viewer_title">Android PdfViewer (PDF viser)</string>
+    <string name="permission_required">Tilladelse påkrævet</string>
+    <string name="phone_storage">Telefonlager</string>
+    <string name="phone_storage_hidden">Telefonlager (ikke synligt for andre apps)</string>
+    <string name="photoview_title">PhotoView (zoombare GIF\'er)</string>
+    <string name="picasso_title">Picasso (billedindlæsning og -caching)</string>
+    <string name="pin">PIN</string>
+    <string name="pin_item">Fastgør emne</string>
+    <string name="pin_must_be_4_digits_long">PIN-koden skal være mindst 4 cifre lang</string>
+    <string name="place_finger">Sæt din finger på sensoren</string>
+    <string name="platforms">Platforme</string>
+    <string name="play_next">Afspil næste</string>
+    <string name="playback_speed">Afspilningshastighed</string>
+    <string name="playlist_empty">Din playliste er tom</string>
+    <string name="playlist_name_exists">En playliste med det navn findes allerede</string>
+    <string name="playlists">Playlister</string>
+    <string name="playpause">Afspil / Pause</string>
+    <string name="please_enter_pin">Indtast en PIN</string>
+    <string name="please_select_destination">Vælg en destination</string>
+    <string name="portrait_column_count">Antal kolonner stående format</string>
+    <string name="prepend_filenames">Tilføj tekst før filnavne</string>
+    <string name="prevent_phone_from_sleeping">Forhindr telefonen i at falde i søvn når appen er i forgrunden</string>
+    <string name="previous">Forrige</string>
+    <string name="primary_color">Primær farve</string>
+    <string name="print">Udskriv</string>
+    <string name="privacy_policy">Politik om beskyttelse af personlige oplysninger</string>
+    <string name="pro_app_refund">Husk at hvis du afinstallerer en betalt app indenfor 2 timer, får du automatisk pengene tilbage. Vil du have refunderet beløbet på et senere tidspunkt, så send en mail til hello@fossify.org. På den måde kan du prøvekøre appen uden omkostninger :)</string>
+    <string name="proceed_with_deletion">Er du sikker på at du vil fortsætte med at slette?</string>
+    <string name="properties">Egenskaber</string>
+    <string name="protection_setup_successfully">Adgangskoden er oprettet. Geninstaller appen hvis du glemmer den.</string>
+    <string name="purchase">Køb</string>
+    <string name="purchase_simple_thank_you">Køb Fossify \"Thank You\"</string>
+    <string name="purchase_thank_you"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Køb <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> for at bruge denne funktion og understøtte appens udvikling. Tak!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="quality">Kvalitet</string>
+    <string name="random">Tilfældig</string>
+    <string msgid="5941395253238309765" name="range_end">"Slutinterval"</string>
+    <string msgid="7097486360902471446" name="range_start">"Startinterval"</string>
+    <string name="rate_this_app">Bedøm denne app</string>
+    <string name="read_faq">Read OSS</string>
+    <string name="read_it">Læs det</string>
+    <string name="recent_files_tab">Seneste filer</string>
+    <string name="record_audio">Optag lyd</string>
+    <string name="record_video">Optag video</string>
+    <string name="recycle_bin">Papirkurv</string>
+    <string name="recycle_bin_cleaning_interval">Interval for tømning af papirkurven</string>
+    <string name="recycle_bin_emptied">Papirkurven blev tømt</string>
+    <string name="recycle_bin_empty">Papirkurven er tom</string>
+    <string name="redo">Gentag</string>
+    <string name="reduce_column_count">Færre kolonner</string>
+    <string name="reminder_triggers_in">Tid tilbage inden alarmen lyder:\n%s</string>
+    <string name="reminder_warning">Du anbefales sikre dig at påmindelser virker som de skal inden du stoler på dem. De kan drille som følge af strømbesparende begrænsninger på systemet.</string>
+    <string name="remove">Fjern</string>
+    <string name="remove_all">Fjern alle</string>
+    <string name="remove_all_description">Fjern alle fra listen med ekskluderede mapper? Det vil ikke slette mapperne.</string>
+    <string name="remove_current_song">Fjern nuværende sang fra playliste</string>
+    <string name="remove_exif">Fjern EXIF</string>
+    <string name="remove_exif_confirmation">Er du sikker på, at du vil fjerne EXIF-værdier som GPS-koordinater, kameramodel osv.?</string>
+    <string name="remove_from_favorites">Fjern fra favoritter</string>
+    <string name="remove_from_playlist">Fjern fra playliste</string>
+    <string name="remove_from_playlist_description">Dette fjerner kun elementerne fra playlisten \"%s\", ikke selve filerne.</string>
+    <string name="remove_from_queue">Fjern fra kø</string>
+    <string name="remove_playlist">Fjern playliste</string>
+    <string name="remove_playlist_description">Dette fjerner kun de valgte playlister, ikke selve filerne.</string>
+    <string name="remove_playlist_description_placeholder">Dette fjerner kun playlisten \"%s\", ikke selve filerne.</string>
+    <string name="rename">Omdøb</string>
+    <string name="rename_date_time_pattern">%Y - år\n%M - måned\n%D - dag\n%h - time\n%m - minut\n%s - sekund\n%i - tal stigende fra 1</string>
+    <string name="rename_file">Omdøb fil</string>
+    <string name="rename_file_error">Kunne ikke omdøbe filen</string>
+    <string name="rename_folder">Omdøb mappe</string>
+    <string name="rename_folder_empty">Mappen skal have et navn</string>
+    <string name="rename_folder_error">Kunne ikke omdøbe mappen</string>
+    <string name="rename_folder_exists">En mappe med det navn findes allerede</string>
+    <string name="rename_folder_ok">Mappen blev omdøbt</string>
+    <string name="rename_folder_root">Kan ikke omdøbe lagerets rodmappe</string>
+    <string name="rename_in_sd_card_system_restriction">Systemet tillader ikke omdøbning i denne mappe</string>
+    <string name="rename_internal_system_restriction">Kan ikke omdøbe mapper direkte på det interne lager – kun undermapper</string>
+    <string name="rename_playlist">Omdøb playliste</string>
+    <string name="rename_song">Omdøb sang</string>
+    <string name="rename_song_empty">Udfyld alle felter</string>
+    <string name="rename_song_error">En fejl opstod under omdøbningen</string>
+    <string name="renaming_folder">Omdøber mappe</string>
+    <string name="reorder_items_by_dragging">Omarranger elementer ved at trække</string>
+    <string name="repeat_off">Gentag fra</string>
+    <string name="repeat_pattern">Gentag mønster</string>
+    <string name="repeat_pin">Gentag PIN</string>
+    <string name="repeat_playlist">Gentag alle</string>
+    <string name="repeat_song">Gentag nuværende sang</string>
+    <string name="reprint_title">Reprint (beskyttelse af fingeraftryk)</string>
+    <string name="request_the_required_permissions">Anmod om de krævede tilladelser</string>
+    <string name="requires_fossify_thank_you">Kræver Fossify Thank You</string>
+    <string name="rescan_media">Scan medier igen</string>
+    <string name="resize">Skaler</string>
+    <string name="resolution">Opløsning</string>
+    <string name="restore_all_files">Gendan alle filer</string>
+    <string name="restore_defaults">Gendan standarder</string>
+    <string name="restore_selected_files">Gendan valgte filer</string>
+    <string name="restore_this_file">Gendan denne fil</string>
+    <string name="robolectric_title">Robolectric (tester framework)</string>
+    <string name="root">Rod</string>
+    <string name="row_count">Antal rækker</string>
+    <string name="rtl_viewpager_title">RtlViewPager (højre til venstre-swiping)</string>
+    <string name="sanselan_title">Apache Sanselan (læsning af billedmetadata)</string>
+    <string name="saturday">Lørdag</string>
+    <string name="saturday_letter">L</string>
+    <string name="saturday_short">Lør</string>
+    <string name="save">Gem</string>
+    <string name="save_as">Gem som</string>
+    <string name="save_before_closing">Du har ændringer der ikke er gemt. Vil du gemme dem?</string>
+    <string name="saving">Gemmer…</string>
+    <string name="saving_label">Gemmer</string>
+    <string name="scanning">Scanner…</string>
+    <string msgid="5659570757430909869" name="screen_lock_prompt_message">"Angiv din skærmlås for at fortsætte"</string>
+    <string name="scrolling">Rulning</string>
+    <string name="sd_card">SD-kort</string>
+    <string name="sd_card_usb_same">Stierne til SD-kortet og USB-enheden kan ikke være ens</string>
+    <string name="search">Søg</string>
+    <string name="search_albums">Søg i album</string>
+    <string name="search_apps">Søg i apps</string>
+    <string name="search_artists">Søg i kunstnere</string>
+    <string name="search_calls">Søg i opkald</string>
+    <string name="search_contacts">Søg i kontakter</string>
+    <string name="search_conversations">Søg i samtaler</string>
+    <string name="search_events">Søg i begivenheder</string>
+    <string name="search_favorites">Søg i favoritter</string>
+    <string name="search_files">Søg i filer</string>
+    <string name="search_files_and_folders">Søg i filer og mapper</string>
+    <string name="search_folders">Søg i mapper</string>
+    <string name="search_groups">Søg i grupper</string>
+    <string name="search_history">Søgehistorik</string>
+    <string name="search_in_placeholder">Søg i %s</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Søg"</string>
+    <string name="search_playlists">Søg i playlister</string>
+    <string name="search_recordings">Søg i optagelser</string>
+    <string name="search_text">Søgetekst</string>
+    <string name="search_tracks">Søg i numre</string>
+    <string name="searchview_clear_text_content_description">Ryd tekst</string>
+    <string name="searchview_navigation_content_description">Tilbage</string>
+    <string name="seconds_letter">%ds</string>
+    <string name="seconds_raw">sekunder</string>
+    <string name="security">Sikkerhed</string>
+    <string name="select_a_different_color">Vælg en anden farve</string>
+    <string name="select_all">Vælg alle</string>
+    <string name="select_destination">Vælg destination</string>
+    <string name="select_file">Vælg en fil</string>
+    <string name="select_folder">Vælg en mappe</string>
+    <string name="select_font_file">Vælg skrifttypefil…</string>
+    <string name="select_photo">Vælg billede</string>
+    <string name="select_storage">Vælg lager</string>
+    <string name="select_text">Vælg tekst</string>
+    <string msgid="6043586758067023" name="selected">"Valgt"</string>
+    <string name="send_email">Send e-mail</string>
+    <string name="send_sms">Send SMS</string>
+    <string name="september">September</string>
+    <string name="september_short">Sep</string>
+    <string name="set_as">Anvend som</string>
+    <string name="set_as_default">Gør til standard</string>
+    <string name="settings">Indstillinger</string>
+    <string name="settings_exported_successfully">Indstillinger eksporteret</string>
+    <string name="settings_imported_successfully">Indstillinger importeret</string>
+    <string name="seven">Syv</string>
+    <string name="share">Del</string>
+    <string name="share_text">Hej, se %1$s på %2$s</string>
+    <string name="share_via">Del via</string>
+    <string name="shared">Gemt</string>
+    <string name="shortcut">Genvej</string>
+    <string name="show_album_cover">Vis albumcover på hovedskærmen</string>
+    <string name="show_call_confirmation_dialog">Vis en opkaldsbekræftelsesdialog før du starter et opkald</string>
+    <string name="show_filename">Vis filnavn som sangtitel</string>
+    <string name="show_hidden_items">Vis skjulte elementer</string>
+    <string name="show_info_bubble">Vis en info-boble når jeg scroller med rullepanelet</string>
+    <string name="show_line_numbers">Vis linjenumre</string>
+    <string name="show_search">Vis en søgelinje</string>
+    <string name="show_the_recycle_bin">Vis papirkurven</string>
+    <string name="shuffle_disabled">Bland deaktiveret</string>
+    <string name="shuffle_enabled">Bland aktiveret</string>
+    <string name="side_sheet_accessibility_pane_title">Felt i siden</string>
+    <string name="sideloaded_app"><![CDATA[
+            Det ser ud til at din app-version er beskadiget. <a href="%s">Download den originale version her</a>.
+        ]]></string>
+    <string name="simple_renaming">Simpel omdøbning</string>
+    <string name="six">Seks</string>
+    <string name="size">Størrelse</string>
+    <string name="skip">Spring over</string>
+    <string name="skip_delete_confirmation">Spørg ikke om bekræftelse før sletning</string>
+    <string name="skip_the_recycle_bin">Spring papirkurven over, slet filer direkte</string>
+    <string name="sleep_timer">Timer til slumretilstand</string>
+    <string name="small">Lille</string>
+    <string name="sms_messenger_short">Beskeder</string>
+    <string name="sms_mms_title">SMS MMS (håndtering af SMS og MMS)</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Underretning"</string>
+    <string name="snooze">Udsæt</string>
+    <string name="snooze_time">Udsættelsestid</string>
+    <string name="social">Social</string>
+    <string name="solarized">Solariseret</string>
+    <string name="song_title">Sangtitel</string>
+    <string name="sort_by">Sorter efter</string>
+    <string name="sort_numeric_parts">Sorter nummerisk indhold efter værdi</string>
+    <string name="sort_randomly">Tilfældig rækkefølge</string>
+    <string name="source">Kilde</string>
+    <string name="source_and_destination_same">Kilde og destination kan ikke være ens</string>
+    <string name="source_file_doesnt_exist">Kildefilen %s findes ikke</string>
+    <string name="start_free_trial">Start en gratis prøveperiode</string>
+    <string name="start_name_with_surname">Start navn med efternavn</string>
+    <string name="start_week_on">Start ugen på</string>
+    <string name="startup">Opstart</string>
+    <string msgid="4139871816613051306" name="state_empty">"Tom"</string>
+    <string msgid="5834637030682409883" name="state_off">"Fra"</string>
+    <string msgid="1490883874751719580" name="state_on">"Til"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="stetho_title">Stetho (debugger databaser)</string>
+    <string name="stop_playback_after_current_song">Stop afspilning efter nuværende sang</string>
+    <string name="stop_showing_excluded">Stop visning af ekskluderede</string>
+    <string name="stop_showing_hidden">Stop visning af skjulte medier</string>
+    <string name="storage">Lagerplads</string>
+    <string name="string_to_add">Tekst at tilføje</string>
+    <string name="subsampling_title">Subsampling Scale Image View (zoombar billedvisning)</string>
+    <string name="sunday">Søndag</string>
+    <string name="sunday_first">Søndag første ugedag</string>
+    <string name="sunday_letter">S</string>
+    <string name="sunday_short">Søn</string>
+    <string name="support">Support</string>
+    <string name="surname">Efternavn</string>
+    <string name="swap_prev_next">Ombyt forrige/næste hovedtelefonknapper</string>
+    <string msgid="2561197295334830845" name="switch_role">"Kontakt"</string>
+    <string name="system_default">Systemets standard</string>
+    <string name="system_folder_copy_restriction">Systemet tillader ikke kopiering til denne mappe; vælg en anden</string>
+    <string name="system_folder_restriction">Systemet tillader ikke denne handling i mappen; vælg en anden</string>
+    <string name="system_service_disabled">Systemtjenesten til valg af filer og mapper er ikke tilgængelig</string>
+    <string name="system_sounds">Systemlyde</string>
+    <string msgid="1672349317127674378" name="tab">"Fane"</string>
+    <string name="take_photo">Tag foto</string>
+    <string msgid="5946805113151406391" name="template_percent">"<ns2:g id="PERCENTAGE">%1$d</ns2:g> procent."</string>
+    <string name="temporarily_show_excluded">Vis midlertidigt ekskluderede</string>
+    <string name="temporarily_show_hidden">Vis midlertidigt skjulte</string>
+    <string name="text">Tekst</string>
+    <string name="text_color">Tekstfarve</string>
+    <string name="thank_you">Tak skal du have</string>
+    <string name="thank_you_short">Tak skal du have</string>
+    <string name="theme">Appens udseende</string>
+    <string name="theme_and_colors">Tema &amp; farver</string>
+    <string name="third_party_licences">3.-parts licenser</string>
+    <string name="three">Tre</string>
+    <string name="thumbnails">Miniaturebilleder</string>
+    <string name="thursday">Torsdag</string>
+    <string name="thursday_letter">T</string>
+    <string name="thursday_short">Tor</string>
+    <string name="time_remaining">Resterende tid:\n%s</string>
+    <string name="title">Titel</string>
+    <string name="title_is_not_available">Hvis titel ikke er tilgængelig</string>
+    <string name="today">I dag</string>
+    <string name="toggle_filename">Skift filnavnets synlighed</string>
+    <string name="tomorrow">I morgen</string>
+    <string name="too_many_incorrect_attempts">For mange forkerte oplåsningsforsøg.\nPrøv igen om %d sekunder.</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"værktøjstip"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"se værktøjstip"</string>
+    <string name="track_count">Antal spor</string>
+    <string name="track_number">Spornummer</string>
+    <string name="track_on_disk">%1$d.%2$s</string>
+    <string name="track_queue">Afspilningskø</string>
+    <string name="tracks">Spor</string>
+    <string name="translation">Oversættelse</string>
+    <string name="translation_arabic">Arabisk</string>
+    <string name="translation_azerbaijani">Aserbajdsjansk</string>
+    <string name="translation_basque">Baskisk</string>
+    <string name="translation_belarusian">Hviderussisk</string>
+    <string name="translation_bengali">Bengalsk</string>
+    <string name="translation_breton">Bretonsk</string>
+    <string name="translation_bulgarian">Bulgarsk</string>
+    <string name="translation_catalan">Catalansk</string>
+    <string name="translation_central_kurdish">Centralkurdisk</string>
+    <string name="translation_chinese_cn">Kinesisk (forenklet)</string>
+    <string name="translation_chinese_hk">Kinesisk (Hong Kong)</string>
+    <string name="translation_chinese_tw">Kinesisk (Traditionelt)</string>
+    <string name="translation_chuvash">Chuvash</string>
+    <string name="translation_croatian">Croatisk</string>
+    <string name="translation_czech">Tjekkisk</string>
+    <string name="translation_danish">Dansk</string>
+    <string name="translation_dutch">Hollandsk</string>
+    <string name="translation_english">Engelsk</string>
+    <string name="translation_esperanto">Esperanto</string>
+    <string name="translation_finnish">Finsk</string>
+    <string name="translation_french">Fransk</string>
+    <string name="translation_galician">Galicisk</string>
+    <string name="translation_german">Tysk</string>
+    <string name="translation_greek">Græsk</string>
+    <string name="translation_gujarati">Gujarati</string>
+    <string name="translation_hebrew">Hebraisk</string>
+    <string name="translation_hindi">Hindi</string>
+    <string name="translation_hungarian">Ungarsk</string>
+    <string name="translation_indonesian">Indonesisk</string>
+    <string name="translation_italian">Italiensk</string>
+    <string name="translation_japanese">Japansk</string>
+    <string name="translation_kabyle">Kabyle</string>
+    <string name="translation_korean">Koreansk</string>
+    <string name="translation_latvian">Lettisk</string>
+    <string name="translation_lithuanian">Litauisk</string>
+    <string name="translation_nepali">Nepalesisk</string>
+    <string name="translation_norwegian">Norsk</string>
+    <string name="translation_persian">Persisk</string>
+    <string name="translation_polish">Polsk</string>
+    <string name="translation_portuguese">Portugisisk</string>
+    <string name="translation_romanian">Rumænsk</string>
+    <string name="translation_russian">Russisk</string>
+    <string name="translation_serbian">Serbisk</string>
+    <string name="translation_slovak">Slovakisk</string>
+    <string name="translation_slovenian">Slovensk</string>
+    <string name="translation_spanish">Spansk</string>
+    <string name="translation_swedish">Svensk</string>
+    <string name="translation_tamil">Tamilsk</string>
+    <string name="translation_turkish">Tyrkisk</string>
+    <string name="translation_ukrainian">Ukrainsk</string>
+    <string name="translation_vietnamese">Vietnamesisk</string>
+    <string name="translation_welsh">Walisisk</string>
+    <string name="transparent">Gennemsigtig</string>
+    <string name="transparent_color">Gennemsigtig farve</string>
+    <string name="trial_expired">Prøveperioden er udløbet</string>
+    <string name="trial_expires_soon">Din prøveperiode udløber snart.</string>
+    <string name="tuesday">Tirsdag</string>
+    <string name="tuesday_letter">T</string>
+    <string name="tuesday_short">Tir</string>
+    <string name="two">To</string>
+    <string name="type_2_characters">Start søgningen ved at skrive mindst to tegn.</string>
+    <string name="unblock">Fjern blokering</string>
+    <string name="unblock_contact">Fjern blokering af kontakt</string>
+    <string name="unblock_contact_fail">Blokering af kontakt kunne ikke ophæves</string>
+    <string name="unblock_contact_success">Blokering af kontakt ophævet</string>
+    <string name="undo">Fortryd</string>
+    <string name="undo_changes">Fortryd ændringer</string>
+    <string name="undo_changes_confirmation">Er du sikker på at du vil fortryde ændringerne?</string>
+    <string name="uneven_grid">Ujævnt gitter</string>
+    <string name="unhide">Vis</string>
+    <string name="unhide_folder">Vis mappe</string>
+    <string name="unknown">Ukendt</string>
+    <string name="unknown_error_occurred">Der opstod en ukendt fejl</string>
+    <string name="unlock_folder">Lås mappe op</string>
+    <string name="unlock_for_one_final_day">Lås appen op for én sidste dag</string>
+    <string name="unpin_item">Frigør emne</string>
+    <string name="update_thank_you">Opdater venligst Fossify Thank You til den nyeste version</string>
+    <string name="updating">Opdaterer…</string>
+    <string name="upgrade">Opgrader</string>
+    <string name="upgrade_calendar">Du må overføre lokalt gemte begivenheder ved at eksportere til en ics-fil og derpå importere den. Du finder eksport- og importknapper i hovedmenuen.</string>
+    <string name="usb">USB</string>
+    <string name="usb_detected">Du ser ud til at have en USB-enhed tilsluttet. For at sikre at dens filer ses ordentligt, skal du tildele flere rettigheder.</string>
+    <string name="use_24_hour_time_format">Brug 24-timersformat</string>
+    <string msgid="6524145989441579428" name="use_biometric_label">"Brug biometri"</string>
+    <string msgid="5385448280139639016" name="use_biometric_or_screen_lock_label">"Brug biometri eller skærmlås"</string>
+    <string name="use_custom_sorting">Brug brugerdefineret rækkefølge</string>
+    <string name="use_default">Anvend standard</string>
+    <string name="use_english_language">Brug engelsk</string>
+    <string msgid="6533512708069459542" name="use_face_label">"Brug ansigt"</string>
+    <string msgid="2116180187159450292" name="use_face_or_screen_lock_label">"Brug ansigts- eller skærmlås"</string>
+    <string msgid="6961788485681412417" name="use_fingerprint_label">"Brug fingeraftryk"</string>
+    <string msgid="7577690399303139443" name="use_fingerprint_or_screen_lock_label">"Brug fingeraftryk eller skærmlås"</string>
+    <string name="use_for_this_album">Brug kun til dette album</string>
+    <string name="use_for_this_folder">Anvend kun på denne mappe</string>
+    <string name="use_for_this_playlist">Brug kun til denne playliste</string>
+    <string name="use_same_snooze">Brug altid samme udsættelsestid</string>
+    <string msgid="5459869335976243512" name="use_screen_lock_label">"Brug skærmlås"</string>
+    <string name="value">Værdi</string>
+    <string name="value_cannot_be_empty">Værdien kan ikke være tom</string>
+    <string name="value_copied_to_clipboard">Værdi kopieret til udklipsholder</string>
+    <string name="value_copied_to_clipboard_show">Værdi kopieret til udklipsholder:\n%s</string>
+    <string name="version_placeholder">Version %s</string>
+    <string name="vibrate_on_button_press">Vibrer ved tryk på knap</string>
+    <string name="view_contact">Vis kontaktdetaljer</string>
+    <string name="view_contact_details">Vis kontaktoplysninger</string>
+    <string name="visibility">Synlighed</string>
+    <string name="voice_recorder_short">Lydoptager</string>
+    <string name="volume">Lydstyrke</string>
+    <string name="wallpapers">Tapeter</string>
+    <string name="website">Hjemmeside</string>
+    <string name="website_label">For at se kildekoden besøg</string>
+    <string name="wednesday">Onsdag</string>
+    <string name="wednesday_letter">O</string>
+    <string name="wednesday_short">Ons</string>
+    <string name="week_number_short">u.</string>
+    <string name="welcome_to_app_name">Velkommen til %s!</string>
+    <string name="whats_new">Hvad er nyt</string>
+    <string name="whats_new_disclaimer">* Kun større opdateringer er nævnt her, der er altid flere mindre forbedringer også</string>
+    <string name="white">Hvid</string>
+    <string name="widgets">Widgets</string>
+    <string name="work">Arbejde</string>
+    <string name="work_fax">Arbejdsfax</string>
+    <string name="wrong_folder_selected">Forkert mappe valgt. Vælg stien \'%s\'</string>
+    <string name="wrong_pattern">Forkert mønster</string>
+    <string name="wrong_pin">Forkert PIN</string>
+    <string name="wrong_root_selected">Forkert mappe valgt, vælg rodmappen på SD-kortet</string>
+    <string name="wrong_root_selected_usb">Den forkerte mappe er valgt, vælg rodmappen på din USB-enhed</string>
+    <string name="year">År</string>
+    <string name="yes">Ja</string>
+    <string name="yesterday">I går</string>
+    <string name="your_sounds">Dine lyde</string>
+    <string name="zero">Nul</string>
+    <string name="zip4j_title">Zip4j (ZIP-komprimering og dekomprimering)</string>
+</resources>

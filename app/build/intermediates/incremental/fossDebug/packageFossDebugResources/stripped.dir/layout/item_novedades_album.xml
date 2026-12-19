@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/novedades_album_holder"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/activity_margin"
+    android:paddingTop="@dimen/small_margin"
+    android:paddingEnd="@dimen/activity_margin"
+    android:paddingBottom="@dimen/small_margin">
+
+    <ImageView
+        android:id="@+id/novedades_album_image"
+        android:layout_width="@dimen/novedades_cover_size"
+        android:layout_height="@dimen/novedades_cover_size"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/novedades_album_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/activity_margin"
+        android:layout_marginEnd="@dimen/small_margin"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="@dimen/bigger_text_size"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@+id/novedades_album_cuando"
+        app:layout_constraintStart_toEndOf="@+id/novedades_album_image"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Mesías" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/novedades_album_artist"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/activity_margin"
+        android:layout_marginEnd="@dimen/small_margin"
+        android:alpha="0.7"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="@dimen/normal_text_size"
+        app:layout_constraintEnd_toStartOf="@+id/novedades_album_cuando"
+        app:layout_constraintStart_toEndOf="@+id/novedades_album_image"
+        app:layout_constraintTop_toBottomOf="@+id/novedades_album_title"
+        tools:text="Averly Morillo" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/novedades_album_canciones"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/activity_margin"
+        android:layout_marginEnd="@dimen/small_margin"
+        android:alpha="0.6"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="@dimen/normal_text_size"
+        app:layout_constraintEnd_toStartOf="@+id/novedades_album_cuando"
+        app:layout_constraintStart_toEndOf="@+id/novedades_album_image"
+        app:layout_constraintTop_toBottomOf="@+id/novedades_album_artist"
+        tools:text="12 canciones" />
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/novedades_album_cuando"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:alpha="0.6"
+        android:textSize="@dimen/normal_text_size"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="hace 2 h" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

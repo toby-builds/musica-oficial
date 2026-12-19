@@ -1,0 +1,4 @@
+V2 Signer: certificate DN: CN=Musica Toby, O=Toby Maiz, C=US
+V2 Signer: certificate SHA-256 digest: 8f8e2b8bee6987046ca69860226e31ee6ec75f0217fe41a35698cecb12e3a5ba
+V2 Signer: certificate SHA-1 digest: 96ec6d5890fc67120e97939eb31da133a413d6c3
+V2 Signer: certificate MD5 digest: b41f6880388a0dbd8ab2217c56402545

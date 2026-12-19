@@ -1,0 +1,1294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools" xmlns:ns2="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="albums_plural">
+        <item quantity="one">%d Album</item>
+        <item quantity="few">%d Albume</item>
+        <item quantity="other">%d Albume</item>
+    </plurals>
+    <plurals name="by_days">
+        <item quantity="one">%d zi</item>
+        <item quantity="few">%d zile</item>
+        <item quantity="other">%d zile</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+        <item quantity="other">%d ore</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d minute</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="one">%d lună</item>
+        <item quantity="few">%d luni</item>
+        <item quantity="other">%d luni</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="one">%d secundă</item>
+        <item quantity="few">%d secunde</item>
+        <item quantity="other">%d secunde</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="one">%d săptămână</item>
+        <item quantity="few">%d săptămâni</item>
+        <item quantity="other">%d săptămâni</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="one">%d an</item>
+        <item quantity="few">%d ani</item>
+        <item quantity="other">%d ani</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="one">%d coloană</item>
+        <item quantity="few">%d coloane</item>
+        <item quantity="other">%d de coloane</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d zi</item>
+        <item quantity="few">%d zile</item>
+        <item quantity="other">%d zile</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="one">%d zi înainte</item>
+        <item quantity="few">%d zile înainte</item>
+        <item quantity="other">%d zile înainte</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="one">%d contact</item>
+        <item quantity="few">%d contacte</item>
+        <item quantity="other">%d contacte</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="one">%d articol</item>
+        <item quantity="few">%d articole</item>
+        <item quantity="other">%d articole</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="one">AVERTISMENT: Ștergeți dosarul %d</item>
+        <item quantity="few">AVERTISMENT: Ștergeți %d dosare</item>
+        <item quantity="other">AVERTISMENT: Ștergeți %d dosare</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="one">Ştergere %d articol</item>
+        <item quantity="few">Ştergere %d articole</item>
+        <item quantity="other">Ştergere %d articole</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+        <item quantity="other">%d ore</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="one">%d oră înainte</item>
+        <item quantity="few">%d ore înainte</item>
+        <item quantity="other">%d ore înainte</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="one">%d zi</item>
+        <item quantity="few">%d zile</item>
+        <item quantity="other">%d zile</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="one">%d oră</item>
+        <item quantity="few">%d ore</item>
+        <item quantity="other">%d ore</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d minute</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="one">%d lună</item>
+        <item quantity="few">%d luni</item>
+        <item quantity="other">%d luni</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="one">%d secundă</item>
+        <item quantity="few">%d secunde</item>
+        <item quantity="other">%d secunde</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="one">%d săptămână</item>
+        <item quantity="few">%d săptămâni</item>
+        <item quantity="other">%d săptămâni</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="one">%d an</item>
+        <item quantity="few">%d ani</item>
+        <item quantity="other">%d ani</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%d articol</item>
+        <item quantity="few">%d articole</item>
+        <item quantity="other">%d articole</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minut</item>
+        <item quantity="few">%d minute</item>
+        <item quantity="other">%d minute</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="one">%d minut înainte</item>
+        <item quantity="few">%d minute înainte</item>
+        <item quantity="other">%d minute înainte</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="one">%d lună</item>
+        <item quantity="few">%d luni</item>
+        <item quantity="other">%d luni</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="one">%d lună înainte</item>
+        <item quantity="few">%d luni înainte</item>
+        <item quantity="other">%d luni înainte</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="one">Mutarea elementului %d în coşul de recilare</item>
+        <item quantity="few">Mutarea elementelor %d în coşul de recilare</item>
+        <item quantity="other">Mutarea elementelor %d în coşul de recilare</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d notificare nouă</item>
+    <item quantity="few">%d notificări noi</item>
+    <item quantity="other">%d de notificări noi</item>
+  </plurals>
+    <plurals name="row_counts">
+        <item quantity="one">%d rând</item>
+        <item quantity="few">%d rânduri</item>
+        <item quantity="other">%d de rânduri</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="one">%d secundă</item>
+        <item quantity="few">%d secunde</item>
+        <item quantity="other">%d secunde</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="one">%d secundă înainte</item>
+        <item quantity="few">%d secunde înainte</item>
+        <item quantity="other">%d secunde înainte</item>
+    </plurals>
+    <plurals name="tracks_plural">
+        <item quantity="one">%d Piesă</item>
+        <item quantity="few">%d Piese</item>
+        <item quantity="other">%d Piese</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="one">%d săptămână</item>
+        <item quantity="few">%d săptămâni</item>
+        <item quantity="other">%d săptămâni</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="one">%d săptămână înainte</item>
+        <item quantity="few">%d săptămâni înainte</item>
+        <item quantity="other">%d săptămâni înainte</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="one">%d an</item>
+        <item quantity="few">%d ani</item>
+        <item quantity="other">%d ani</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="one">%d an înainte</item>
+        <item quantity="few">%d ani înainte</item>
+        <item quantity="other">%d ani înainte</item>
+    </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Navighează la ecranul de pornire"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Navighează în sus"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Mai multe opțiuni"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Gata"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Afișează tot"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Alege o aplicație"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"DEZACTIVAT"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"ACTIVAT"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"delete"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"enter"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Function+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Shift+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"space"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Meniu+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Caută…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Șterge interogarea"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Termen de căutare"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Caută"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Trimite interogarea"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Căutare vocală"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Trimite la"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Trimite folosind <ns2:g id="APPLICATION_NAME">%s</ns2:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Restrânge"</string>
+    <string name="about">Despre</string>
+    <string name="about_footer">Realizat cu ❤️ în Slovacia</string>
+    <string name="accent_color_black_and_white">Accentul de culoare pentru tema Negru şi Alb</string>
+    <string name="accent_color_white">Accentul de culoare al temei albe</string>
+    <string name="access_storage_prompt">Vă rugăm să acordați aplicației noastre acces la toate fișierele dvs., deoarece s-ar putea să nu funcționeze bine fără acest lucru.</string>
+    <string name="add_a_blocked_number">Adăugaţi un număr blocat</string>
+    <string name="add_blocked_number_helper_text">Introduceți un număr sau un model (de exemplu, *12345*, +1*8888) pentru a bloca toate apelurile și mesajele de la numere care corespund modelului.</string>
+    <string name="add_contact">Adaugă contact</string>
+    <string name="add_favorites">Adaugă favorite</string>
+    <string name="add_file_to_playlist">Adăugați fișierul la lista de redare</string>
+    <string name="add_fingerprint">Adaugă amprentă digitală</string>
+    <string name="add_folder_to_playlist">Adăugați dosarul la lista de redare</string>
+    <string name="add_new_sound">Adaugă un sunet nou</string>
+    <string name="add_number_to_contact">Adăugați numărul la contact</string>
+    <string name="add_password">Adăugare parolă</string>
+    <string name="add_to_existing_contact">Adăugaţi la un contact existent</string>
+    <string name="add_to_favorites">Adaugă la favorite</string>
+    <string name="add_to_playlist">Adăugați la lista de redare</string>
+    <string name="add_to_queue">Adăugați la coadă</string>
+    <string name="additional_info">Informații suplimentare</string>
+    <string name="alarm">Alarmă</string>
+    <string name="alarm_goes_off_in">Timpul rămas până la declanșarea alarmei:\n%s</string>
+    <string name="alarm_warning">Vă rugăm să vă asigurați că alarma funcționează corespunzător înainte de a vă baza pe ea. S-ar putea să se comporte necorespunzător din cauza restricțiilor de sistem legate de economisirea bateriei.</string>
+    <string name="album">Album</string>
+    <string name="album_count">Număr de albume</string>
+    <string name="albums">Albume</string>
+    <string name="all_songs">Toate cântecele</string>
+    <string name="all_songs_cannot_be_deleted">Lista de redare \"Toate melodiile\" nu poate fi ștearsă</string>
+    <string name="all_tracks">Toate piesele</string>
+    <string name="allow_notifications_reminders">Trebuie să permiți aplicației să afișeze notificări, altfel nu va putea afișa memento-uri.</string>
+    <string name="altitude">Altitudine</string>
+    <string name="always">Întotdeauna</string>
+    <string name="an_error_occurred">S-a produs o eroare: %s</string>
+    <string name="anniversary">Aniversare</string>
+    <string name="apng_title">APNG Android (suport WebP animat)</string>
+    <string name="app_corrupt">Aplicație coruptă</string>
+    <string name="app_icon_color">Culoarea pictogramei aplicației</string>
+    <string name="app_launcher_name">Toby Music</string>
+    <string name="app_launcher_short">Lansator aplicaţii</string>
+    <string name="app_on_sd_card">Se pare că aplicația este instalată pe un card SD, ceea ce face ca widgeturile aplicației să nu fie disponibile. Nu le veți vedea nici măcar în lista de widgeturi disponibile. Este o limitare a sistemului, așa că, dacă doriți să folosiți widgeturile, trebuie să mutați aplicația înapoi în memoria internă.</string>
+    <string name="app_version">Versiunea aplicației: %s</string>
+    <string name="append">Adăugaţi cu \'_1\'</string>
+    <string name="append_filenames">Adaugă după finalul numelor fişierelor</string>
+    <string name="apply_to_all">Se aplică tuturor</string>
+    <string name="april">Aprilie</string>
+    <string name="are_you_sure_delete">Sunteți sigur că doriți să ștergeți acest element?</string>
+    <string name="are_you_sure_recycle_bin">Sunteți sigur că doriți să mutați acest element în coșul de reciclare?</string>
+    <string name="artist">Artist</string>
+    <string name="artist_name">Numele artistului</string>
+    <string name="artists">Artiști</string>
+    <string name="ascending">Ascendent</string>
+    <string name="at_start">La început</string>
+    <string name="audio">Audio</string>
+    <string name="audio_record_view_title">Audio Record View (vizualizare audio)</string>
+    <string name="authenticate">Autentificare</string>
+    <string name="authentication_blocked">Autentificare blocată, vă rugăm să încercați din nou într-un moment</string>
+    <string name="authentication_failed">Autentificare eșuată</string>
+    <string name="auto_light_dark_theme">Schimbare automată a modului luminos / întunecat</string>
+    <string name="auto_theme">Automatic</string>
+    <string msgid="389117264260014992" name="autofill">"Completare automată"</string>
+    <string name="autofittextview_title">AutoFitTextView (redimensionarea textului)</string>
+    <string name="back">Înapoi</string>
+    <string name="background_color">Culoare de fundal</string>
+    <string name="before_asking_question">Înainte de a pune o întrebare, vă rugăm să citiți mai întâi</string>
+    <string name="before_asking_question_read_faq">Înainte de a pune o întrebare, vă rugăm să verificați setările aplicației și să citiți mai întâi Întrebările frecvente. Este posibil ca soluția să se afle acolo.</string>
+    <string msgid="2102429900219199821" name="biometric_or_screen_lock_prompt_message">"Folosește sistemele biometrice sau blocarea ecranului pentru a continua"</string>
+    <string msgid="1160635338192065472" name="biometric_prompt_message">"Folosește sistemele biometrice pentru a continua"</string>
+    <string name="biometrics">Biometrice</string>
+    <string name="birthday">Ziua de naștere</string>
+    <string name="black_white">Negru &amp; Alb</string>
+    <string name="block_confirmation">Eşti sigur că vrei să îl/o blochezi pe \"%s\"?</string>
+    <string name="block_contact">Blochează contactul</string>
+    <string name="block_contact_fail">Contactul nu a putut fi blocat</string>
+    <string name="block_contact_success">Contactul a fost blocat</string>
+    <string name="block_hidden_calls">Blochează apelurile de la numerele ascunse</string>
+    <string name="block_hidden_messages">Blochează mesajele de la numerele ascunse</string>
+    <string name="block_number">Blochează numărul</string>
+    <string name="block_numbers">Blochează numerele</string>
+    <string name="block_unknown_calls">Blocați apelurile de la contacte care nu sunt stocate</string>
+    <string name="block_unknown_messages">Blocați mesajele de la contactele care nu sunt stocate</string>
+    <string name="blocked_numbers">Numere blocate</string>
+    <string name="bottom_navigation_bar_color">Culoarea barei de navigare de jos</string>
+    <string name="bottomsheet_action_collapse">Restrângeți</string>
+    <string name="bottomsheet_action_collapse_description">Restrângeți foaia din partea de jos</string>
+    <string name="bottomsheet_action_expand">Extindeți</string>
+    <string name="bottomsheet_action_expand_description">Extindeți foaia din partea de jos</string>
+    <string name="bottomsheet_action_expand_halfway">Extinde pe ecran complet</string>
+    <string name="bottomsheet_action_half_expand_description">Extindeți pe jumătate foaia din partea de jos</string>
+    <string name="bottomsheet_drag_handle_content_description">Ghidaj de tragere</string>
+    <string name="bottomsheet_state_collapsed">Restrânsă</string>
+    <string name="bottomsheet_state_expanded">Extinsă</string>
+    <string name="bottomsheet_state_half_expanded">Extinsă pe jumătate</string>
+    <string name="call">Sunați</string>
+    <string name="call_contact">Apelați contactul</string>
+    <string name="call_from_sim_1">Apelaţi folosind SIM 1</string>
+    <string name="call_from_sim_2">Apelaţi folosind SIM 2</string>
+    <string name="call_history_tab">Istoriclul apelurilor</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Răspunde"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Video"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Respinge"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Închide"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Apel primit"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Apel în desfășurare"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Se filtrează un apel primit"</string>
+    <string name="call_person">Sună pe %s</string>
+    <string name="camera">Cameră</string>
+    <string name="camera_short">Cameră</string>
+    <string name="cancel">Anulează</string>
+    <string name="cannot_hide_files">Începând cu Android 11 nu mai poți ascunde fișiere și dosare astfel</string>
+    <string name="cannot_rename_folder">Nu se poate redenumi acest dosar</string>
+    <string name="change_color">Schimbă culoarea</string>
+    <string name="change_cover_image">Schimbă imaginea de copertă</string>
+    <string name="change_date_and_time_format">Modifică formatul de dată și oră</string>
+    <string name="change_filter">Schimbaţi filtrul</string>
+    <string name="change_order">Ordin de modificare</string>
+    <string name="change_view_type">Schimbaţi tipul de vizualizare</string>
+    <string name="changing_color_description">Schimbarea unei culori va face ca aceasta să devină o tema personalizată</string>
+    <string name="character_counter_content_description">Caractere introduse: %1$d din %2$d</string>
+    <string name="character_counter_overflowed_content_description">Limita de caractere a depășit %1$d din %2$d</string>
+    <string name="choose_contact">Alegeți contactul</string>
+    <string name="choose_file">Alegeți fișierul</string>
+    <string name="choose_photo">Alegeți o fotografie</string>
+    <string name="choose_video">Alegeți videoclipul</string>
+    <string name="clear_cache">Ștergeți memoria cache</string>
+    <string name="clear_text_end_icon_content_description">Ștergeți textul</string>
+    <string name="click_select_destination">Faceţi clic aici pentru a selecta destinaţia</string>
+    <string name="clock_short">Ceas</string>
+    <string name="close">Închide</string>
+    <string msgid="406453423630273620" name="close_drawer">"Închide meniul de navigare"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Închide foaia"</string>
+    <string name="color_customization">Personalizarea culorilor</string>
+    <string name="column_count">Număr de coloane</string>
+    <string name="confirm_calling_person">Confirmare apelare %s</string>
+    <string name="confirm_create_doc_for_new_folder_text">Vă rugăm să apăsați \' &lt;b>Salvare&lt;/b>\' în partea de jos a ecranului următor pentru a crea noul dosar.</string>
+    <string msgid="5912733858573823945" name="confirm_device_credential_password">"Folosește parola"</string>
+    <string name="confirm_folder_access_title">Confirmați accesul la dosar</string>
+    <string name="confirm_selection">Confirmă selectarea</string>
+    <string name="confirm_storage_access_android_text">Vă rugăm să permiteți aplicației să acceseze spațiul de stocare selectat în ecranul următor, apăsând \'Utilizați acest dosar\' în partea de jos.</string>
+    <string name="confirm_storage_access_android_text_specific">Vă rugăm să permiteţi accesul la \'&lt;b>%s&lt;/b>\' pe următorul ecran prin apăsarea butonului \'&lt;b>Folosiţi acest dosar&lt;/b>\' aflat în partea de jos a ecranului.</string>
+    <string name="confirm_storage_access_text">Vă rugăm să alegeţi dosarul rădăcină a cardului SD în ecranul următor, pentru a acorda acces la scriere</string>
+    <string name="confirm_storage_access_text_sd">Dacă nu vedeţi cardul SD, încercaţi următoarele</string>
+    <string name="confirm_storage_access_title">Confirmaţi accesul la memoria externă</string>
+    <string name="confirm_usb_storage_access_text">Vă rugăm să alegeți dosarul rădăcină al dispozitivului USB în ecranul următor, pentru a acorda acces</string>
+    <string name="contact_details">Detaliile de contact</string>
+    <string name="contacts_short">Contacte</string>
+    <string name="contacts_tab">Contacte</string>
+    <string name="contributors">Contribuitori</string>
+    <string name="copy">Copiază</string>
+    <string name="copy_failed">Nu s-au putut copia fișierele</string>
+    <string name="copy_move">Copiază / Mută</string>
+    <string name="copy_move_failed">S-a produs o eroare</string>
+    <string name="copy_number_to_clipboard">Copiază numărul în clipboard</string>
+    <string name="copy_to">Copiază la</string>
+    <string name="copy_to_clipboard">Copiază în clipboard</string>
+    <string name="copying">Copiere…</string>
+    <string name="copying_success">Fişiere copiate cu succes</string>
+    <string name="copying_success_one">Fişier copiat cu succes</string>
+    <string name="copying_success_partial">Unele fișiere nu au putut fi copiate</string>
+    <string name="could_not_create_file">Nu s-a putut crea fişierul %s</string>
+    <string name="could_not_create_folder">Nu s-a putut crea dosarul %s</string>
+    <string name="create_new">Crează nou</string>
+    <string name="create_new_contact">Creați un nou contact</string>
+    <string name="create_new_folder">Crează un dosar nou</string>
+    <string name="create_new_playlist">Creați o nouă listă de redare</string>
+    <string name="create_playlist_from_folder">Creați o nouă listă de redare din dosar</string>
+    <string name="create_playlist_from_queue">Creați o listă de redare din coadă</string>
+    <string name="create_playlist_label">Puteți crea o nouă listă de redare selectând artiștii, albumele sau piesele dorite și folosind Meniu -> Adaugaţi la lista de redare.</string>
+    <string name="create_shortcut">Creați o scurtătură</string>
+    <string name="cropper_title">Android Image Cropper (Tăierea și rotirea imaginii)</string>
+    <string name="custom">Personalizată</string>
+    <string name="customize_colors">Personalizați culorile</string>
+    <string name="customize_notifications">Personalizați notificările</string>
+    <string name="customize_widget_colors">Personalizați culorile widgetului</string>
+    <string name="dark_red">Roşu închis</string>
+    <string name="dark_theme">Întunecată</string>
+    <string name="date_added">Data adăugării</string>
+    <string name="date_created">Data creării</string>
+    <string name="date_taken">Data realizării</string>
+    <string name="days_raw">zile</string>
+    <string name="december">Decembrie</string>
+    <string name="default_color">Implicit</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Intrare nevalidă"</string>
+    <string msgid="4776854077120974966" name="default_error_msg">"Eroare necunoscută"</string>
+    <string name="default_notification_channel_name">Se redă acum</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Fereastră pop-up"</string>
+    <string name="default_tab_to_open">Fila implicită cu care se deschide aplicația</string>
+    <string name="delete">Şterge</string>
+    <string name="delete_current_song">Ștergeți melodia curentă</string>
+    <string name="delete_the_files_too">Ștergeți și fișierele de asemenea</string>
+    <string name="deleting_folder">Şterge folderul \'%s\'</string>
+    <string name="deletion_confirmation">Ești sigur că vrei să ștergi %s?</string>
+    <string name="deletion_confirmation_short">Ștergeți %s?</string>
+    <string name="descending">Descendent</string>
+    <string name="destination">Destinaţie</string>
+    <string name="details">Detalii</string>
+    <string name="developer_description">Un grup de aplicații Android simple, open source, cu widget-uri personalizabile, fără reclame și permisiuni inutile.</string>
+    <string name="development">Dezvoltare</string>
+    <string name="device_os">Dispozitivul OS: %s</string>
+    <string name="dial_number">Formați numărul</string>
+    <string name="dialer_short">Telefon</string>
+    <string name="direct_children_count">Numărătoarea copiilor direcţi</string>
+    <string name="disable_shuffle">Dezactivați amestecarea melodiilor</string>
+    <string name="discard">Renunţă</string>
+    <string name="disclaimer">Declinarea responsabilității</string>
+    <string name="dismiss">Opriți</string>
+    <string name="do_not_ask_again">Nu întreba din nou în această sesiune</string>
+    <string name="do_not_show_again">Nu întreba din nou</string>
+    <string name="donate">Donează</string>
+    <string name="download">Descarcă</string>
+    <string name="draw_short">Desenează</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Meniu drop-down"</string>
+    <string name="duration">Durată</string>
+    <string name="during_day_at">În timpul zilei la %1$02d:%2$02d</string>
+    <string name="during_day_at_hh_mm">În timpul zilei la hh:mm</string>
+    <string name="edit">Editaţi</string>
+    <string name="edit_contact">Editați contactul</string>
+    <string name="edit_with">Editează cu</string>
+    <string name="eight">Opt</string>
+    <string name="email">E-mail</string>
+    <string name="email_label">Puteţi trimite părerile sau sugestiile dumneavoastră la</string>
+    <string name="empty_and_disable_recycle_bin">Goleşte și dezactivează coșul de reciclare</string>
+    <string name="empty_name">Introduceţi un nume</string>
+    <string name="empty_password">Vă rugăm să introduceți parola</string>
+    <string name="empty_password_new">Vă rugăm să introduceți o parolă</string>
+    <string name="empty_playlist">Lista de redare curentă este goală</string>
+    <string name="empty_recycle_bin">Goleşte coșul de reciclare</string>
+    <string name="empty_recycle_bin_confirmation">Sunteți sigur că doriți să goliți coșul de reciclare? Fișierele vor fi pierdute definitiv.</string>
+    <string name="enable_pull_to_refresh">Activați glisarea din partea de sus a ecranului pentru reîmprospătare</string>
+    <string name="enable_shuffle">Activați amestecarea melodiilor</string>
+    <string name="enter_password">Introduceți parola</string>
+    <string name="enter_pin">Introduceţi PIN-ul</string>
+    <string name="equalizer">Egalizator</string>
+    <string name="error">Eroare: %s</string>
+    <string name="error_a11y_label">Eroare: nevalidă</string>
+    <string name="error_icon_content_description">Eroare</string>
+    <string name="error_message_authentication_expired">Conectează-te pentru a folosi aplicația</string>
+    <string name="error_message_bad_value">Date de intrare incorecte</string>
+    <string name="error_message_concurrent_stream_limit">Se ascultă pe prea multe dispozitive</string>
+    <string name="error_message_content_already_playing">Conținutul se redă deja</string>
+    <string name="error_message_disconnected">Deconectat de la aplicația media</string>
+    <string name="error_message_end_of_playlist">Nu mai există elemente în coadă</string>
+    <string name="error_message_fallback">A apărut o problemă. Încearcă mai târziu.</string>
+    <string name="error_message_info_cancelled">Nu s-a putut finaliza. Încearcă din nou.</string>
+    <string name="error_message_invalid_state">Acțiunea nu poate fi realizată momentan</string>
+    <string name="error_message_io">Eroare la intrare / ieșire</string>
+    <string name="error_message_not_available_in_region">Conținutul nu poate fi descărcat aici</string>
+    <string name="error_message_not_supported">Aplicația nu poate realiza această acțiune</string>
+    <string name="error_message_parental_control_restricted">Conținutul este blocat</string>
+    <string name="error_message_permission_denied">Acces refuzat</string>
+    <string name="error_message_premium_account_required">Este necesar accesul premium</string>
+    <string name="error_message_setup_required">Este necesară configurarea</string>
+    <string name="error_message_skip_limit_reached">Nu mai pot fi omise melodii</string>
+    <string name="espresso_title">Espresso (ajutor de testare)</string>
+    <string name="event_bus_title">Event Bus (comunicare în cadrul aplicației)</string>
+    <string name="every_day">În fiecare zi</string>
+    <string name="exclude">Excludeți</string>
+    <string name="excluded">(exclus)</string>
+    <string name="excluded_folders">Dosare excluse</string>
+    <string name="exif">EXIF</string>
+    <string name="exif_removed">Valorile EXIF au fost eliminate cu succes</string>
+    <string name="exo_download_completed">Descărcarea a fost finalizată</string>
+    <string name="exo_download_description">Descarcă</string>
+    <string name="exo_download_downloading">Se descarcă</string>
+    <string name="exo_download_failed">Descărcarea nu a reușit</string>
+    <string name="exo_download_notification_channel_name">Descărcări</string>
+    <string name="exo_download_paused">Descărcările au fost întrerupte</string>
+    <string name="exo_download_paused_for_network">Descărcările așteaptă rețeaua</string>
+    <string name="exo_download_paused_for_wifi">Descărcările așteaptă rețeaua Wi-Fi</string>
+    <string name="exo_download_removing">Se elimină descărcările</string>
+    <string name="exoplayer_title">ExoPlayer (player video)</string>
+    <string name="export_blocked_numbers">Exportă numerele blocate</string>
+    <string name="export_playlist">Exportă lista de redare</string>
+    <string name="export_settings">Exportă setările</string>
+    <string name="exporting">Exportare…</string>
+    <string name="exporting_failed">Exportarea a eşuat</string>
+    <string name="exporting_some_entries_failed">Exportul unor intrări a eșuat</string>
+    <string name="exporting_successful">Exportare realizată cu succes</string>
+    <string name="exposed_dropdown_menu_content_description">Afișați meniul drop-down</string>
+    <string name="exposure_time">Timp de expunere</string>
+    <string name="extension">Extensie</string>
+    <string name="extension_cannot_be_empty">Extensia nu poate fi goală</string>
+    <string name="extra_large">Foarte Mare</string>
+    <string name="f_number">numărul F</string>
+    <string msgid="4562557128765735254" name="face_or_screen_lock_prompt_message">"Folosește-ți chipul sau blocarea ecranului pentru a continua"</string>
+    <string msgid="2282389249605674226" name="face_prompt_message">"Folosește-ți chipul pentru a continua"</string>
+    <string name="faq_10_text_commons">Încercați să ștergeți memoria cache a aplicației Google Play și să reporniți dispozitivul. Este vorba de o eroare Google Play, care nu are legătură cu aplicația în sine.</string>
+    <string name="faq_10_title_commons">Am achiziționat aplicația, dar nu o pot descărca pe un alt dispozitiv.</string>
+    <string name="faq_1_text">Puteți face clic pe textele de durată curentă sau maximă de lângă bara de căutare, care vor muta melodia fie înapoi, fie înainte.</string>
+    <string name="faq_1_text_commons">Cel mai probabil se datorează faptului că ați mutat aplicația pe un card SD. Este o limitare a sistemului Android care ascunde widget-urile aplicației. Singura soluție este să mutați aplicația înapoi în memoria internă prin intermediul setărilor dispozitivului.</string>
+    <string name="faq_1_title">Cum pot să avansez rapid melodiile\?</string>
+    <string name="faq_1_title_commons">Cum se face că nu văd widgetul corespunzător aplicaţiei în lista de widgeturi?</string>
+    <string name="faq_2_text_commons"><![CDATA[
+            Da, bineînțeles. Puteți să răspândiți vestea despre aplicațiile Simple sau să oferiți feedback și evaluări bune pe magaziul Google Play. De asemenea, puteți ajuta prin traducerea aplicațiilor într-o limbă nouă sau doar prin actualizarea unor traduceri existente.
+            Ghidul de traducere se găsește la <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">acest site</a>, sau pur și simplu contactați-ne la <a href="mailto:hello@fossify.org">hello@fossify.org</a> dacă aveți întrebări.
+        ]]></string>
+    <string name="faq_2_title_commons">Vreau să te sprijin, dar nu pot dona bani. Pot să fac altceva?</string>
+    <string name="faq_3_text_commons">Din păcate, nu se poate. Fișierele sunt șterse instantaneu după dialogul de confirmare, nu există nici un coș de gunoi disponibil.</string>
+    <string name="faq_3_title_commons">Am șters niște fișiere din greșeală, cum pot să le recuperez?</string>
+    <string name="faq_4_text_commons">Da, atunci când trageți un widget pe ecranul principal, apare un ecran de configurare a widgeturilor. Veți vedea pătrate colorate în colțul din stânga jos, pe care trebuie doar să le apăsați pentru a alege o nouă culoare. Puteți folosi cursorul pentru a ajusta transparenţa.</string>
+    <string name="faq_4_title_commons">Nu-mi plac culorile widget-urilor, pot să le schimb?</string>
+    <string name="faq_5_text_commons">Dacă au fost șterse cu adevărat, nu se poate. Cu toate acestea, există un coș de reciclare activat în mod implicit, care va face ca fișierele să fie mutate în coșul de reciclare în loc să fie șterse.</string>
+    <string name="faq_5_title_commons">Pot să restaurez cumva fișierele șterse?</string>
+    <string name="faq_6_title_commons">Pictograma lansatorului de aplicații a dispărut. Ce pot să fac?</string>
+    <string name="faq_7_text_commons">Plățile sunt gestionate în totalitate de Google, dar sistemul lor are probleme din când în când. Pur și simplu ștergeți memoria cache a aplicației Google Play și reporniți dispozitivul, apoi încercați din nou să o descărcați.</string>
+    <string name="faq_7_title_commons">Banii au fost decontați din contul meu bancar, dar nu pot descărca aplicația. Ce pot face?</string>
+    <string name="faq_9_text_commons">Există mai multe modalități de a face acest lucru. Prima este pornirea modului de selectare prin apăsarea lungă a unui element, apoi prin apăsarea scurtă pe celelalte pentru a le selecta. Al doilea mod este similar cu selectarea elementelor de pe PC-uri cu ajutorul mouse-ului, porniți modul de selecție prin apăsarea lungă a unui element, apoi, cu degetul încă apăsat, trageți-l peste alte elemente pentru a le selecta. Al treilea mod de a selecta mai multe elemente este apăsarea lungă a unui element, apoi apăsarea lungă a altui element și tot ce se află între ele este selectat. Dacă doriți să selectați toate elementele, trebuie doar să apăsați lung pe un element, apoi faceți clic pe contorul de elemente selectate din colțul din stânga sus. Astfel, veți selecta sau deselecta totul.</string>
+    <string name="faq_9_title_commons">Cum pot selecta mai multe elemente simultan?</string>
+    <string name="favorites">Favorite</string>
+    <string name="favorites_tab">Favorite</string>
+    <string name="february">Februarie</string>
+    <string name="fetching_songs">Obţinere cântece…</string>
+    <string name="file">Fişier</string>
+    <string name="file_already_exists">Fişierul \"%s\" există deja</string>
+    <string name="file_already_exists_overwrite">Fişierul\"%s\" există deja. Suprascrieți?</string>
+    <string name="file_manager_short">Manager de fișiere</string>
+    <string name="file_operations">Operațiuni de fișier</string>
+    <string name="file_saved">Fişier salvat cu succes</string>
+    <string name="filename">Nume de fişier</string>
+    <string name="filename_cannot_be_empty">Numele fişierului nu poate fi gol</string>
+    <string name="filename_invalid_characters">Numele fişierului conţine caractere invalide</string>
+    <string name="filename_invalid_characters_placeholder">Numele fişierului \'%s\' conţine caractere invalide</string>
+    <string name="filename_without_json">Numele fişierului (fără .json)</string>
+    <string name="filename_without_m3u">Numele fișierului (fără .m3u)</string>
+    <string name="filename_without_txt">Numele fişierului (fără .txt)</string>
+    <string name="filename_without_zip">Numele fişierului (fără .zip)</string>
+    <string name="files_count">Numărul total de fișiere</string>
+    <string name="files_restored_successfully">Fișierele au fost restaurate cu succes</string>
+    <string name="files_tab">Fișiere</string>
+    <string name="filter">Filtru</string>
+    <string name="filters_title">Android Photo Filters (filtre de imagine)</string>
+    <string name="fingerprint">Amprentă digitală</string>
+    <string msgid="1087209702421076105" name="fingerprint_acquired_imager_dirty">"Senzorul pentru amprente este murdar. Curățați-l și încercați din nou."</string>
+    <string msgid="4596546021310923214" name="fingerprint_acquired_insufficient">"Amprenta nu a putut fi procesată. Încercați din nou."</string>
+    <string msgid="735082772341716043" name="fingerprint_acquired_partial">"S-a detectat parțial amprenta. Încercați din nou."</string>
+    <string msgid="6470642383109155969" name="fingerprint_acquired_too_fast">"Ați mișcat degetul prea repede. Încercați din nou."</string>
+    <string msgid="59250885689661653" name="fingerprint_acquired_too_slow">"Ați mișcat degetul prea lent. Încercați din nou."</string>
+    <string msgid="5462024216548165325" name="fingerprint_dialog_icon_description">"Pictograma amprentă"</string>
+    <string msgid="1072308044213194243" name="fingerprint_dialog_touch_sensor">"Atinge senzorul de amprentă"</string>
+    <string msgid="4402024612660774395" name="fingerprint_error_canceled">"Operațiunea privind amprenta a fost anulată."</string>
+    <string msgid="8216738333501875566" name="fingerprint_error_hw_not_available">"Hardware-ul pentru amprentă nu este disponibil."</string>
+    <string msgid="6306988885793029438" name="fingerprint_error_hw_not_present">"Acest dispozitiv nu are senzor de amprentă"</string>
+    <string msgid="7291787166416782245" name="fingerprint_error_lockout">"Prea multe încercări. Încearcă din nou mai târziu."</string>
+    <string msgid="7520712796891883488" name="fingerprint_error_no_fingerprints">"Nu au fost înregistrate amprente digitale."</string>
+    <string msgid="1055819001126053318" name="fingerprint_error_no_space">"Amprenta nu poate fi stocată. Eliminați o amprentă existentă."</string>
+    <string msgid="3927186043737732875" name="fingerprint_error_timeout">"Timpul pentru amprentare a expirat. Încercați din nou."</string>
+    <string msgid="6107816084103552441" name="fingerprint_error_unable_to_process">"Încercați din nou."</string>
+    <string msgid="7627716295344353987" name="fingerprint_error_user_canceled">"Operațiunea privind amprenta a fost anulată de utilizator."</string>
+    <string msgid="3873359464293253009" name="fingerprint_not_recognized">"Nu este recunoscut"</string>
+    <string msgid="8382576858490514495" name="fingerprint_or_screen_lock_prompt_message">"Folosește amprenta sau blocarea ecranului pentru a continua"</string>
+    <string msgid="7449360011861769080" name="fingerprint_prompt_message">"Folosește amprenta pentru a continua"</string>
+    <string name="fingerprint_setup_successfully">Configurarea protecției a fost efectuată cu succes. Vă rugăm să reinstalați aplicația în cazul în care aveți probleme cu resetarea acesteia.</string>
+    <string msgid="4516019619850763049" name="fingerprints">"Amprente:"</string>
+    <string name="first_name">Prenume</string>
+    <string name="five">Cinci</string>
+    <string name="flashlight_short">Lanternă</string>
+    <string name="focal_length">Distanță focală</string>
+    <string name="folder">Dosar</string>
+    <string name="folder_already_exists">Dosarul \"%s\" există deja</string>
+    <string name="folder_contains_no_audio">Dosarul selectat nu conține fișiere audio</string>
+    <string name="folders">Dosare</string>
+    <string name="follow_us">Urmăriți-ne</string>
+    <string name="font_size">Dimensiunea fontului</string>
+    <string name="force_portrait_mode">Forțează modul portret</string>
+    <string name="foreground_color">Culoare de prim-plan</string>
+    <string name="four">Patru</string>
+    <string name="frequently_asked_questions">Întrebări frecvente</string>
+    <string name="friday">Vineri</string>
+    <string name="friday_letter">V</string>
+    <string name="friday_short">Vin</string>
+    <string name="full_name">Numele complet</string>
+    <string name="gallery_short">Galerie</string>
+    <string name="general_settings">General</string>
+    <string msgid="3791785319221634505" name="generic_error_no_device_credential">"Nu este setat niciun cod PIN, model sau parolă."</string>
+    <string msgid="1807436368654974044" name="generic_error_no_keyguard">"Dispozitivul nu acceptă codul PIN, modelul sau parola."</string>
+    <string msgid="7309881387583143581" name="generic_error_user_canceled">"Autentificarea a fost anulată de utilizator."</string>
+    <string name="genre">Gen</string>
+    <string name="genres">Genuri</string>
+    <string name="gesture_views_title">Gesture Views (imagini cu zoom)</string>
+    <string name="gif_drawable_title">Gif Drawable (încărcarea GIF-urilor)</string>
+    <string name="glide_title">Glide (Încărcarea și memorarea în cache a imaginilor)</string>
+    <string name="global_theme_success">Culorile au fost actualizate cu succes. A fost adăugată o nouă temă numită \'Partajată\', vă rugăm să o folosiți pentru actualizarea tuturor culorilor aplicației în viitor.</string>
+    <string name="go_to_settings">Mergeți la Setări</string>
+    <string name="gps_coordinates">coordonate GPS</string>
+    <string name="grid">Grilă</string>
+    <string name="groups_tab">Grupuri</string>
+    <string name="hello">Salut :)</string>
+    <string name="help_us">Ajutaţi-ne</string>
+    <string name="hide">Ascundeți</string>
+    <string name="hide_folder">Ascundeţi dosarul</string>
+    <string name="hide_line_numbers">Ascunde numerele liniilor</string>
+    <string name="hide_the_recycle_bin">Ascundeţi coșul de reciclare</string>
+    <string name="hide_year">Ascunde anul</string>
+    <string name="home">Acasă</string>
+    <string name="home_fax">Fax de acasă</string>
+    <string name="hours_raw">ore</string>
+    <string name="icon_content_description">Pictogramă de dialog</string>
+    <string name="import_blocked_numbers">Importă numerele blocate</string>
+    <string name="import_playlist">Importă lista de redare</string>
+    <string name="import_settings">Importă setările</string>
+    <string name="importing">Importare…</string>
+    <string name="importing_failed">Importarea a eşuat</string>
+    <string name="importing_some_entries_failed">Importul unor intrări a eșuat</string>
+    <string name="importing_successful">Importare realizată cu succes</string>
+    <string name="in_april">în Aprilie</string>
+    <string name="in_august">în August</string>
+    <string name="in_december">în Decembrie</string>
+    <string name="in_february">în Februarie</string>
+    <string name="in_january">în Ianuarie</string>
+    <string name="in_july">în Iulie</string>
+    <string name="in_june">în Iunie</string>
+    <string name="in_march">în Martie</string>
+    <string name="in_may">în Mai</string>
+    <string name="in_november">în Noiembrie</string>
+    <string name="in_october">în Octombrie</string>
+    <string msgid="6827826412747255547" name="in_progress">"În curs"</string>
+    <string name="in_september">în Septembrie</string>
+    <string name="increase_column_count">Creşte numărul de coloane</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Bifată parțial"</string>
+    <string name="indicator_fast_scroll_title">Indicator Fast Scroll (litere pe bara de derulare)</string>
+    <string name="insert_pattern">Introduceți modelul</string>
+    <string name="insert_text_here">Introduceţi textul aici</string>
+    <string name="internal">Intern</string>
+    <string name="internal_storage">Stocarea internă</string>
+    <string name="invalid_destination">Nu s-a putut scrie la destinaţia selectată</string>
+    <string name="invalid_file_format">Format de fişier invalid</string>
+    <string name="invalid_name">Numele conţine caractere invalide</string>
+    <string name="invalid_password">Parolă incorectă</string>
+    <string name="invite_friends">Invitați prieteni</string>
+    <string name="invite_via">Invită prin</string>
+    <string name="iso_speed">viteza ISO</string>
+    <string name="it_is_free">Este gratis până la: %s. Dacă o descărcați până atunci, o veți putea folosi gratuit pentru totdeauna.</string>
+    <string name="item_view_role_description">Filă</string>
+    <string name="items_selected">Articole selectate</string>
+    <string name="january">Ianuarie</string>
+    <string name="joda_title">Joda-Time (Înlocuirea datei în java)</string>
+    <string name="july">Iulie</string>
+    <string name="june">Iunie</string>
+    <string name="keep_both">Păstrează ambele</string>
+    <string name="keep_last_modified">Păstrați valoarea veche a ultimei modificări în urma operației cu fișiere</string>
+    <string name="keyboard_short">Tastatură</string>
+    <string name="kotlin_title">Kotlin (Limbaj de programare)</string>
+    <string name="label">Etichetă</string>
+    <string name="landscape_column_count">Număr de coloane în mod peisaj</string>
+    <string name="language">Limbă</string>
+    <string name="large">Mare</string>
+    <string name="last_modified">Ultima modificare</string>
+    <string name="last_used_tab">Ultimul folosit</string>
+    <string name="later">Mai târziu</string>
+    <string name="leak_canary_title">Leak Canary (detector de scurgeri de memorie)</string>
+    <string name="light_theme">Luminoasă</string>
+    <string name="list">Listă</string>
+    <string name="loading">Încărcare…</string>
+    <string name="loading_files">Încărcare fișiere…</string>
+    <string name="lock_folder">Blocare dosar</string>
+    <string name="lock_folder_notice">Această protecție funcționează doar în această aplicație, ea nu ar trebui să înlocuiască o criptare reală a dosarelor la nivel de sistem.</string>
+    <string name="m3_loading_indicator_content_description">Se încarcă</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Meniu suplimentar</string>
+    <string name="m3_overflow_linear_layout_button_tooltip_text">Mai multe opțiuni</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Restrânge foaia din partea de jos"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Închide foaia din partea de jos"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Ghidaj de tragere"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Extinde foaia din partea de jos"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Foaia din partea de jos"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Data introdusă"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Data introdusă: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"Data nu corespunde modelului așteptat: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Data nu este permisă: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"Data este în afara intervalului de ani %1$s – %2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Dată"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"Niciuna"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Selectează data"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Data selectată"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Opțiunea selectată: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Navighează la anul %1$s"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"Niciuna"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Derulează pentru a afișa anii anteriori"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Derulează pentru a afișa anii ulteriori"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Comută la modul de introducere în calendar"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"Glisează pentru a selecta un an sau atinge pentru a reveni la selectarea zilei"</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Comută la modul de introducere a textului"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Treci la luna următoare"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Treci la luna anterioară"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"Comută la selectarea anului"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Selectează data"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"Azi"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"Selectorul de an este vizibil"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Intervalul de date introdus nu este valid"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Introdu datele"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"În interval"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Data de încheiere"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Derulează pentru a afișa luna următoare"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Derulează pentru a afișa luna anterioară"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Data de începere"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Selectează datele"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Dialog"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Restrâns"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Extins"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Comută meniul drop-down"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Restrânge bara de instrumente"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Extinde bara de instrumente"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Caută"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Închide"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Alertă"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Sugestii mai jos"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Introdu ora"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"a.m."</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Selectează ora"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Oră"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"Ora %1$d"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Selectează ora"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"Ora %1$d"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"pentru oră"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Minut"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Selectează minutele"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d minute"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"pentru minute"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Selectează AM sau PM"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"p.m."</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Pentru a introduce ora, comută la modul de introducere a textului"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Pentru a introduce ora, comută la modul ceas."</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Afișează balonul explicativ"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Balon explicativ"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Închide bara"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Bară de navigare"</string>
+    <string name="main_number">Principal</string>
+    <string name="main_screen">Ecran principal</string>
+    <string name="make_sure_latest">De asemenea, asigurați-vă că utilizați cea mai recentă versiune a aplicației.</string>
+    <string name="manage_blocked_numbers">Gestionaţi numerele blocate</string>
+    <string name="manage_excluded_folders">Gestionează dosarele excluse</string>
+    <string name="manage_playlists">Gestionarea listelor de redare</string>
+    <string name="manage_shown_tabs">Gestionați filele afișate</string>
+    <string name="march">Martie</string>
+    <string name="material_clock_toggle_content_description">Selectați ora</string>
+    <string name="material_hour_24h_suffix">%1$s ore</string>
+    <string name="material_hour_selection">Selectați ora</string>
+    <string name="material_hour_suffix">Ora %1$s</string>
+    <string name="material_minute_selection">Selectați minutele</string>
+    <string name="material_minute_suffix">%1$s minute</string>
+    <string name="material_slider_range_end">Sfârșit de interval</string>
+    <string name="material_slider_range_start">Început de interval</string>
+    <string name="material_slider_value">Valoare</string>
+    <string name="material_timepicker_am">a.m.</string>
+    <string name="material_timepicker_clock_mode_description">Pentru a introduce ora, comutați la modul ceas.</string>
+    <string name="material_timepicker_clock_mode_tooltip">Treceți la modul ceas</string>
+    <string name="material_timepicker_hour">Ora</string>
+    <string name="material_timepicker_hour_error">Oră: între 1 și 12</string>
+    <string name="material_timepicker_hour_error_24h">Oră: între 0 și 23</string>
+    <string name="material_timepicker_minute">Minut</string>
+    <string name="material_timepicker_minute_error">Minut: între 0 și 59</string>
+    <string name="material_timepicker_pm">p.m.</string>
+    <string name="material_timepicker_select_time">Selectați ora</string>
+    <string name="material_timepicker_text_input_mode_description">Pentru a introduce ora, comutați la modul de introducere a textului.</string>
+    <string name="material_timepicker_text_input_mode_tooltip">Treceți la modul de introducere a textului</string>
+    <string name="maximum_share_reached">Nu puteți distribui atât de mult conținut deodată</string>
+    <string name="may">Mai</string>
+    <string name="maybe">Poate</string>
+    <string name="media3_controls_pause_description">Întrerupe</string>
+    <string name="media3_controls_play_description">Redă</string>
+    <string name="media3_controls_seek_back_description">Derulează înapoi</string>
+    <string name="media3_controls_seek_forward_description">Derulează înainte</string>
+    <string name="media3_controls_seek_to_next_description">Treci la elementul următor</string>
+    <string name="media3_controls_seek_to_previous_description">Treci la elementul anterior</string>
+    <string name="medium">Medie</string>
+    <string name="merge">Combină</string>
+    <string name="middle_name">Numele mijlociu</string>
+    <string name="migrating">Migrare</string>
+    <string name="minutes_raw">minute</string>
+    <string name="mobile">Mobil</string>
+    <string name="monday">Luni</string>
+    <string name="monday_letter">L</string>
+    <string name="monday_short">Lun</string>
+    <string name="more_info">Mai multe informaţii</string>
+    <string name="more_options">Mai multe opțiuni</string>
+    <string name="move">Mută</string>
+    <string name="move_items_into_recycle_bin">Mutați elementele în coșul de reciclare în loc să le ștergeți</string>
+    <string name="move_to">Mută la</string>
+    <string name="move_to_bottom">Mutaţi în partea de jos</string>
+    <string name="move_to_recycle_bin_confirmation">Eşti sigur că vrei să muţi %s în coșul de reciclare?</string>
+    <string name="move_to_top">Mutaţi în partea de sus</string>
+    <string name="moving">Mutare…</string>
+    <string name="moving_recycle_bin_items_disabled">Deplasarea elementelor din coșul de reciclare este dezactivată, vă rugăm să utilizați functia de restaurare</string>
+    <string name="moving_success">Fișiere mutate cu succes</string>
+    <string name="moving_success_one">Fișier mutat cu succes</string>
+    <string name="moving_success_partial">Unele fișiere nu au putut fi mutate</string>
+    <string name="mtrl_badge_numberless_content_description">Notificare nouă</string>
+    <string name="mtrl_button_collapsed_content_description">Restrâns</string>
+    <string name="mtrl_button_expanded_content_description">Extins</string>
+    <string name="mtrl_button_overflow_icon_content_description">Meniu suplimentar</string>
+    <string name="mtrl_button_snackbar_close_content_description">Închideți</string>
+    <string name="mtrl_checkbox_state_description_checked">Bifată</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Bifată parțial</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Nebifată</string>
+    <string name="mtrl_chip_close_icon_content_description">Eliminați %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns1:ignore="PluralsCandidate">Peste %1$d notificări noi</string>
+    <string name="mtrl_picker_a11y_next_month">Treceți la luna următoare</string>
+    <string name="mtrl_picker_a11y_prev_month">Treceți la luna anterioară</string>
+    <string name="mtrl_picker_announce_current_range_selection">Selectarea datei de începere: %1$s – Selectarea datei de încheiere: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Selecția actuală: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">niciuna</string>
+    <string name="mtrl_picker_cancel">Anulați</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Selectați data</string>
+    <string name="mtrl_picker_date_header_unselected">Data selectată</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Data de încheiere: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Format nevalid.</string>
+    <string name="mtrl_picker_invalid_format_example">Exemplu: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Folosiți: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Interval nevalid.</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Navigați la anul actual %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigați la anul %1$d</string>
+    <string name="mtrl_picker_next_month_tooltip">Luna următoare</string>
+    <string name="mtrl_picker_out_of_range">Fără acoperire: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Afișare calendar</string>
+    <string name="mtrl_picker_pane_title_year_view">Afișare pe ani</string>
+    <string name="mtrl_picker_prev_month_tooltip">Luna anterioară</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Data de începere – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – Data de încheiere</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Selectați intervalul</string>
+    <string name="mtrl_picker_range_header_unselected">Data de începere – Data de încheiere</string>
+    <string name="mtrl_picker_save">Salvați</string>
+    <string name="mtrl_picker_start_date_description">Data de începere: %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Dată</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Data de încheiere</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Data de începere</string>
+    <string name="mtrl_picker_text_input_day_abbr">z</string>
+    <string name="mtrl_picker_text_input_month_abbr">l</string>
+    <string name="mtrl_picker_text_input_year_abbr">a</string>
+    <string name="mtrl_picker_today_description">Astăzi, la %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Comutați la modul introducere în calendar</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode_tooltip">Comutați la calendar</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Treceți la afișarea Calendar</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Comutați la modul de introducere a textului</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode_tooltip">Comutați la introducerea textului</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Treceți la afișarea pe ani</string>
+    <string name="mtrl_timepicker_cancel">Anulați</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="music_player_short">Player muzical</string>
+    <string name="must_make_default_caller_id_app">Nu pot fi blocate numerele necunoscute fără permisiunea ID apelant.</string>
+    <string name="must_make_default_dialer">Trebuie să setaţi aceasta aplicaţie ca aplicaţie implicită de apelare pentru a putea beneficia de funcţia de blocare de numere.</string>
+    <string name="name">Nume</string>
+    <string name="name_taken">Există deja un fişier sau un dosar cu acest nume</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Meniu de navigare"</string>
+    <string name="never">Niciodată</string>
+    <string name="new_app"><![CDATA[
+            Hey,<br><br>
+            vă anunțam doar că au fost lansate recent câteva aplicații noi:<br><br>
+            <a href="%1$s">%2$s</a><br><br>
+            <a href="%3$s">%4$s</a><br><br>
+            <a href="%5$s">%6$s</a><br><br>
+            Le puteți descărca apăsând pe titlurile sau pictogramele acestora.<br><br>
+            Îţi mulţumesc
+        ]]></string>
+    <string name="next">Următor</string>
+    <string name="next_track">Urmează:</string>
+    <string name="nine">Nouă</string>
+    <string name="no">Nu</string>
+    <string name="no_access_to_contacts">Aplicaţia nu a putut accesa contactele dumneavoastră</string>
+    <string name="no_app_found">Nu s-a găsit nicio aplicaţie validă</string>
+    <string name="no_audio_permissions">Este necesară permisiunea la audio</string>
+    <string name="no_browser_found">Nici un browser găsit</string>
+    <string name="no_camera_permissions">Este necesară permisiunea la cameră</string>
+    <string name="no_contacts_found">Niciun contact găsit</string>
+    <string name="no_contacts_permission">Este necesară permisiunea la contacte</string>
+    <string name="no_email_client_found">Niciun client de e-mail găsit</string>
+    <string name="no_entries_for_exporting">Nu au fost găsite intrări ce pot fi exportate</string>
+    <string name="no_entries_for_importing">Nu au fost găsite intrări ce pot fi importate</string>
+    <string name="no_files_selected">Niciun fişier selectat</string>
+    <string name="no_fingerprints_registered">Nu aveți nicio amprentă digitală înregistrată, vă rugăm să adăugați câteva în setările dispozitivului dumneavoastră</string>
+    <string name="no_items_found">Nu s-a găsit niciun element.</string>
+    <string name="no_new_entries_for_importing">Nu au fost găsite intrări noi pentru import</string>
+    <string name="no_new_items">Nu au fost găsite elemente noi</string>
+    <string name="no_permission">Nicio permisiune</string>
+    <string name="no_phone_call_permission">Aplicația nu are permisiunea de a iniția apeluri telefonice, vă rugăm să o acordați în setările dispozitivului</string>
+    <string name="no_phone_number_found">Nu a fost găsit niciun număr de telefon</string>
+    <string name="no_reminder">Nici un memento</string>
+    <string name="no_sound">Nici un sunet</string>
+    <string name="no_space">Destinaţia nu are suficient spaţiu disponibil.\nNecesar %1$s, disponibil %2$s</string>
+    <string name="no_storage_permissions">Este necesară permisiunea la stocare</string>
+    <string name="none">Niciunul</string>
+    <string name="not_blocking_anyone">Nu blochezi pe nimeni.</string>
+    <string msgid="6610465462668679431" name="not_selected">"Neselectat"</string>
+    <string name="notes">Note</string>
+    <string name="notes_short">Note</string>
+    <string name="nothing">Nimic</string>
+    <string name="notification">Notificare</string>
+    <string name="notifications">Notificări</string>
+    <string name="notifications_disabled">Notificările privind această aplicație sunt dezactivate. Vă rugăm să accesați setările dispozitivului pentru a le activa.</string>
+    <string name="november">Noiembrie</string>
+    <string name="number">Număr</string>
+    <string name="number_picker_title">Number Picker (selector de numere personalizabil)</string>
+    <string name="october">Octombrie</string>
+    <string name="ok">Bine</string>
+    <string name="on_contact_click">La apăsarea pe contact</string>
+    <string name="one">Unu</string>
+    <string name="open_biometric_dialog">Deschideți dialogul de verificare a identificării biometrice</string>
+    <string name="open_playlist">Deschideți lista de redare</string>
+    <string name="open_the_recycle_bin">Deschide Coșul de Reciclare</string>
+    <string name="open_with">Deschide cu</string>
+    <string name="other">Altele</string>
+    <string name="other_help">Alte ajutoare</string>
+    <string name="otto_title">Otto (bus de evenimente)</string>
+    <string name="out_of_memory_error">Eroare de lipsă de memorie</string>
+    <string name="overwrite">Suprascrieți</string>
+    <string name="pager">Paginator</string>
+    <string name="password">Parola</string>
+    <string name="password_protect_file_deletion">Protejați ștergerea și mutarea fișierelor cu o parolă</string>
+    <string name="password_protect_hidden_items">Protejați vizibilitatea elementelor ascunse cu o parolă</string>
+    <string name="password_protect_whole_app">Protejați întreaga aplicație cu o parolă</string>
+    <string name="password_toggle_content_description">Afișați parola</string>
+    <string name="path">Calea de acces</string>
+    <string name="pattern">Model</string>
+    <string name="pattern_renaming">Model</string>
+    <string name="pattern_title">PatternLockView (protecția modelului)</string>
+    <string name="permission_required">Permisiune necesară</string>
+    <string name="phone_storage">Stocarea telefonului</string>
+    <string name="phone_storage_hidden">Stocarea telefonului (nu este vizibilă de către alte aplicații)</string>
+    <string name="photoview_title">PhotoView (GIF-uri cu zoom)</string>
+    <string name="picasso_title">Picasso (Încărcarea și memorarea în cache a imaginilor)</string>
+    <string name="pin">PIN</string>
+    <string name="pin_item">Fixează elementul</string>
+    <string name="place_finger">Vă rugăm să plasați degetul pe senzorul de amprentă digitală</string>
+    <string name="play_next">Redă următoarea</string>
+    <string name="playback_speed">Viteza de redare</string>
+    <string name="playlist_empty">Lista dvs. de redare este goală</string>
+    <string name="playlist_name_exists">Există deja o listă de redare cu acest nume</string>
+    <string name="playlists">Liste de redare</string>
+    <string name="playpause">Redare / Pauză</string>
+    <string name="please_enter_pin">Vă rugăm introduceți un PIN</string>
+    <string name="please_select_destination">Selectaţi o destinaţie</string>
+    <string name="portrait_column_count">Număr de coloane în mod portret</string>
+    <string name="prepend_filenames">Adaugă înainte de numele fişierelor</string>
+    <string name="prevent_phone_from_sleeping">Împiedicați ecranul telefonul să se închidă în timp ce aplicația este în prim-plan</string>
+    <string name="previous">Precedent</string>
+    <string name="primary_color">Culoarea primară</string>
+    <string name="print">Printează</string>
+    <string name="privacy_policy">Politică de confidențialitate</string>
+    <string name="pro_app_refund">Nu uitați că, dacă dezinstalați orice aplicație plătită în termen de 2 ore, veți fi rambursat automat. Dacă doriți o rambursare oricând mai târziu, contactați-ne la hello@fossify.org și o veți obține. Astfel, este ușor să o încercați. :)</string>
+    <string name="proceed_with_deletion">Sunteți sigur că doriți să continuaţi cu ștergerea?</string>
+    <string name="properties">Proprietăţi</string>
+    <string name="protection_setup_successfully">Configurarea parolei a fost efectuată cu succes. Vă rugăm să reinstalați aplicația în cazul în care o uitați.</string>
+    <string name="purchase">Cumpără</string>
+    <string name="purchase_simple_thank_you">Achiziționați Mulțumesc Fossify (Thank You)</string>
+    <string name="purchase_thank_you"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Vă rugăm cumpăraţi <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> pentru a debloca această funcţie şi pentru a sprijini dezvoltatorii. Vă mulţumim!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="quality">Calitate</string>
+    <string name="random">Aleatoriu</string>
+    <string msgid="5941395253238309765" name="range_end">"Sfârșit de interval"</string>
+    <string msgid="7097486360902471446" name="range_start">"Început de interval"</string>
+    <string name="read_faq">Citeşte FAQ</string>
+    <string name="read_it">Citeşte</string>
+    <string name="recent_files_tab">Fișiere recente</string>
+    <string name="record_audio">Înregistrează audio</string>
+    <string name="record_video">Înregistrează video</string>
+    <string name="recycle_bin">Coş de reciclare</string>
+    <string name="recycle_bin_cleaning_interval">Intervalul de timp pentru curățarea automată a coșului de reciclare</string>
+    <string name="recycle_bin_emptied">Coșul de reciclare a fost golit cu succes</string>
+    <string name="recycle_bin_empty">Coșul de reciclare este gol</string>
+    <string name="redo">Reveniţi</string>
+    <string name="reduce_column_count">Reduce numărul de coloane</string>
+    <string name="reminder_triggers_in">Timpul rămas până la declanșarea atenționării:\n%s</string>
+    <string name="reminder_warning">Vă rugăm să vă asigurați că memento-urile funcționează corect înainte de a vă baza pe ele. Verificați setările bateriei dispozitivului, precum și setările de notificare. Unele telefoane au funcţii care pot bloca memento-urile sau pot să elimine procesul de fundal al aplicaţiei.</string>
+    <string name="remove">Elimină</string>
+    <string name="remove_all">Elimină tot</string>
+    <string name="remove_all_description">Elimini toate dosarele din lista de dosare excluse? Acest lucru nu va șterge dosarele.</string>
+    <string name="remove_current_song">Elimină melodia curentă din lista de redare</string>
+    <string name="remove_exif">Eliminați EXIF</string>
+    <string name="remove_exif_confirmation">Sunteți sigur că doriți să eliminați valorile EXIF, cum ar fi coordonatele GPS, modelul camerei etc.?</string>
+    <string name="remove_from_favorites">Elimină din favorite</string>
+    <string name="remove_from_playlist">Eliminați din lista de redare</string>
+    <string name="remove_from_playlist_description">Acest lucru va elimina numai elementele din lista de redare \"%s\". Fișierele propriu-zise nu vor fi șterse.</string>
+    <string name="remove_from_queue">Eliminaţi din coadă</string>
+    <string name="remove_playlist">Ștergeți lista de redare</string>
+    <string name="remove_playlist_description">Acest lucru va elimina doar listele de redare selectate. Fișierele propriu-zise nu vor fi șterse.</string>
+    <string name="remove_playlist_description_placeholder">Acest lucru va elimina doar lista de redare \"%s\". Fișierele propriu-zise nu vor fi șterse.</string>
+    <string name="rename">Redenumeşte</string>
+    <string name="rename_date_time_pattern">%Y - an\n%M - lună\n%D - zi\n%h - oră\n%m - minut\n%s - secondă\n%i - numărul crescând de la 1</string>
+    <string name="rename_file">Redenumire fişierul</string>
+    <string name="rename_file_error">Nu s-a putut redenumi fişierul</string>
+    <string name="rename_folder">Redenumire dosar</string>
+    <string name="rename_folder_empty">Numele dosarului nu trebuie să fie gol</string>
+    <string name="rename_folder_error">Nu s-a putut redenumi dosarul</string>
+    <string name="rename_folder_exists">Există deja un dosar cu acest nume</string>
+    <string name="rename_folder_ok">Dosar redenumit cu succes</string>
+    <string name="rename_folder_root">Nu se poate redenumi dosarul rădăcină al spaţiului de stocare</string>
+    <string name="rename_in_sd_card_system_restriction">Sistemul nu permite redenumirea în acest dosar</string>
+    <string name="rename_internal_system_restriction">Nu se pot redenumi dosarele directe de pe memoria internă, ci doar subdosarele</string>
+    <string name="rename_playlist">Redenumiți lista de redare</string>
+    <string name="rename_song">Redenumiți melodia</string>
+    <string name="rename_song_empty">Vă rugăm să completați toate câmpurile</string>
+    <string name="rename_song_error">A apărut o eroare în timpul redenumirii</string>
+    <string name="renaming_folder">Redenumire dosar</string>
+    <string name="repeat_off">Repetare oprită</string>
+    <string name="repeat_pattern">Repetaţi modelul</string>
+    <string name="repeat_pin">Repetaţi PIN-ul</string>
+    <string name="repeat_playlist">Repetați tot</string>
+    <string name="repeat_song">Repetați melodia curentă</string>
+    <string name="reprint_title">Reprint (protecția amprentelor digitale)</string>
+    <string name="request_the_required_permissions">Solicită permisiunile necesare</string>
+    <string name="resize">Redimensionați</string>
+    <string name="resolution">Rezoluţie</string>
+    <string name="restore_all_files">Restaurați toate fișierele</string>
+    <string name="restore_defaults">Restaurați valorile implicite</string>
+    <string name="restore_selected_files">Restaurați fișierele selectate</string>
+    <string name="restore_this_file">Restaurați acest fișier</string>
+    <string name="robolectric_title">Robolectric (cadru de testare)</string>
+    <string name="root">Rădăcină</string>
+    <string name="row_count">Număr de rânduri</string>
+    <string name="rtl_viewpager_title">RtlViewPager (Glisarea de la dreapta la stânga)</string>
+    <string name="sanselan_title">Apache Sanselan (citirea metadatelor imaginii)</string>
+    <string name="saturday">Sâmbătă</string>
+    <string name="saturday_short">Sâm</string>
+    <string name="save">Salvaţi</string>
+    <string name="save_as">Salvează ca</string>
+    <string name="save_before_closing">Aveți modificări nesalvate. Salvați înainte de a ieși?</string>
+    <string name="saving">Salvare…</string>
+    <string name="saving_label">Salvare</string>
+    <string name="scanning">Scanare…</string>
+    <string msgid="5659570757430909869" name="screen_lock_prompt_message">"Introdu blocarea ecranului pentru a continua"</string>
+    <string name="scrolling">Derulare</string>
+    <string name="sd_card">Card SD</string>
+    <string name="sd_card_usb_same">Căile cardului SD și ale dispozitivului USB nu pot fi aceleași</string>
+    <string name="search">Căutare</string>
+    <string name="search_albums">Căutare albume</string>
+    <string name="search_apps">Căutare aplicații</string>
+    <string name="search_artists">Căutare artiști</string>
+    <string name="search_calls">Căutare apeluri</string>
+    <string name="search_contacts">Căutare contacte</string>
+    <string name="search_conversations">Căutare conversații</string>
+    <string name="search_events">Căutare evenimente</string>
+    <string name="search_favorites">Căutare favorite</string>
+    <string name="search_files">Căutare fișiere</string>
+    <string name="search_files_and_folders">Căutare fișiere și dosare</string>
+    <string name="search_folders">Căutare dosare</string>
+    <string name="search_groups">Căutare grupuri</string>
+    <string name="search_history">Căutare istoric</string>
+    <string name="search_in_placeholder">Căutare în %s</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Caută"</string>
+    <string name="search_playlists">Căutare liste de redare</string>
+    <string name="search_recordings">Căutare înregistrări</string>
+    <string name="search_text">Căutare text</string>
+    <string name="search_tracks">Căutare piste</string>
+    <string name="searchview_clear_text_content_description">Ștergeți textul</string>
+    <string name="searchview_navigation_content_description">Înapoi</string>
+    <string name="seconds_raw">secunde</string>
+    <string name="security">Securitate</string>
+    <string name="select_a_different_color">Selectează o culoare diferită</string>
+    <string name="select_all">Selectați tot</string>
+    <string name="select_destination">Selectează destinaţia</string>
+    <string name="select_file">Selectaţi un dosar</string>
+    <string name="select_folder">Selectaţi un dosar</string>
+    <string name="select_photo">Selectaţi fotografia</string>
+    <string name="select_storage">Selectați spațiul de stocare</string>
+    <string name="select_text">Selectați textul</string>
+    <string msgid="6043586758067023" name="selected">"Selectat"</string>
+    <string name="send_email">Trimiteți e-mail</string>
+    <string name="send_sms">Trimiteți SMS</string>
+    <string name="september">Septembrie</string>
+    <string name="set_as">Setează ca</string>
+    <string name="set_as_default">Setează ca implicit</string>
+    <string name="settings">Setări</string>
+    <string name="settings_exported_successfully">Setări exportate cu succes</string>
+    <string name="settings_imported_successfully">Setări importate cu succes</string>
+    <string name="seven">Șapte</string>
+    <string name="share">Distribuie</string>
+    <string name="share_text">Hei, vino să vezi %1$s la %2$s</string>
+    <string name="share_via">Distribuie prin</string>
+    <string name="shared">Partajată</string>
+    <string name="shortcut">Scurtătură</string>
+    <string name="show_album_cover">Afișați coperta albumului pe ecranul principal</string>
+    <string name="show_call_confirmation_dialog">Afișarea unui dialog de confirmare a apelului înainte de inițierea unui apel</string>
+    <string name="show_filename">Afișează numele fișierului ca titlu al melodiei</string>
+    <string name="show_hidden_items">Afișați elementele ascunse</string>
+    <string name="show_info_bubble">Afișarea unei bule de informații la derularea elementelor prin tragerea barei de derulare</string>
+    <string name="show_line_numbers">Arată numerele liniilor</string>
+    <string name="show_search">Arată o bară de căutare</string>
+    <string name="show_the_recycle_bin">Afișați coșul de reciclare</string>
+    <string name="shuffle_disabled">Amestecarea melodiilor dezactivată</string>
+    <string name="shuffle_enabled">Amestecarea melodiilor activată</string>
+    <string name="side_sheet_accessibility_pane_title">Foaie laterală</string>
+    <string name="sideloaded_app"><![CDATA[
+            Se pare că versiunea aplicației dvs. este coruptă. Vă rugăm să descărcați versiunea originală <a href="%s">aici</a>.
+        ]]></string>
+    <string name="simple_renaming">Redenumire simplă</string>
+    <string name="six">Șase</string>
+    <string name="size">Dimensiune</string>
+    <string name="skip">Sari peste</string>
+    <string name="skip_delete_confirmation">Întotdeauna săriţi peste dialogul de confirmare a ștergerii</string>
+    <string name="sleep_timer">Temporizator de somn</string>
+    <string name="small">Mic</string>
+    <string name="sms_messenger_short">Mesaje</string>
+    <string name="sms_mms_title">SMS MMS (Gestionarea SMS și MMS)</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Alertă"</string>
+    <string name="snooze">Amânăţi</string>
+    <string name="snooze_time">Durata de timp pentru amânare</string>
+    <string name="solarized">Solarizat</string>
+    <string name="song_title">Titlu melodie</string>
+    <string name="sort_by">Sortează după</string>
+    <string name="sort_numeric_parts">Sortează părțile numerice după valoarea reală</string>
+    <string name="sort_randomly">Sortează aleatoriu</string>
+    <string name="source">Sursă</string>
+    <string name="source_and_destination_same">Sursa şi destinaţia nu pot fi identice</string>
+    <string name="source_file_doesnt_exist">Fişierul sursă %s nu există</string>
+    <string name="start_name_with_surname">Începeți numele cu numele de familie</string>
+    <string name="startup">Pornire</string>
+    <string msgid="4139871816613051306" name="state_empty">"Gol"</string>
+    <string msgid="5834637030682409883" name="state_off">"Dezactivat"</string>
+    <string msgid="1490883874751719580" name="state_on">"Activat"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="stetho_title">Stetho (Depanarea bazelor de date)</string>
+    <string name="stop_playback_after_current_song">Opriți redarea după melodia curentă</string>
+    <string name="stop_showing_hidden">Opreşte afişarea elementelor ascunse</string>
+    <string name="storage">Stocare</string>
+    <string name="string_to_add">Şir de caractere de adăugat</string>
+    <string name="subsampling_title">Subsampling Scale Image View (Vizualizări de imagini cu zoom)</string>
+    <string name="sunday">Duminică</string>
+    <string name="sunday_first">Începeţi săptămâna cu ziua de Duminică</string>
+    <string name="sunday_letter">D</string>
+    <string name="sunday_short">Dum</string>
+    <string name="surname">Numele de familie</string>
+    <string name="swap_prev_next">Inversaţi butoanele anterior/următor pentru căști</string>
+    <string msgid="2561197295334830845" name="switch_role">"Comută"</string>
+    <string name="system_default">Sistem implicit</string>
+    <string name="system_folder_copy_restriction">Sistemul nu permite copierea în acest dosar, vă rugăm să alegeți un alt dosar</string>
+    <string name="system_folder_restriction">Sistemul nu permite operarea în acest dosar, vă rugăm să alegeți un alt dosar</string>
+    <string name="system_service_disabled">Serviciul de sistem pentru selectarea fișierelor și dosarelor nu este disponibil</string>
+    <string name="system_sounds">Sunete de sistem</string>
+    <string msgid="1672349317127674378" name="tab">"Filă"</string>
+    <string name="take_photo">Faceți o fotografie</string>
+    <string msgid="5946805113151406391" name="template_percent">"<ns2:g id="PERCENTAGE">%1$d</ns2:g> %%."</string>
+    <string name="temporarily_show_hidden">Afişează temporar elementele ascunse</string>
+    <string name="text">Text</string>
+    <string name="text_color">Culoarea textului</string>
+    <string name="thank_you">Îţi mulţumesc</string>
+    <string name="thank_you_short">Îţi mulţumesc</string>
+    <string name="theme">Temă</string>
+    <string name="third_party_licences">Licențe ale părţilor terți</string>
+    <string name="three">Trei</string>
+    <string name="thumbnails">Miniaturi</string>
+    <string name="thursday">Joi</string>
+    <string name="thursday_letter">J</string>
+    <string name="thursday_short">Joi</string>
+    <string name="time_remaining">Timp rămas: \n%s</string>
+    <string name="title">Titlu</string>
+    <string name="title_is_not_available">Dacă titlul nu este disponibil</string>
+    <string name="today">Astăzi</string>
+    <string name="toggle_filename">Comutaţi vizibilitatea numelui de fișier</string>
+    <string name="tomorrow">Mâine</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"balon explicativ"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"afișează balonul explicativ"</string>
+    <string name="track_count">Număr de piese</string>
+    <string name="track_number">Nr. piesă</string>
+    <string name="track_queue">Coada de melodii</string>
+    <string name="tracks">Piese</string>
+    <string name="translation">Traducere</string>
+    <string name="translation_arabic">Arabică</string>
+    <string name="translation_azerbaijani">Azeră</string>
+    <string name="translation_basque">Bască</string>
+    <string name="translation_bengali">Bengală</string>
+    <string name="translation_breton">Bretonă</string>
+    <string name="translation_catalan">Catalană</string>
+    <string name="translation_chinese_cn">Chineză (Simplificată)</string>
+    <string name="translation_chinese_hk">Chineză (Hong Kong)</string>
+    <string name="translation_chinese_tw">Chineză (Tradiţională)</string>
+    <string name="translation_croatian">Croată</string>
+    <string name="translation_czech">Cehă</string>
+    <string name="translation_danish">Daneză</string>
+    <string name="translation_dutch">Olandeză</string>
+    <string name="translation_finnish">Finlandeză</string>
+    <string name="translation_french">Franceză</string>
+    <string name="translation_galician">Galiciană</string>
+    <string name="translation_german">Germană</string>
+    <string name="translation_greek">Greacă</string>
+    <string name="translation_hebrew">Ebraică</string>
+    <string name="translation_hungarian">Ungară</string>
+    <string name="translation_indonesian">Indoneziană</string>
+    <string name="translation_italian">Italiană</string>
+    <string name="translation_japanese">Japoneză</string>
+    <string name="translation_korean">Koreană</string>
+    <string name="translation_lithuanian">Lituaniană</string>
+    <string name="translation_nepali">Nepaleză</string>
+    <string name="translation_norwegian">Norvegiană</string>
+    <string name="translation_persian">Persană</string>
+    <string name="translation_polish">Poloneză</string>
+    <string name="translation_portuguese">Portugheză</string>
+    <string name="translation_romanian">Română</string>
+    <string name="translation_russian">Rusă</string>
+    <string name="translation_serbian">Sârbă</string>
+    <string name="translation_slovak">Slovacă</string>
+    <string name="translation_slovenian">Slovenă</string>
+    <string name="translation_spanish">Spaniolă</string>
+    <string name="translation_swedish">Suedeză</string>
+    <string name="translation_tamil">Tamilă</string>
+    <string name="translation_turkish">Turcă</string>
+    <string name="translation_ukrainian">Ucraineană</string>
+    <string name="translation_vietnamese">Vietnameză</string>
+    <string name="translation_welsh">Galeză</string>
+    <string name="transparent">Transparent</string>
+    <string name="transparent_color">Culoare transparentă</string>
+    <string name="tuesday">Marţi</string>
+    <string name="tuesday_letter">M</string>
+    <string name="tuesday_short">Mar</string>
+    <string name="two">Doi</string>
+    <string name="type_2_characters">Introduceţi cel puţin 2 caractere pentru a începe căutarea.</string>
+    <string name="unblock">Deblochează</string>
+    <string name="unblock_contact">Deblochează contactul</string>
+    <string name="unblock_contact_fail">Contactul nu a putut fi deblocat</string>
+    <string name="unblock_contact_success">Contactul a fost deblocat</string>
+    <string name="undo">Anulaţi</string>
+    <string name="undo_changes">Anulează modificările</string>
+    <string name="undo_changes_confirmation">Sunteți sigur că vreţi să anulați modificările?</string>
+    <string name="uneven_grid">Grilă neuniformă</string>
+    <string name="unhide">Dezvăluiți</string>
+    <string name="unhide_folder">Dezvăluiți dosarul</string>
+    <string name="unknown">Necunoscut</string>
+    <string name="unknown_error_occurred">A apărut o eroare necunoscută</string>
+    <string name="unlock_folder">Deblocare dosar</string>
+    <string name="unpin_item">Anulează fixarea unui element</string>
+    <string name="updating">Actualizare…</string>
+    <string name="upgrade">Actualizează la Pro</string>
+    <string name="upgrade_calendar">Trebuie să migrați manual evenimentele stocate la nivel local prin export într-un fișier .ics, apoi prin import. Puteți găsi ambele butoane de export/import în meniul ecranului principal.</string>
+    <string name="usb_detected">Se pare că aveți un dispozitiv USB atașat la dispozitiv. Pentru a vă asigura că fișierele acestuia apar corect, trebuie să acordați permisiuni suplimentare.</string>
+    <string name="use_24_hour_time_format">Utilizați formatul de timp de 24 de ore</string>
+    <string msgid="6524145989441579428" name="use_biometric_label">"Folosește sistemele biometrice"</string>
+    <string msgid="5385448280139639016" name="use_biometric_or_screen_lock_label">"Folosește sistemele biometrice sau blocarea ecranului"</string>
+    <string name="use_custom_sorting">Utilizați o sortare personalizată</string>
+    <string name="use_default">Utilizați valorile implicite</string>
+    <string name="use_english_language">Utilizați limba engleză</string>
+    <string msgid="6533512708069459542" name="use_face_label">"Folosește chipul"</string>
+    <string msgid="2116180187159450292" name="use_face_or_screen_lock_label">"Folosește deblocarea facială sau ecranul de blocare"</string>
+    <string msgid="6961788485681412417" name="use_fingerprint_label">"Folosește amprenta"</string>
+    <string msgid="7577690399303139443" name="use_fingerprint_or_screen_lock_label">"Folosește amprenta sau blocarea ecranului"</string>
+    <string name="use_for_this_album">Utilizați numai pentru acest album</string>
+    <string name="use_for_this_folder">A se utiliza numai pentru acest dosar</string>
+    <string name="use_for_this_playlist">Utilizați numai pentru acest playlist</string>
+    <string name="use_same_snooze">Utilizați întotdeauna aceeaşi durată de timp pentru amânare</string>
+    <string msgid="5459869335976243512" name="use_screen_lock_label">"Folosește blocarea ecranului"</string>
+    <string name="value">Valoare</string>
+    <string name="value_cannot_be_empty">Valoarea nu poate fi goală</string>
+    <string name="value_copied_to_clipboard">Valoare copiată în clipboard</string>
+    <string name="value_copied_to_clipboard_show">Valoare copiată în clipboard:\n%s</string>
+    <string name="vibrate_on_button_press">Vibrează la apăsarea butoanelor</string>
+    <string name="view_contact">Vedeţi detaliile de contact</string>
+    <string name="view_contact_details">Vezi detalii de contact</string>
+    <string name="visibility">Vizibilitate</string>
+    <string name="voice_recorder_short">Înregistrare vocală</string>
+    <string name="volume">Volum</string>
+    <string name="wallpapers">Tapete</string>
+    <string name="website_label">Pentru codurile sursă, vizitați</string>
+    <string name="wednesday">Miercuri</string>
+    <string name="wednesday_letter">M</string>
+    <string name="wednesday_short">Mie</string>
+    <string name="whats_new">Ce este nou</string>
+    <string name="whats_new_disclaimer">* aici sunt listate doar actualizările majore, dar întotdeauna există şi unele îmbunătăţiri mai mici</string>
+    <string name="white">Alb</string>
+    <string name="widgets">Widgeturi</string>
+    <string name="work">Muncă</string>
+    <string name="work_fax">Fax de muncă</string>
+    <string name="wrong_folder_selected">A fost selectat un dosar greșit, vă rugăm să selectați calea \'%s\'</string>
+    <string name="wrong_pattern">Modelul greşit</string>
+    <string name="wrong_pin">PIN Greşit</string>
+    <string name="wrong_root_selected">Dosarul selectat este greșit, vă rugăm să selectați dosarul principal al cardului SD</string>
+    <string name="wrong_root_selected_usb">Ați selectat un folder greșit, selectați folderul principal al dispozitivului USB</string>
+    <string name="year">An</string>
+    <string name="yes">Da</string>
+    <string name="yesterday">Ieri</string>
+    <string name="your_sounds">Sunetele tale</string>
+    <string name="zero">Zero</string>
+</resources>

@@ -1,0 +1,1066 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.fossify.musicplayer.debug"
+4    android:installLocation="auto"
+5    android:versionCode="35"
+6    android:versionName="2.0.1" >
+7
+8    <uses-sdk
+8-->INJECTED
+9        android:minSdkVersion="26"
+9-->INJECTED
+10        android:targetSdkVersion="36" />
+10-->INJECTED
+11
+12    <uses-permission android:name="android.permission.WAKE_LOCK" />
+12-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:6:5-68
+12-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:6:22-65
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+13-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:7:5-77
+13-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:7:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+14-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:8:5-92
+14-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:8:22-89
+15    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+15-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:9:5-80
+15-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:9:22-77
+16    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+16-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:10:5-75
+16-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:10:22-72
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:11:5-77
+17-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:11:22-74
+18    <uses-permission
+18-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:12:5-14:38
+19        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+19-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:13:9-65
+20        android:maxSdkVersion="32" />
+20-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:14:9-35
+21    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+21-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:20:5-79
+21-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:20:22-76
+22    <uses-permission android:name="android.permission.INTERNET" />
+22-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:21:5-67
+22-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:21:22-64
+23
+24    <uses-feature
+24-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:23:5-25:36
+25        android:name="android.hardware.faketouch"
+25-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:24:9-50
+26        android:required="false" />
+26-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:25:9-33
+27    <uses-feature
+27-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:27:5-29:36
+28        android:name="android.hardware.screen.portrait"
+28-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:28:9-56
+29        android:required="false" />
+29-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:29:9-33
+30
+31    <queries>
+31-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:8:5-11:15
+32        <package android:name="org.fossify.thankyou.debug" />
+32-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:9:9-62
+32-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:9:18-59
+33        <package android:name="org.fossify.thankyou" />
+33-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:10:9-56
+33-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:10:18-53
+34    </queries>
+35
+36    <uses-permission android:name="org.fossify.android.permission.WRITE_GLOBAL_SETTINGS" />
+36-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:31:5-92
+36-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:31:22-89
+37
+38    <permission
+38-->[androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+39        android:name="org.fossify.musicplayer.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+39-->[androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+40        android:protectionLevel="signature" />
+40-->[androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+41
+42    <application
+42-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:31:5-464:19
+43        android:name="org.fossify.musicplayer.App"
+43-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:32:9-51
+44        android:allowBackup="true"
+44-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:33:9-35
+45        android:appCategory="audio"
+45-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:34:9-36
+46        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+46-->[androidx.core:core:1.18.0] /home/runner/.gradle/caches/9.9.1/transforms/ab6f3a8cb5f99a3eae0ff7bf3484298e/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+47        android:debuggable="true"
+48        android:enabled="true"
+48-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:35:9-31
+49        android:extractNativeLibs="false"
+49-->INJECTED
+50        android:icon="@mipmap/ic_launcher"
+50-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:36:9-43
+51        android:label="@string/app_launcher_name"
+51-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:37:9-50
+52        android:localeConfig="@xml/_generated_res_locale_config"
+53        android:requestLegacyExternalStorage="true"
+53-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:38:9-52
+54        android:roundIcon="@mipmap/ic_launcher"
+54-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:39:9-48
+55        android:supportsRtl="true"
+55-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:33:18-44
+56        android:theme="@style/AppTheme" >
+56-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:40:9-40
+57
+58        <!--
+59            <meta-data
+60            android:name="com.google.android.gms.car.application"
+61            android:resource="@xml/automotive_app_desc" />
+62        -->
+63
+64        <activity
+64-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:46:9-49:50
+65            android:name="org.fossify.musicplayer.activities.SplashActivity"
+65-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:47:13-54
+66            android:exported="false"
+66-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:48:13-37
+67            android:theme="@style/SplashTheme" />
+67-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:49:13-47
+68
+69        <activity-alias
+69-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:451:9-463:26
+70            android:name="org.fossify.musicplayer.activities.SplashActivity.Grey_black"
+70-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:452:13-65
+71            android:enabled="false"
+71-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:453:13-36
+72            android:exported="true"
+72-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:454:13-36
+73            android:icon="@mipmap/ic_launcher_grey_black"
+73-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:455:13-58
+74            android:roundIcon="@mipmap/ic_launcher_grey_black"
+74-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:456:13-63
+75            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+75-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:457:13-64
+76            <intent-filter>
+76-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+77                <action android:name="android.intent.action.MAIN" />
+77-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+77-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+78
+79                <category android:name="android.intent.category.LAUNCHER" />
+79-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+79-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+80            </intent-filter>
+81        </activity-alias>
+82        <activity-alias
+82-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:437:9-449:26
+83            android:name="org.fossify.musicplayer.activities.SplashActivity.Blue_grey"
+83-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:438:13-64
+84            android:enabled="false"
+84-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:439:13-36
+85            android:exported="true"
+85-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:440:13-36
+86            android:icon="@mipmap/ic_launcher_blue_grey"
+86-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:441:13-57
+87            android:roundIcon="@mipmap/ic_launcher_blue_grey"
+87-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:442:13-62
+88            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+88-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:443:13-64
+89            <intent-filter>
+89-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+90                <action android:name="android.intent.action.MAIN" />
+90-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+90-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+91
+92                <category android:name="android.intent.category.LAUNCHER" />
+92-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+92-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+93            </intent-filter>
+94        </activity-alias>
+95        <activity-alias
+95-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:423:9-435:26
+96            android:name="org.fossify.musicplayer.activities.SplashActivity.Brown"
+96-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:424:13-60
+97            android:enabled="false"
+97-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:425:13-36
+98            android:exported="true"
+98-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:426:13-36
+99            android:icon="@mipmap/ic_launcher_brown"
+99-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:427:13-53
+100            android:roundIcon="@mipmap/ic_launcher_brown"
+100-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:428:13-58
+101            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+101-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:429:13-64
+102            <intent-filter>
+102-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+103                <action android:name="android.intent.action.MAIN" />
+103-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+103-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+104
+105                <category android:name="android.intent.category.LAUNCHER" />
+105-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+105-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+106            </intent-filter>
+107        </activity-alias>
+108        <activity-alias
+108-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:409:9-421:26
+109            android:name="org.fossify.musicplayer.activities.SplashActivity.Deep_orange"
+109-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:410:13-66
+110            android:enabled="false"
+110-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:411:13-36
+111            android:exported="true"
+111-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:412:13-36
+112            android:icon="@mipmap/ic_launcher_deep_orange"
+112-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:413:13-59
+113            android:roundIcon="@mipmap/ic_launcher_deep_orange"
+113-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:414:13-64
+114            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+114-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:415:13-64
+115            <intent-filter>
+115-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+116                <action android:name="android.intent.action.MAIN" />
+116-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+116-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+117
+118                <category android:name="android.intent.category.LAUNCHER" />
+118-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+118-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+119            </intent-filter>
+120        </activity-alias>
+121        <activity-alias
+121-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:396:9-407:26
+122            android:name="org.fossify.musicplayer.activities.SplashActivity.Orange"
+122-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:397:13-61
+123            android:enabled="false"
+123-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:398:13-36
+124            android:exported="true"
+124-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:399:13-36
+125            android:icon="@mipmap/ic_launcher_orange"
+125-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:400:13-54
+126            android:roundIcon="@mipmap/ic_launcher_orange"
+126-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:401:13-59
+127            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+127-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:402:13-64
+128            <intent-filter>
+128-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+129                <action android:name="android.intent.action.MAIN" />
+129-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+129-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+130
+131                <category android:name="android.intent.category.LAUNCHER" />
+131-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+131-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+132            </intent-filter>
+133        </activity-alias>
+134        <activity-alias
+134-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:382:9-394:26
+135            android:name="org.fossify.musicplayer.activities.SplashActivity.Amber"
+135-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:383:13-60
+136            android:enabled="false"
+136-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:384:13-36
+137            android:exported="true"
+137-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:385:13-36
+138            android:icon="@mipmap/ic_launcher_amber"
+138-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:386:13-53
+139            android:roundIcon="@mipmap/ic_launcher_amber"
+139-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:387:13-58
+140            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+140-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:388:13-64
+141            <intent-filter>
+141-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+142                <action android:name="android.intent.action.MAIN" />
+142-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+142-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+143
+144                <category android:name="android.intent.category.LAUNCHER" />
+144-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+144-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+145            </intent-filter>
+146        </activity-alias>
+147        <activity-alias
+147-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:368:9-380:26
+148            android:name="org.fossify.musicplayer.activities.SplashActivity.Yellow"
+148-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:369:13-61
+149            android:enabled="false"
+149-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:370:13-36
+150            android:exported="true"
+150-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:371:13-36
+151            android:icon="@mipmap/ic_launcher_yellow"
+151-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:372:13-54
+152            android:roundIcon="@mipmap/ic_launcher_yellow"
+152-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:373:13-59
+153            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+153-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:374:13-64
+154            <intent-filter>
+154-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+155                <action android:name="android.intent.action.MAIN" />
+155-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+155-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+156
+157                <category android:name="android.intent.category.LAUNCHER" />
+157-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+157-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+158            </intent-filter>
+159        </activity-alias>
+160        <activity-alias
+160-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:354:9-366:26
+161            android:name="org.fossify.musicplayer.activities.SplashActivity.Lime"
+161-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:355:13-59
+162            android:enabled="false"
+162-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:356:13-36
+163            android:exported="true"
+163-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:357:13-36
+164            android:icon="@mipmap/ic_launcher_lime"
+164-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:358:13-52
+165            android:roundIcon="@mipmap/ic_launcher_lime"
+165-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:359:13-57
+166            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+166-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:360:13-64
+167            <intent-filter>
+167-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+168                <action android:name="android.intent.action.MAIN" />
+168-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+168-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+169
+170                <category android:name="android.intent.category.LAUNCHER" />
+170-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+170-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+171            </intent-filter>
+172        </activity-alias>
+173        <activity-alias
+173-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:340:9-352:26
+174            android:name="org.fossify.musicplayer.activities.SplashActivity.Light_green"
+174-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:341:13-66
+175            android:enabled="false"
+175-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:342:13-36
+176            android:exported="true"
+176-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:343:13-36
+177            android:icon="@mipmap/ic_launcher_light_green"
+177-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:344:13-59
+178            android:roundIcon="@mipmap/ic_launcher_light_green"
+178-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:345:13-64
+179            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+179-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:346:13-64
+180            <intent-filter>
+180-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+181                <action android:name="android.intent.action.MAIN" />
+181-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+181-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+182
+183                <category android:name="android.intent.category.LAUNCHER" />
+183-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+183-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+184            </intent-filter>
+185        </activity-alias>
+186        <activity-alias
+186-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:326:9-338:26
+187            android:name="org.fossify.musicplayer.activities.SplashActivity.Green"
+187-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:327:13-60
+188            android:enabled="true"
+188-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:328:13-35
+189            android:exported="true"
+189-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:329:13-36
+190            android:icon="@mipmap/ic_launcher"
+190-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:330:13-47
+191            android:roundIcon="@mipmap/ic_launcher"
+191-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:331:13-52
+192            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+192-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:332:13-64
+193            <intent-filter>
+193-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+194                <action android:name="android.intent.action.MAIN" />
+194-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+194-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+195
+196                <category android:name="android.intent.category.LAUNCHER" />
+196-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+196-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+197            </intent-filter>
+198        </activity-alias>
+199        <activity-alias
+199-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:312:9-324:26
+200            android:name="org.fossify.musicplayer.activities.SplashActivity.Teal"
+200-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:313:13-59
+201            android:enabled="false"
+201-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:314:13-36
+202            android:exported="true"
+202-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:315:13-36
+203            android:icon="@mipmap/ic_launcher_teal"
+203-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:316:13-52
+204            android:roundIcon="@mipmap/ic_launcher_teal"
+204-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:317:13-57
+205            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+205-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:318:13-64
+206            <intent-filter>
+206-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+207                <action android:name="android.intent.action.MAIN" />
+207-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+207-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+208
+209                <category android:name="android.intent.category.LAUNCHER" />
+209-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+209-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+210            </intent-filter>
+211        </activity-alias>
+212        <activity-alias
+212-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:298:9-310:26
+213            android:name="org.fossify.musicplayer.activities.SplashActivity.Cyan"
+213-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:299:13-59
+214            android:enabled="false"
+214-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:300:13-36
+215            android:exported="true"
+215-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:301:13-36
+216            android:icon="@mipmap/ic_launcher_cyan"
+216-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:302:13-52
+217            android:roundIcon="@mipmap/ic_launcher_cyan"
+217-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:303:13-57
+218            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+218-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:304:13-64
+219            <intent-filter>
+219-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+220                <action android:name="android.intent.action.MAIN" />
+220-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+220-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+221
+222                <category android:name="android.intent.category.LAUNCHER" />
+222-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+222-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+223            </intent-filter>
+224        </activity-alias>
+225        <activity-alias
+225-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:284:9-296:26
+226            android:name="org.fossify.musicplayer.activities.SplashActivity.Light_blue"
+226-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:285:13-65
+227            android:enabled="false"
+227-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:286:13-36
+228            android:exported="true"
+228-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:287:13-36
+229            android:icon="@mipmap/ic_launcher_light_blue"
+229-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:288:13-58
+230            android:roundIcon="@mipmap/ic_launcher_light_blue"
+230-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:289:13-63
+231            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+231-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:290:13-64
+232            <intent-filter>
+232-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+233                <action android:name="android.intent.action.MAIN" />
+233-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+233-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+234
+235                <category android:name="android.intent.category.LAUNCHER" />
+235-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+235-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+236            </intent-filter>
+237        </activity-alias>
+238        <activity-alias
+238-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:270:9-282:26
+239            android:name="org.fossify.musicplayer.activities.SplashActivity.Blue"
+239-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:271:13-59
+240            android:enabled="false"
+240-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:272:13-36
+241            android:exported="true"
+241-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:273:13-36
+242            android:icon="@mipmap/ic_launcher_blue"
+242-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:274:13-52
+243            android:roundIcon="@mipmap/ic_launcher_blue"
+243-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:275:13-57
+244            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+244-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:276:13-64
+245            <intent-filter>
+245-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+246                <action android:name="android.intent.action.MAIN" />
+246-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+246-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+247
+248                <category android:name="android.intent.category.LAUNCHER" />
+248-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+248-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+249            </intent-filter>
+250        </activity-alias>
+251        <activity-alias
+251-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:256:9-268:26
+252            android:name="org.fossify.musicplayer.activities.SplashActivity.Indigo"
+252-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:257:13-61
+253            android:enabled="false"
+253-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:258:13-36
+254            android:exported="true"
+254-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:259:13-36
+255            android:icon="@mipmap/ic_launcher_indigo"
+255-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:260:13-54
+256            android:roundIcon="@mipmap/ic_launcher_indigo"
+256-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:261:13-59
+257            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+257-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:262:13-64
+258            <intent-filter>
+258-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+259                <action android:name="android.intent.action.MAIN" />
+259-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+259-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+260
+261                <category android:name="android.intent.category.LAUNCHER" />
+261-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+261-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+262            </intent-filter>
+263        </activity-alias>
+264        <activity-alias
+264-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:242:9-254:26
+265            android:name="org.fossify.musicplayer.activities.SplashActivity.Deep_purple"
+265-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:243:13-66
+266            android:enabled="false"
+266-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:244:13-36
+267            android:exported="true"
+267-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:245:13-36
+268            android:icon="@mipmap/ic_launcher_deep_purple"
+268-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:246:13-59
+269            android:roundIcon="@mipmap/ic_launcher_deep_purple"
+269-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:247:13-64
+270            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+270-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:248:13-64
+271            <intent-filter>
+271-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+272                <action android:name="android.intent.action.MAIN" />
+272-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+272-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+273
+274                <category android:name="android.intent.category.LAUNCHER" />
+274-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+274-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+275            </intent-filter>
+276        </activity-alias>
+277        <activity-alias
+277-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:228:9-240:26
+278            android:name="org.fossify.musicplayer.activities.SplashActivity.Purple"
+278-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:229:13-61
+279            android:enabled="false"
+279-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:230:13-36
+280            android:exported="true"
+280-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:231:13-36
+281            android:icon="@mipmap/ic_launcher_purple"
+281-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:232:13-54
+282            android:roundIcon="@mipmap/ic_launcher_purple"
+282-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:233:13-59
+283            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+283-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:234:13-64
+284            <intent-filter>
+284-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+285                <action android:name="android.intent.action.MAIN" />
+285-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+285-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+286
+287                <category android:name="android.intent.category.LAUNCHER" />
+287-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+287-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+288            </intent-filter>
+289        </activity-alias>
+290        <activity-alias
+290-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:214:9-226:26
+291            android:name="org.fossify.musicplayer.activities.SplashActivity.Pink"
+291-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:215:13-59
+292            android:enabled="false"
+292-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:216:13-36
+293            android:exported="true"
+293-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:217:13-36
+294            android:icon="@mipmap/ic_launcher_pink"
+294-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:218:13-52
+295            android:roundIcon="@mipmap/ic_launcher_pink"
+295-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:219:13-57
+296            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+296-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:220:13-64
+297            <intent-filter>
+297-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+298                <action android:name="android.intent.action.MAIN" />
+298-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+298-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+299
+300                <category android:name="android.intent.category.LAUNCHER" />
+300-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+300-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+301            </intent-filter>
+302        </activity-alias>
+303        <activity-alias
+303-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:200:9-212:26
+304            android:name="org.fossify.musicplayer.activities.SplashActivity.Red"
+304-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:201:13-58
+305            android:enabled="false"
+305-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:202:13-36
+306            android:exported="true"
+306-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:203:13-36
+307            android:icon="@mipmap/ic_launcher_red"
+307-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:204:13-51
+308            android:roundIcon="@mipmap/ic_launcher_red"
+308-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:205:13-56
+309            android:targetActivity="org.fossify.musicplayer.activities.SplashActivity" >
+309-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:206:13-64
+310            <intent-filter>
+310-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:208:13-211:29
+311                <action android:name="android.intent.action.MAIN" />
+311-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:17-69
+311-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:209:25-66
+312
+313                <category android:name="android.intent.category.LAUNCHER" />
+313-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:17-77
+313-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:210:27-74
+314            </intent-filter>
+315        </activity-alias>
+316
+317        <activity
+317-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:51:9-55:47
+318            android:name="org.fossify.musicplayer.activities.MainActivity"
+318-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:52:13-52
+319            android:configChanges="orientation"
+319-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:53:13-48
+320            android:exported="true"
+320-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:54:13-36
+321            android:launchMode="singleTask" />
+321-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:55:13-44
+322        <activity
+322-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:57:9-65:20
+323            android:name="org.fossify.musicplayer.activities.WidgetConfigureActivity"
+323-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:58:13-63
+324            android:exported="true"
+324-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:59:13-36
+325            android:screenOrientation="portrait"
+325-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:60:13-49
+326            android:theme="@style/MyWidgetConfigTheme" >
+326-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:61:13-55
+327            <intent-filter>
+327-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:62:13-64:29
+328                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+328-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:63:17-87
+328-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:63:25-84
+329            </intent-filter>
+330        </activity>
+331        <activity
+331-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:67:9-72:69
+332            android:name="org.fossify.commons.activities.AboutActivity"
+332-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:68:13-72
+333            android:configChanges="orientation"
+333-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:69:13-48
+334            android:exported="false"
+334-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:70:13-37
+335            android:label="@string/about"
+335-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:71:13-42
+336            android:parentActivityName="org.fossify.musicplayer.activities.MainActivity" />
+336-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:72:13-66
+337        <activity
+337-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:74:9-79:73
+338            android:name="org.fossify.commons.activities.CustomizationActivity"
+338-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:75:13-80
+339            android:configChanges="orientation"
+339-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:76:13-48
+340            android:exported="false"
+340-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:77:13-37
+341            android:label="@string/customize_colors"
+341-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:78:13-53
+342            android:parentActivityName="org.fossify.musicplayer.activities.SettingsActivity" />
+342-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:79:13-70
+343        <activity
+343-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:81:9-92:20
+344            android:name="org.fossify.musicplayer.activities.SettingsActivity"
+344-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:82:13-56
+345            android:configChanges="orientation"
+345-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:83:13-48
+346            android:exported="true"
+346-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:84:13-36
+347            android:label="@string/settings"
+347-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:85:13-45
+348            android:parentActivityName="org.fossify.musicplayer.activities.MainActivity" >
+348-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:86:13-66
+349            <intent-filter>
+349-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:88:13-91:29
+350                <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
+350-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:89:17-88
+350-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:89:25-85
+351
+352                <category android:name="android.intent.category.DEFAULT" />
+352-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:90:17-76
+352-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:90:27-73
+353            </intent-filter>
+354        </activity>
+355        <activity
+355-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:94:9-99:73
+356            android:name="org.fossify.musicplayer.activities.ExcludedFoldersActivity"
+356-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:95:13-63
+357            android:configChanges="orientation"
+357-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:96:13-48
+358            android:exported="false"
+358-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:97:13-37
+359            android:label="@string/excluded_folders"
+359-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:98:13-53
+360            android:parentActivityName="org.fossify.musicplayer.activities.SettingsActivity" />
+360-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:99:13-70
+361        <activity
+361-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:101:9-106:69
+362            android:name="org.fossify.musicplayer.activities.EqualizerActivity"
+362-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:102:13-57
+363            android:configChanges="orientation"
+363-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:103:13-48
+364            android:exported="false"
+364-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:104:13-37
+365            android:label="@string/equalizer"
+365-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:105:13-46
+366            android:parentActivityName="org.fossify.musicplayer.activities.MainActivity" />
+366-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:106:13-66
+367        <activity
+367-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:108:9-113:69
+368            android:name="org.fossify.musicplayer.activities.AlbumsActivity"
+368-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:109:13-77
+369            android:configChanges="orientation"
+369-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:110:13-48
+370            android:exported="false"
+370-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:111:13-37
+371            android:label="@string/artist"
+371-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:112:13-43
+372            android:parentActivityName="org.fossify.musicplayer.activities.MainActivity" />
+372-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:113:13-66
+373        <activity
+373-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:115:9-120:94
+374            android:name="org.fossify.musicplayer.activities.TracksActivity"
+374-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:116:13-54
+375            android:configChanges="orientation"
+375-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:117:13-48
+376            android:exported="false"
+376-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:118:13-37
+377            android:label="@string/artist"
+377-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:119:13-43
+378            android:parentActivityName="org.fossify.musicplayer.activities.AlbumsActivity" />
+378-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:120:13-91
+379        <activity
+379-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:122:9-151:20
+380            android:name="org.fossify.musicplayer.activities.TrackActivity"
+380-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:123:13-53
+381            android:configChanges="orientation"
+381-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:124:13-48
+382            android:exported="true"
+382-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:125:13-36
+383            android:parentActivityName="org.fossify.musicplayer.activities.MainActivity"
+383-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:126:13-66
+384            android:theme="@style/TranslucentTheme" >
+384-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:127:13-52
+385            <intent-filter>
+385-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:129:13-138:29
+386                <action android:name="android.intent.action.VIEW" />
+386-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:130:17-69
+386-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:130:25-66
+387
+388                <category android:name="android.intent.category.DEFAULT" />
+388-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:90:17-76
+388-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:90:27-73
+389
+390                <data android:scheme="content" />
+390-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+390-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:23-47
+391                <data android:mimeType="audio/*" />
+391-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+391-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+392                <data android:mimeType="application/ogg" />
+392-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+392-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+393                <data android:mimeType="application/x-ogg" />
+393-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+393-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+394                <data android:mimeType="application/itunes" />
+394-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+394-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+395            </intent-filter>
+396            <intent-filter>
+396-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:140:13-149:29
+397                <action android:name="android.intent.action.VIEW" />
+397-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:130:17-69
+397-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:130:25-66
+398
+399                <category android:name="android.intent.category.DEFAULT" />
+399-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:90:17-76
+399-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:90:27-73
+400
+401                <data android:scheme="file" />
+401-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+401-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:23-47
+402                <data android:mimeType="audio/*" />
+402-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+402-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+403                <data android:mimeType="application/ogg" />
+403-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+403-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+404                <data android:mimeType="application/x-ogg" />
+404-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+404-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+405                <data android:mimeType="application/itunes" />
+405-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+405-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+406            </intent-filter>
+407        </activity>
+408        <activity
+408-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:153:9-158:70
+409            android:name="org.fossify.musicplayer.activities.QueueActivity"
+409-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:154:13-53
+410            android:configChanges="orientation"
+410-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:155:13-48
+411            android:exported="false"
+411-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:156:13-37
+412            android:label="@string/track_queue"
+412-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:157:13-48
+413            android:parentActivityName="org.fossify.musicplayer.activities.TrackActivity" />
+413-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:158:13-67
+414
+415        <service
+415-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:160:9-168:19
+416            android:name="org.fossify.musicplayer.playback.PlaybackService"
+416-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:161:13-53
+417            android:exported="true"
+417-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:162:13-36
+418            android:foregroundServiceType="mediaPlayback" >
+418-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:163:13-58
+419            <intent-filter>
+419-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:164:13-167:29
+420                <action android:name="androidx.media3.session.MediaLibraryService" />
+420-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:165:17-86
+420-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:165:25-83
+421                <action android:name="android.media.browse.MediaBrowserService" />
+421-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:166:17-83
+421-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:166:25-80
+422            </intent-filter>
+423        </service>
+424
+425        <receiver
+425-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:170:9-180:20
+426            android:name="org.fossify.musicplayer.helpers.MyWidgetProvider"
+426-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:171:13-53
+427            android:exported="true"
+427-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:172:13-36
+428            android:icon="@drawable/img_widget_preview" >
+428-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:173:13-56
+429            <intent-filter>
+429-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:174:13-176:29
+430                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+430-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:175:17-84
+430-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:175:25-81
+431            </intent-filter>
+432
+433            <meta-data
+433-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:177:13-179:55
+434                android:name="android.appwidget.provider"
+434-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:178:17-58
+435                android:resource="@xml/widget_info" />
+435-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:179:17-52
+436        </receiver>
+437        <receiver
+437-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:182:9-188:20
+438            android:name="androidx.media3.session.MediaButtonReceiver"
+438-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:183:13-71
+439            android:exported="true" >
+439-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:184:13-36
+440            <intent-filter>
+440-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:185:13-187:29
+441                <action android:name="android.intent.action.MEDIA_BUTTON" />
+441-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:186:17-77
+441-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:186:25-74
+442            </intent-filter>
+443        </receiver>
+444
+445        <provider
+445-->INJECTED
+446            android:name="androidx.core.content.FileProvider"
+446-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:191:13-62
+447            android:authorities="org.fossify.musicplayer.debug.provider"
+447-->INJECTED
+448            android:exported="false"
+448-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:193:13-37
+449            android:grantUriPermissions="true" >
+449-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:194:13-47
+450            <meta-data
+450-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:195:13-197:58
+451                android:name="android.support.FILE_PROVIDER_PATHS"
+451-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:196:17-67
+452                android:resource="@xml/provider_paths" />
+452-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:197:17-55
+453        </provider>
+454        <provider
+454-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:34:9-42:20
+455            android:name="androidx.startup.InitializationProvider"
+455-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:35:13-67
+456            android:authorities="org.fossify.musicplayer.debug.androidx-startup"
+456-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:36:13-68
+457            android:exported="false" >
+457-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:37:13-37
+458            <meta-data
+458-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:39:13-41:52
+459                android:name="org.fossify.commons.helpers.FileSizeFormatterInitializer"
+459-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:40:17-88
+460                android:value="androidx.startup" />
+460-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:41:17-49
+461            <meta-data
+461-->[androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+462                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+462-->[androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:30:17-75
+463                android:value="androidx.startup" />
+463-->[androidx.emoji2:emoji2:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/727ba424390472683834fadb01dd6ac0/transformed/jetified-emoji2-1.4.0/AndroidManifest.xml:31:17-49
+464            <meta-data
+464-->[androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+465                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+465-->[androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+466                android:value="androidx.startup" />
+466-->[androidx.lifecycle:lifecycle-process:2.10.0] /home/runner/.gradle/caches/9.9.1/transforms/003b8727c86d556be1378defa9611a08/transformed/jetified-lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+467            <meta-data
+467-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+468                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+468-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+469                android:value="androidx.startup" />
+469-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+470        </provider>
+471
+472        <activity
+472-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:44:9-49:89
+473            android:name="org.fossify.commons.activities.ContributorsActivity"
+473-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:45:13-79
+474            android:configChanges="orientation"
+474-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:46:13-48
+475            android:exported="false"
+475-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:47:13-37
+476            android:label="@string/contributors"
+476-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:48:13-49
+477            android:parentActivityName="org.fossify.commons.activities.AboutActivity" />
+477-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:49:13-86
+478        <activity
+478-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:50:9-55:89
+479            android:name="org.fossify.commons.activities.FAQActivity"
+479-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:51:13-70
+480            android:configChanges="orientation"
+480-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:52:13-48
+481            android:exported="false"
+481-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:53:13-37
+482            android:label="@string/frequently_asked_questions"
+482-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:54:13-63
+483            android:parentActivityName="org.fossify.commons.activities.AboutActivity" />
+483-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:55:13-86
+484        <activity
+484-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:56:9-61:89
+485            android:name="org.fossify.commons.activities.LicenseActivity"
+485-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:57:13-74
+486            android:configChanges="orientation"
+486-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:58:13-48
+487            android:exported="false"
+487-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:59:13-37
+488            android:label="@string/third_party_licences"
+488-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:60:13-57
+489            android:parentActivityName="org.fossify.commons.activities.AboutActivity" />
+489-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:61:13-86
+490        <activity
+490-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:62:9-67:62
+491            android:name="org.fossify.commons.activities.ManageBlockedNumbersActivity"
+491-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:63:13-87
+492            android:configChanges="orientation"
+492-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:64:13-48
+493            android:enableOnBackInvokedCallback="true"
+493-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:65:13-55
+494            android:exported="false"
+494-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:66:13-37
+495            android:label="@string/manage_blocked_numbers" />
+495-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:67:13-59
+496        <activity
+496-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:68:9-71:57
+497            android:name="org.fossify.commons.activities.DonationActivity"
+497-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:69:13-75
+498            android:exported="false"
+498-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:70:13-37
+499            android:label="@string/donate_to_fossify" />
+499-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:71:13-54
+500        <activity
+500-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:72:9-74:40
+501            android:name="org.fossify.commons.activities.AppLockActivity"
+501-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:73:13-74
+502            android:exported="false" />
+502-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:74:13-37
+503
+504        <receiver
+504-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:76:9-83:20
+505            android:name="org.fossify.commons.receivers.FossifyBroadcastReceiver"
+505-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:77:13-82
+506            android:exported="true" >
+506-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:78:13-36
+507            <intent-filter>
+507-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:80:13-82:29
+508                <action android:name="org.fossify.android.GLOBAL_CONFIG_UPDATED" />
+508-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:81:17-84
+508-->[org.fossify:commons:7.1.3] /home/runner/.gradle/caches/9.9.1/transforms/8804e300d749c0820a60f8396a3963fe/transformed/jetified-commons-7.1.3/AndroidManifest.xml:81:25-81
+509            </intent-filter>
+510        </receiver> <!-- TODO: b/510644544 - Remove this workaround once minSdk is 38 -->
+511        <activity
+511-->[androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:25:9-43:20
+512            android:name="androidx.media3.session.BluetoothValidationActivity"
+512-->[androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:26:13-79
+513            android:excludeFromRecents="true"
+513-->[androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:27:13-46
+514            android:exported="true"
+514-->[androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:28:13-36
+515            android:noHistory="true"
+515-->[androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:29:13-37
+516            android:permission="android.permission.BLUETOOTH_PRIVILEGED"
+516-->[androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:30:13-73
+517            android:theme="@android:style/Theme.NoDisplay" >
+517-->[androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:31:13-59
+518            <intent-filter>
+518-->[androidx.media3:media3-session:1.11.1] /home/runner/.gradle/caches/9.9.1/transforms/5aa194a2cac3e22502722cf25ef24133/transformed/jetified-media3-session-1.11.1/AndroidManifest.xml:32:13-42:29
+519
+520                <!-- Omit CATEGORY_DEFAULT to avoid listing this app as a generic audio app. -->
+521                <action android:name="android.intent.action.VIEW" />
+521-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:130:17-69
+521-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:130:25-66
+522
+523                <data android:scheme="content" />
+523-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+523-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:23-47
+524                <data android:host="media" />
+524-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+525                <!-- Satisfies the probe used in Bluetooths's MediaPlayerList.java on API 36 and 37. -->
+526                <data android:pathPrefix="/internal/audio/media/" />
+526-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+527                <data android:mimeType="audio/*" />
+527-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:133:17-50
+527-->/home/runner/work/musica-oficial/musica-oficial/app/src/main/AndroidManifest.xml:134:23-49
+528            </intent-filter>
+529        </activity>
+530
+531        <service
+531-->[androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:24:9-28:63
+532            android:name="androidx.room.MultiInstanceInvalidationService"
+532-->[androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:25:13-74
+533            android:directBootAware="true"
+533-->[androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:26:13-43
+534            android:exported="false" />
+534-->[androidx.room:room-runtime-android:2.8.5] /home/runner/.gradle/caches/9.9.1/transforms/471dd37f5c60b2f67622250253d9fc68/transformed/jetified-room-runtime/AndroidManifest.xml:27:13-37
+535
+536        <receiver
+536-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+537            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+537-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+538            android:directBootAware="false"
+538-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+539            android:enabled="true"
+539-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+540            android:exported="true"
+540-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+541            android:permission="android.permission.DUMP" >
+541-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+542            <intent-filter>
+542-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+543                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+543-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+543-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+544            </intent-filter>
+545            <intent-filter>
+545-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+546                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+546-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+546-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+547            </intent-filter>
+548            <intent-filter>
+548-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+549                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+549-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+549-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+550            </intent-filter>
+551            <intent-filter>
+551-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+552                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+552-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+552-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/runner/.gradle/caches/9.9.1/transforms/65fb97986ada73b68f9c5268792ea089/transformed/jetified-profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+553            </intent-filter>
+554        </receiver>
+555    </application>
+556
+557</manifest>

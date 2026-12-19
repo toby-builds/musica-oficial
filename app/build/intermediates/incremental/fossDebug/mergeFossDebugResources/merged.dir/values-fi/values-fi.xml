@@ -1,0 +1,1356 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools" xmlns:ns2="urn:oasis:names:tc:xliff:document:1.2">
+    <plurals name="albums_plural">
+        <item quantity="one">%d Albumi</item>
+        <item quantity="other">%d Albumia</item>
+    </plurals>
+    <plurals name="by_days">
+        <item quantity="one">%d:llä päivällä</item>
+        <item quantity="other">%d päivällä</item>
+    </plurals>
+    <plurals name="by_hours">
+        <item quantity="one">%d:llä tunnilla</item>
+        <item quantity="other">%d tunnilla</item>
+    </plurals>
+    <plurals name="by_minutes">
+        <item quantity="one">%d:llä minuutilla</item>
+        <item quantity="other">%d minuutilla</item>
+    </plurals>
+    <plurals name="by_months">
+        <item quantity="one">%d:llä kuukaudella</item>
+        <item quantity="other">%d kuukaudella</item>
+    </plurals>
+    <plurals name="by_seconds">
+        <item quantity="one">%d:llä sekunnilla</item>
+        <item quantity="other">%d sekunnilla</item>
+    </plurals>
+    <plurals name="by_weeks">
+        <item quantity="one">%d:llä viikolla</item>
+        <item quantity="other">%d viikolla</item>
+    </plurals>
+    <plurals name="by_years">
+        <item quantity="one">%d:llä vuodella</item>
+        <item quantity="other">%d vuodella</item>
+    </plurals>
+    <plurals name="column_counts">
+        <item quantity="one">%d sarake</item>
+        <item quantity="other">%d saraketta</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d päivä</item>
+        <item quantity="other">%d päivää</item>
+    </plurals>
+    <plurals name="days_before">
+        <item quantity="one">%d päivä aikaisemmin</item>
+        <item quantity="other">%d päivää aikaisemmin</item>
+    </plurals>
+    <plurals name="delete_contacts">
+        <item quantity="one">%d kohteen</item>
+        <item quantity="other">%d kohdetta</item>
+    </plurals>
+    <plurals name="delete_items">
+        <item quantity="one">%d kohteen</item>
+        <item quantity="other">%d kohdetta</item>
+    </plurals>
+    <plurals name="delete_warning">
+        <item quantity="one">VAROITUS: Olet poistamassa %d kansion</item>
+        <item quantity="other">VAROITUS: Olet poistamassa %d kansiota</item>
+    </plurals>
+    <plurals name="deleting_items">
+        <item quantity="one">Poistetaan %d kohde</item>
+        <item quantity="other">Poistetaan %d kohdetta</item>
+    </plurals>
+    <plurals name="files_saved">
+        <item quantity="one">Tiedosto tallennettu onnistuneesti</item>
+        <item quantity="other">Tiedostot tallennettu onnistuneesti</item>
+    </plurals>
+    <plurals name="hours">
+        <item quantity="one">%d tunti</item>
+        <item quantity="other">%d tuntia</item>
+    </plurals>
+    <plurals name="hours_before">
+        <item quantity="one">%d tunti aikaisemmin</item>
+        <item quantity="other">%d tuntia aikaisemmin</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="one">%d:ssä päivässä</item>
+        <item quantity="other">%d päivässä</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="one">%d:ssä tunnissa</item>
+        <item quantity="other">%d tunnissa</item>
+    </plurals>
+    <plurals name="in_minutes">
+        <item quantity="one">%d:ssä minuutissa</item>
+        <item quantity="other">%d minuutissa</item>
+    </plurals>
+    <plurals name="in_months">
+        <item quantity="one">%d:ssä kuukaudessa</item>
+        <item quantity="other">%d kuukaudessa</item>
+    </plurals>
+    <plurals name="in_seconds">
+        <item quantity="one">%d:ssä sekunnissa</item>
+        <item quantity="other">%d sekunnissa</item>
+    </plurals>
+    <plurals name="in_weeks">
+        <item quantity="one">%d:ssä viikossa</item>
+        <item quantity="other">%d viikossa</item>
+    </plurals>
+    <plurals name="in_years">
+        <item quantity="one">%d:ssä vuodessa</item>
+        <item quantity="other">%d vuodessa</item>
+    </plurals>
+    <plurals name="items">
+        <item quantity="one">%d kohde</item>
+        <item quantity="other">%d kohdetta</item>
+    </plurals>
+    <plurals name="minutes">
+        <item quantity="one">%d minuutti</item>
+        <item quantity="other">%d minuuttia</item>
+    </plurals>
+    <plurals name="minutes_before">
+        <item quantity="one">%d minuutti aikaisemmin</item>
+        <item quantity="other">%d minuuttia aikaisemmin</item>
+    </plurals>
+    <plurals name="months">
+        <item quantity="one">%d kuukausi</item>
+        <item quantity="other">%d kuukautta</item>
+    </plurals>
+    <plurals name="months_before">
+        <item quantity="one">%d kuukausi aikaisemmin</item>
+        <item quantity="other">%d kuukautta aikaisemmin</item>
+    </plurals>
+    <plurals name="moving_items_into_bin">
+        <item quantity="one">Siirretään %d kohde roskakoriin</item>
+        <item quantity="other">Siirretään %d kohdetta roskakoriin</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+    <item quantity="one">%d uusi ilmoitus</item>
+    <item quantity="other">%d uutta ilmoitusta</item>
+  </plurals>
+    <plurals name="row_counts">
+        <item quantity="one">%d rivi</item>
+        <item quantity="other">%d riviä</item>
+    </plurals>
+    <plurals name="seconds">
+        <item quantity="one">%d sekunti</item>
+        <item quantity="other">%d sekuntia</item>
+    </plurals>
+    <plurals name="seconds_before">
+        <item quantity="one">%d sekunti aikaisemmin</item>
+        <item quantity="other">%d sekuntia aikaisemmin</item>
+    </plurals>
+    <plurals name="tracks_plural">
+        <item quantity="one">%d Kappale</item>
+        <item quantity="other">%d Kappaletta</item>
+    </plurals>
+    <plurals name="trial_expires_days">
+        <item quantity="one">Kokeilujaksosi päättyy %d päivän kuluttua.</item>
+        <item quantity="other">Kokeilujaksosi päättyy %d päivän kuluttua.</item>
+    </plurals>
+    <plurals name="weeks">
+        <item quantity="one">%d viikko</item>
+        <item quantity="other">%d viikkoa</item>
+    </plurals>
+    <plurals name="weeks_before">
+        <item quantity="one">%d viikko aikaisemmin</item>
+        <item quantity="other">%d viikkoa aikaisemmin</item>
+    </plurals>
+    <plurals name="years">
+        <item quantity="one">%d vuosi</item>
+        <item quantity="other">%d vuotta</item>
+    </plurals>
+    <plurals name="years_before">
+        <item quantity="one">%d vuosi aikaisemmin</item>
+        <item quantity="other">%d vuotta aikaisemmin</item>
+    </plurals>
+    <string msgid="5976598919945601918" name="abc_action_bar_home_description">"Siirry etusivulle"</string>
+    <string msgid="8388173803310557296" name="abc_action_bar_up_description">"Siirry ylös"</string>
+    <string msgid="3937310113216875497" name="abc_action_menu_overflow_description">"Lisäasetukset"</string>
+    <string msgid="4692188335987374352" name="abc_action_mode_done">"Valmis"</string>
+    <string msgid="1189761859438369441" name="abc_activity_chooser_view_see_all">"Näytä kaikki"</string>
+    <string msgid="2165779757652331008" name="abc_activitychooserview_choose_application">"Valitse sovellus"</string>
+    <string msgid="4215997306490295099" name="abc_capital_off">"POIS PÄÄLTÄ"</string>
+    <string msgid="884982626291842264" name="abc_capital_on">"PÄÄLLÄ"</string>
+    <string msgid="8833365367933412986" name="abc_menu_alt_shortcut_label">"Alt+"</string>
+    <string msgid="2223301931652355242" name="abc_menu_ctrl_shortcut_label">"Ctrl+"</string>
+    <string msgid="838001238306846836" name="abc_menu_delete_shortcut_label">"delete"</string>
+    <string msgid="7986526966204849475" name="abc_menu_enter_shortcut_label">"enter"</string>
+    <string msgid="375214403600139847" name="abc_menu_function_shortcut_label">"Fn+"</string>
+    <string msgid="4192209724446364286" name="abc_menu_meta_shortcut_label">"Meta+"</string>
+    <string msgid="4741552369836443843" name="abc_menu_shift_shortcut_label">"Vaihto+"</string>
+    <string msgid="5473865519181928982" name="abc_menu_space_shortcut_label">"välilyönti"</string>
+    <string msgid="6180552449598693998" name="abc_menu_sym_shortcut_label">"Sym+"</string>
+    <string msgid="5520303668377388990" name="abc_prepend_shortcut_label">"Valikko+"</string>
+    <string msgid="7208076849092622260" name="abc_search_hint">"Haku…"</string>
+    <string msgid="3741173234950517107" name="abc_searchview_description_clear">"Tyhjennä kysely"</string>
+    <string msgid="693312494995508443" name="abc_searchview_description_query">"Hakukysely"</string>
+    <string msgid="3417662926640357176" name="abc_searchview_description_search">"Haku"</string>
+    <string msgid="1486535517437947103" name="abc_searchview_description_submit">"Lähetä kysely"</string>
+    <string msgid="2293578557972875415" name="abc_searchview_description_voice">"Puhehaku"</string>
+    <string msgid="8875138169939072951" name="abc_shareactionprovider_share_with">"Jaa…"</string>
+    <string msgid="9055268688411532828" name="abc_shareactionprovider_share_with_application">"Jaa: <ns2:g id="APPLICATION_NAME">%s</ns2:g>"</string>
+    <string msgid="1656852541809559762" name="abc_toolbar_collapse_description">"Tiivistä"</string>
+    <string name="about">Tietoa</string>
+    <string name="about_footer">Tehty ❤️:llä Slovakiassa</string>
+    <string name="accent_color_black_and_white">Mustavalkoisen teeman aksenttiväri</string>
+    <string name="accent_color_white">Valkoisen teeman aksenttiväri</string>
+    <string name="access_storage_prompt">Anna sovellukselle käyttöoikeus kaikkiin tiedoistoihin, muutoin se ei välttämättä toimi.</string>
+    <string name="add_a_blocked_number">Lisää estetty numero</string>
+    <string name="add_blocked_number_helper_text">Anna numero tai kuvio (esim. *12345*, +1*8888) estääksesi kaikki puhelut ja viestit kuvion mukaisista numeroista.</string>
+    <string name="add_contact">Lisää yhteystieto</string>
+    <string name="add_favorites">Lisää suosikkeja</string>
+    <string name="add_file_to_playlist">Lisää tiedosto soittolistaan</string>
+    <string name="add_fingerprint">Lisää sormenjälki</string>
+    <string name="add_folder_to_playlist">Lisää kansio soittolistaan</string>
+    <string name="add_new_sound">Lisää uusi ääni</string>
+    <string name="add_number_to_contact">Lisää numero yhteystietoihin</string>
+    <string name="add_password">Lisää salasana</string>
+    <string name="add_to_existing_contact">Lisää olemassa olevaan yhteystietoon</string>
+    <string name="add_to_favorites">Lisää suosikkeihin</string>
+    <string name="add_to_playlist">Lisää soittolistaan</string>
+    <string name="add_to_queue">Lisää jonoon</string>
+    <string name="additional_info">Lisätietoa</string>
+    <string name="alarm">Herätys</string>
+    <string name="alarm_goes_off_in">Aikaa hälytykseen:\n%s</string>
+    <string name="alarm_warning">Varmista että hälytys toimii ennenkuin turvaudut siihen. Se voi toimia virheellisesti laitteesi virransäästötoiminnoista riippuen.</string>
+    <string name="album">Albumi</string>
+    <string name="album_count">Albumien määrä</string>
+    <string name="albums">Albumit</string>
+    <string name="all_fossify_apps">Kaikki Fossify sovellukset</string>
+    <string name="all_songs">Kaikki kappaleet</string>
+    <string name="all_songs_cannot_be_deleted">\'Kaikki kappaleet\' soittolistaa ei voi poistaa</string>
+    <string name="all_tracks">Kaikki kappaleet</string>
+    <string name="allow_access_more_media">Salli median käyttö</string>
+    <string name="allow_alarm_scheduled_messages">Salli sovelluksen käyttöoikeus sisäisiin hälytyksiin, jotta ajastettuja viestejä voidaan lähettää.</string>
+    <string name="allow_alarm_sleep_timer">Sovellus tarvitsee pääsyn hälytyksiin. Muutoin hälytystä ei voi kytkeä pois päältä uniajastimen ajan loputtua.</string>
+    <string name="allow_full_screen_notifications_incoming_calls">Salli sovelluksen koko näytön ilmoitusten näyttäminen; muuten osa tulevista puheluista saattaa jäädä näyttämättä.</string>
+    <string name="allow_full_screen_notifications_reminders">Salli sovelluksen koko näytön ilmoitusten näyttäminen; muuten osa ilmoituksista saattaa jäädä näyttämättä.</string>
+    <string name="allow_location_permission">Salli sovelluksen sijainnin käyttö.</string>
+    <string name="allow_notifications_files">Salli sovelluksen ilmoitusten näyttäminen, jotta voit nähdä edistymispalkin.</string>
+    <string name="allow_notifications_incoming_calls">Salli sovelluksen ilmoitusten näyttäminen, jotta tulevat puhelut voidaan näyttää.</string>
+    <string name="allow_notifications_incoming_messages">Salli sovelluksen ilmoitusten näyttäminen, jotta viestit voidaan näyttää.</string>
+    <string name="allow_notifications_music_player">Salli sovelluksen ilmoitusten näyttäminen, jotta kappaleita voidaan toistaa.</string>
+    <string name="allow_notifications_reminders">Muistutusten näyttäminen vaatii, että sallit sovelluksen ilmoitusten näyttämisen.</string>
+    <string name="allow_notifications_voice_recorder">Salli sovelluksen ilmoitusten näyttäminen, jotta ääntä voidaan nauhoittaa.</string>
+    <string name="altitude">Korkeus</string>
+    <string name="always">Aina</string>
+    <string name="an_error_occurred">Tapahtui virhe: %s</string>
+    <string name="android_lame_title">AndroidLame (mp3-kooderi)</string>
+    <string name="anniversary">Vuosipäivä</string>
+    <string name="apng_title">APNG Android (animoitu WebP-tuki)</string>
+    <string name="app_corrupt">App korruptoitunut</string>
+    <string name="app_icon_color">Sovelluksen ikonin väri</string>
+    <string name="app_icon_color_warning">Varoitus: Tietyt käynnistimet eivät välttämättä käsittele mukautettuja sovelluskuvakkeita oikein. Mikäli kuvake katoaa, yritä käynnistää sovellus Google Play:n tai sovelman kautta. Käynnistyksen jälkeen, palauta kuvakkeen vihreä väri #106D1F. Joissain tapauksissa sovelluksen uudelleenasennus voi olla tarpeen.</string>
+    <string name="app_launcher_name">Toby Music</string>
+    <string name="app_launcher_short">Sovelluskäynnistin</string>
+    <string name="app_on_sd_card">Sovellus on asennettu muistikortille, jonka vuoksi pienoissovellukset eivät ole käytettävissä. Niitä ei näytetä pienoissovellusten listalla. Kyseessä on järjestelmän rajoitus, joten jos haluat käyttää pienoissovelluksia, siirrä sovellus takaisin sisäiseen tallennustilaan.</string>
+    <string name="app_version">Sovelluksen versio: %s</string>
+    <string name="append">Lisää nimeen \'_1\'</string>
+    <string name="append_filenames">Lisää tekstiä tiedostonimien taakse</string>
+    <string name="apply_to_all">Käytä kaikkiin</string>
+    <string name="apply_to_all_apps">Ota värit käyttöön kaikissa Fossify-sovelluksissa</string>
+    <string name="april">Huhtikuu</string>
+    <string name="april_short">Huh</string>
+    <string name="are_you_sure_delete">Haluatko varmasti poistaa tämän kohteen?</string>
+    <string name="are_you_sure_recycle_bin">Haluatko varmasti siirtää tämän kohteen roskakoriin?</string>
+    <string name="artist">Esittäjä</string>
+    <string name="artist_name">Artistin Nimi</string>
+    <string name="artists">Artistit</string>
+    <string name="ascending">Nouseva</string>
+    <string name="at_start">Alussa</string>
+    <string name="audio">Ääni</string>
+    <string name="audio_record_view_title">Audio Record View (äänen visualisointi)</string>
+    <string name="august">Elokuu</string>
+    <string name="august_short">Elo</string>
+    <string name="authenticate">Tunnistaudu</string>
+    <string name="authentication_blocked">Kirjautuminen estetty, yritä myöhemmin uudelleen</string>
+    <string name="authentication_failed">Kirjautuminen epäonnistui</string>
+    <string name="auto_light_dark_theme">Automaattinen vaalea / tumma</string>
+    <string name="auto_theme">Automaattinen</string>
+    <string msgid="389117264260014992" name="autofill">"Automaattinen täyttö"</string>
+    <string name="autofittextview_title">AutoFitTextView (tekstin koon muutos)</string>
+    <string name="back">Takaisin</string>
+    <string name="background_color">Taustaväri</string>
+    <string name="backups">Varmuuskopiot</string>
+    <string name="before_asking_question">Ennen kuin esität kysymyksen, luethan ensin</string>
+    <string name="before_asking_question_read_faq">Ennen kysymyksen esittämistä varmista, löytyykö vastaus asetuksista tai usein kysytyistä kysymyksistä (Frequently Asked Questions).</string>
+    <string msgid="2102429900219199821" name="biometric_or_screen_lock_prompt_message">"Jatka biometriikan tai näytön lukituksen avulla"</string>
+    <string msgid="1160635338192065472" name="biometric_prompt_message">"Jatka biometriikan avulla"</string>
+    <string name="biometrics">Biometria</string>
+    <string name="birthday">Syntymäpäivä</string>
+    <string name="black_white">Musta &amp; Valkoinen</string>
+    <string name="block_confirmation">Haluatko varmasti estää numeron \"%s\"?</string>
+    <string name="block_contact">Estä yhteystieto</string>
+    <string name="block_contact_fail">Yhteystietoa ei voitu estää</string>
+    <string name="block_contact_success">Yhteystieto estetty</string>
+    <string name="block_hidden_calls">Estä puhelut piilotetuista numeroista</string>
+    <string name="block_hidden_messages">Estä viestit piilotetuista numeroista</string>
+    <string name="block_number">Estä numero</string>
+    <string name="block_numbers">Estä numeroita</string>
+    <string name="block_unknown_calls">Estä puhelut numeroista, jotka eivät ole yhteystiedoissa</string>
+    <string name="block_unknown_messages">Estä viestit numeroista, jotka eivät ole yhteystiedoissa</string>
+    <string name="blocked_numbers">Estetyt numerot</string>
+    <string name="bottom_navigation_bar_color">Alapalkin väri</string>
+    <string name="bottomsheet_action_collapse">Tiivistä</string>
+    <string name="bottomsheet_action_collapse_description">Tiivistä alapaneeli</string>
+    <string name="bottomsheet_action_expand">Laajenna</string>
+    <string name="bottomsheet_action_expand_description">Laajenna alapaneeli</string>
+    <string name="bottomsheet_action_expand_halfway">Laajenna puoliväliin</string>
+    <string name="bottomsheet_action_half_expand_description">Laajenna alapaneeli puoliksi</string>
+    <string name="bottomsheet_drag_handle_content_description">Vetokahva</string>
+    <string name="bottomsheet_state_collapsed">Tiivistetty</string>
+    <string name="bottomsheet_state_expanded">Laajennettu</string>
+    <string name="bottomsheet_state_half_expanded">Puoliksi laajennettu</string>
+    <string name="calculator_short">Laskin</string>
+    <string name="calendar_short">Kalenteri</string>
+    <string name="call">Soita</string>
+    <string name="call_contact">Soita</string>
+    <string name="call_from_sim_1">Soita SIM 1-kortilla</string>
+    <string name="call_from_sim_2">Soita SIM 2-kortilla</string>
+    <string name="call_history_tab">Puheluhistoria</string>
+    <string msgid="881409763997275156" name="call_notification_answer_action">"Vastaa"</string>
+    <string msgid="8793775615905189152" name="call_notification_answer_video_action">"Video"</string>
+    <string msgid="3229508546291798546" name="call_notification_decline_action">"Hylkää"</string>
+    <string msgid="2659457946726154263" name="call_notification_hang_up_action">"Lopeta puhelu"</string>
+    <string msgid="6107532579223922871" name="call_notification_incoming_text">"Saapuva puhelu"</string>
+    <string msgid="8623827134497363134" name="call_notification_ongoing_text">"Käynnissä oleva puhelu"</string>
+    <string msgid="59049573811482460" name="call_notification_screening_text">"Seulotaan saapuvaa puhelua"</string>
+    <string name="call_person">Soita %s</string>
+    <string name="camera">Kamera</string>
+    <string name="camera_short">Kamera</string>
+    <string name="cancel">Peruuta</string>
+    <string name="cannot_be_undone">Toimintoa ei ole mahdollista kumota.</string>
+    <string name="cannot_hide_files">Android 11 ja uudemmat eivät enää salli tiedostojen ja kansioiden piilottamista</string>
+    <string name="cannot_rename_folder">Tätä kansiota ei voi nimetä uudelleen</string>
+    <string name="change_color">Vaihda väriä</string>
+    <string name="change_cover_image">Vaihda kansikuva</string>
+    <string name="change_date_and_time_format">Vaihda päivämäärän ja kellonajan muotoa</string>
+    <string name="change_filter">Vaihda suodatin</string>
+    <string name="change_order">Vaihda järjestystä</string>
+    <string name="change_view_type">Vaihda näkymää</string>
+    <string name="changing_color_description">Värin vaihtaminen vaihtaa teemaksi Oma teema</string>
+    <string name="character_counter_content_description">%1$d/%2$d merkkiä kirjoitettu</string>
+    <string name="character_counter_overflowed_content_description">Merkkiraja ylitetty: %1$d/%2$d</string>
+    <string name="choose_contact">Valitse yhteystieto</string>
+    <string name="choose_file">Valitse tiedosto</string>
+    <string name="choose_photo">Valitse kuva</string>
+    <string name="choose_video">Valitse video</string>
+    <string name="clear_cache">Tyhjennä välimuisti</string>
+    <string name="clear_text_end_icon_content_description">Tyhjennä teksti</string>
+    <string name="click_select_destination">Kosketa valitaksesi kohteen</string>
+    <string name="clock_short">Kello</string>
+    <string name="close">Sulje</string>
+    <string msgid="406453423630273620" name="close_drawer">"Sulje navigointivalikko"</string>
+    <string msgid="7573152094250666567" name="close_sheet">"Sulje taulukko"</string>
+    <string name="color_customization">Värien mukautus</string>
+    <string name="column_count">Sarakkeiden lukumäärä</string>
+    <string name="confirm_calling_person">Vahvista puhelu yhteystiedolle %s</string>
+    <string name="confirm_create_doc_for_new_folder_text">Paina \'&lt;b>Tallenna&lt;/b>\' seuraavan ruudun alalaidasta luodaksesi uuden kansion.</string>
+    <string msgid="5912733858573823945" name="confirm_device_credential_password">"Käytä salasanaa"</string>
+    <string name="confirm_folder_access_title">Varmista kansion käyttöoikeus</string>
+    <string name="confirm_selection">Vahvista valinta</string>
+    <string name="confirm_storage_access_android_text">Anna sovellukselle käyttöoikeus tallennustilan käyttöön painamalla seuraavassa näkymässä \"Käytä tätä hakemistoa\"-painiketta.</string>
+    <string name="confirm_storage_access_android_text_specific">Anna käyttöoikeus kohteeseen \'&lt;b>%s&lt;/b>\' seuraavalla ruudulla painamalla \'&lt;b>Käytä tätä kansiota&lt;/b>\' .</string>
+    <string name="confirm_storage_access_restricted_text">Järjestelmärajoitusten vuoksi tämä kansio ei ole käytettävissä.</string>
+    <string name="confirm_storage_access_restricted_text_not_found">Sovellusta jolla voi muokata järjestelmätiedostoja, ei löytynyt.</string>
+    <string name="confirm_storage_access_restricted_text_open_system">Avaa järjestelmäsovelluksessa</string>
+    <string name="confirm_storage_access_text">Valitse muistikortin juurihakemisto seuraavaksi antaaksesi kirjoitusoikeuden</string>
+    <string name="confirm_storage_access_text_sd">Jos et näe muistikorttia, kokeile tätä</string>
+    <string name="confirm_storage_access_title">Vahvista pääsy ulkoiseen tallennustilaan</string>
+    <string name="confirm_usb_storage_access_text">Valitse USB-laitteen root-kansio salliaksesi pääsyn</string>
+    <string name="contact_details">Yhteystiedot</string>
+    <string name="contacts_short">Yhteystiedot</string>
+    <string name="contacts_tab">Yhteystiedot</string>
+    <string name="contributors">Osallistujat</string>
+    <string name="contributors_label"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Tämä lista sisältää Fossify-perheen sovellusten kehityksessä autteneet henkilöt. Käännökset on tehty vapaaehtoisten voimin. Ota yhteyttä mikäli haluat auttaa. Käännösohjeet seuraavasta: <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">osoitteesta</a>. Voit myös olla yhteydessä osoitteeseen <a href="mailto:hello@fossify.org">hello@fossify.org</a>\n\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Kiitos kaikille kehitystyössä avustaneille ja tukijoille!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="copy">Kopioi</string>
+    <string name="copy_failed">Tiedostoja ei voitu kopioida</string>
+    <string name="copy_move">Kopioi / Siirrä</string>
+    <string name="copy_move_failed">Tapahtui virhe</string>
+    <string name="copy_number_to_clipboard">Kopioi numero leikepöydälle</string>
+    <string name="copy_to">Kopioi kohteeseen</string>
+    <string name="copy_to_clipboard">Kopioi leikepöydälle</string>
+    <string name="copying">Kopioidaan…</string>
+    <string name="copying_success">Tiedostot kopioitu onnistuneesti</string>
+    <string name="copying_success_one">Tiedosto kopioitu onnistuneesti</string>
+    <string name="copying_success_partial">Kaikkia tiedostoja ei voitu kopioida</string>
+    <string name="copyright">v %1$s \nCopyright © Fossify %2$d</string>
+    <string name="could_not_create_file">Ei voitu luoda tiedostoa %s</string>
+    <string name="could_not_create_folder">Ei voitu luoda kansiota %s</string>
+    <string name="create_new">Luo uusi</string>
+    <string name="create_new_contact">Luo uusi yhteystieto</string>
+    <string name="create_new_folder">Luo uusi kansio</string>
+    <string name="create_new_playlist">Luo uusi soittolista</string>
+    <string name="create_playlist_from_folder">Luo uusi soittolista kansiosta</string>
+    <string name="create_playlist_from_queue">Luo soittolista jonosta</string>
+    <string name="create_playlist_label">Voit luoda uuden soittolistan valitsemalla haluamasi artistit, albumit tai kappaleet ja valitsemalla Valikko -> Lisää soittolistaan.</string>
+    <string name="create_shortcut">Luo pikakuvake</string>
+    <string name="cropper_title">Android Image Cropper (kuvien rajaus ja kierto)</string>
+    <string name="cryptocurrency">Kryptovaluutta</string>
+    <string name="custom">Oma</string>
+    <string name="customize_colors">Muokkaa sovelluksen värejä</string>
+    <string name="customize_notifications">Mukauta ilmoituksia</string>
+    <string name="customize_widget_colors">Mukauta pienoissovelluksen värejä</string>
+    <string name="dark_red">Tumman punainen</string>
+    <string name="dark_theme">Tumma</string>
+    <string name="date_added">Lisäyspäivä</string>
+    <string name="date_created">Luontipäivämäärä</string>
+    <string name="date_taken">Viimeksi kuvattu</string>
+    <string name="date_time_pattern_info">Voit käyttää seuraavia merkintöjä tiedostojen automaattiseen nimeämiseen: \n \n%Y - vuosi \n%M - kuukausi \n%D - päivä \n%h - tunti \n%m - minuutti \n%s - sekunti</string>
+    <string name="days_letter">%dp</string>
+    <string name="days_raw">päivät</string>
+    <string name="december">Joulukuu</string>
+    <string name="december_short">Jou</string>
+    <string name="default_color">Oletus</string>
+    <string msgid="8038256446254964252" name="default_error_message">"Virheellinen syöte"</string>
+    <string msgid="4776854077120974966" name="default_error_msg">"Tuntematon virhe"</string>
+    <string name="default_notification_channel_name">Nyt toistetaan</string>
+    <string msgid="6312721426453364202" name="default_popup_window_title">"Ponnahdusikkuna"</string>
+    <string name="default_tab_to_open">Välilehti, joka avataan sovelluksen käynnistyessä</string>
+    <string name="delete">Poista</string>
+    <string name="delete_current_song">Poista nykyinen kappale</string>
+    <string name="delete_song_warning">VAROITUS: Tämä poistaa itse valitut tiedostot laitteesta, kaikki soittolistat mukaan lukien.</string>
+    <string name="delete_the_files_too">Poista myös tiedostot</string>
+    <string name="deleting_folder">Poistetaan kansio \'%s\'</string>
+    <string name="deletion_confirmation">Haluatko varmasti poistaa %s?</string>
+    <string name="deletion_confirmation_short">Poistetaanko %s?</string>
+    <string name="descending">Laskeva</string>
+    <string name="destination">Kohde</string>
+    <string name="details">Tiedot</string>
+    <string name="developer_description">Yksinkertaisia vapaan lähdekoodin Android-sovelluksia kustomoitavilla pienoissovelluksilla, ilman mainoksia ja tarpeettomia käyttöoikeuksia.</string>
+    <string name="development">Kehitys</string>
+    <string name="device_os">Laitteen käyttöjärjestelmä: %s</string>
+    <string name="dial_number">Soita numeroon</string>
+    <string name="dialer_short">Puhelin</string>
+    <string name="direct_children_count">Sisältyvien kohteiden määrä</string>
+    <string name="disable_shuffle">Poista satunnaistoisto käytöstä</string>
+    <string name="discard">Hylkää</string>
+    <string name="disclaimer">Vastuuvapauslauseke</string>
+    <string name="dismiss">Hylkää</string>
+    <string name="do_not_ask_again">Älä kysy uudestaan tällä istunnolla</string>
+    <string name="do_not_show_again">Älä näytä uudelleen</string>
+    <string name="donate">Lahjoita</string>
+    <string name="donate_short">Tue meitä ostamalla &lt;a href=https://play.google.com/store/apps/details?id=org.fossify.thankyou>Fossify Thank You&lt;/a> saadaksesi käyttöön kaikki sovellusominaisuudet mukaan luettuna värien mukautusominaisuuden.</string>
+    <string name="donate_to_fossify">Lahjoita Fossify:lle</string>
+    <string name="download">Lataa</string>
+    <string name="draw_short">Piirrä</string>
+    <string msgid="1890207353314751437" name="dropdown_menu">"Avattava valikko"</string>
+    <string name="duration">Kesto</string>
+    <string name="during_day_at">Päivällä kello %1$02d:%2$02d</string>
+    <string name="during_day_at_hh_mm">Päivällä kello hh:mm</string>
+    <string name="edit">Muokkaa</string>
+    <string name="edit_contact">Muokkaa yhteystietoa</string>
+    <string name="edit_with">Muokkaa sovelluksella</string>
+    <string name="eight">Kahdeksan</string>
+    <string name="email">Sähköposti</string>
+    <string name="email_label">Lähetä palautteesi ja ehdotuksia osoitteeseen</string>
+    <string name="empty_and_disable_recycle_bin">Tyhjennä ja poista roskakori käytöstä</string>
+    <string name="empty_name">Syötä nimi</string>
+    <string name="empty_password">Syötä salasana</string>
+    <string name="empty_password_new">Syötä salasana</string>
+    <string name="empty_playlist">Nykyinen soittolista on tyhjä</string>
+    <string name="empty_recycle_bin">Tyhjennä roskakori</string>
+    <string name="empty_recycle_bin_confirmation">Haluatko varmasti tyhjentää roskakorin? Tiedostoja ei voida enää palauttaa.</string>
+    <string name="enable_automatic_backups">Ota käyttöön automaattiset varmuuskopiot</string>
+    <string name="enable_pull_to_refresh">Päivitä näkymä vedettäessä ylhäältä alas</string>
+    <string name="enable_shuffle">Ota satunnaistoisto käyttöön</string>
+    <string name="enables_more_customization">Mahdollistaa enemmän mukautettavuutta</string>
+    <string name="enter_password">Syötä salasana</string>
+    <string name="enter_pin">Syötä PIN</string>
+    <string name="equalizer">Taajuuskorjain</string>
+    <string name="error">Virhe: %s</string>
+    <string name="error_a11y_label">Virhe: ei kelpaa</string>
+    <string name="error_icon_content_description">Virhe</string>
+    <string name="error_message_authentication_expired">Kirjaudu sisään käyttääksesi tätä sovellusta</string>
+    <string name="error_message_bad_value">Virheellinen syötedata</string>
+    <string name="error_message_concurrent_stream_limit">Kuuntelu käynnissä liian monella laitteella</string>
+    <string name="error_message_content_already_playing">Sisältöä toistetaan jo</string>
+    <string name="error_message_disconnected">Yhteys katkaistu mediasovelluksesta</string>
+    <string name="error_message_end_of_playlist">Ei muuta jonossa</string>
+    <string name="error_message_fallback">Jotain meni pieleen. Yritä myöhemmin.</string>
+    <string name="error_message_info_cancelled">Ei onnistunut. Yritä uudelleen.</string>
+    <string name="error_message_invalid_state">Tämä ei juuri nyt onnistu</string>
+    <string name="error_message_io">Syöte‑ tai tuotosvirhe</string>
+    <string name="error_message_not_available_in_region">Sisältö ei ole saatavilla täällä</string>
+    <string name="error_message_not_supported">Sovellus ei tue pyyntöä</string>
+    <string name="error_message_parental_control_restricted">Tämä sisältö on estetty</string>
+    <string name="error_message_permission_denied">Pääsy estetty</string>
+    <string name="error_message_premium_account_required">Edellyttää premium-tilausta</string>
+    <string name="error_message_setup_required">Käyttöönottoa vaaditaan</string>
+    <string name="error_message_skip_limit_reached">Enimmäismäärä kappaleita ohitettu</string>
+    <string name="espresso_title">Espresso (testausapuri)</string>
+    <string name="evalex_title">EvalEx (matemaattisen lausekkeen arviointi)</string>
+    <string name="event_bus_title">Event Bus (sovelluksen sisäinen viestintä)</string>
+    <string name="every_day">Joka päivä</string>
+    <string name="exclude">Poissulje</string>
+    <string name="exclude_folder">Älä huomioi kansiota</string>
+    <string name="exclude_folder_description">Kansion poistaminen estää kaikkien kansiossa olevien äänitiedostojen näyttämisen. Tämä ei vaikuta soittolistoihin manuaalisesti lisättyihin tiedostoihin.</string>
+    <string name="excluded">(ohitettu)</string>
+    <string name="excluded_folders">Poissuljetut kansiot</string>
+    <string name="exif">EXIF</string>
+    <string name="exif_removed">EXIF-arvot poistettu onnistuneesti</string>
+    <string name="exo_download_completed">Lataus valmis</string>
+    <string name="exo_download_description">Lataa</string>
+    <string name="exo_download_downloading">Ladataan</string>
+    <string name="exo_download_failed">Lataus epäonnistui</string>
+    <string name="exo_download_notification_channel_name">Lataukset</string>
+    <string name="exo_download_paused">Lataukset keskeytetty</string>
+    <string name="exo_download_paused_for_network">Lataukse odottavat verkkoyhteyttä</string>
+    <string name="exo_download_paused_for_wifi">Lataukset odottavat Wi-Fi-yhteyttä</string>
+    <string name="exo_download_removing">Poistetaan latauksia</string>
+    <string name="exoplayer_title">ExoPlayer (videosoitin)</string>
+    <string name="export_blocked_numbers">Vie estetyt numerot</string>
+    <string name="export_playlist">Vie soittolista</string>
+    <string name="export_settings">Vie asetukset</string>
+    <string name="exporting">Viedään…</string>
+    <string name="exporting_failed">Vienti epäonnistui</string>
+    <string name="exporting_some_entries_failed">Joidenkin kohteiden vienti epäonnistui</string>
+    <string name="exporting_successful">Vienti onnistui</string>
+    <string name="exposed_dropdown_menu_content_description">Näytä avattava valikko</string>
+    <string name="exposure_time">Valotusaika</string>
+    <string name="extension">Tiedostopääte</string>
+    <string name="extension_cannot_be_empty">Tiedostomuoto ei voi olla tyhjä</string>
+    <string name="extra_large">Erittäin suuri</string>
+    <string name="f_number">F-arvo</string>
+    <string msgid="4562557128765735254" name="face_or_screen_lock_prompt_message">"Jatka kasvojentunnistuksen tai näytön lukituksen avulla"</string>
+    <string msgid="2282389249605674226" name="face_prompt_message">"Jatka kasvojesi avulla"</string>
+    <string name="faq_10_text_commons">Koita tyhjentää Google Play-sovelluksen välimuisti ja käynnistää laite uudestaan. Kyseessä on jokin Google Playn bugi joka ei varsinaisesti liity itse sovellukseen.</string>
+    <string name="faq_10_title_commons">Olen ostanut sovelluksen, mutta en voi ladata sitä toiselle laitteelle.</string>
+    <string name="faq_1_text">Voit napsauttaa nykyistä tai enimmäiskestoa lähellä hakupalkkia olevaa tekstiä, jolloin kappale siirtyy joko taaksepäin tai eteenpäin.</string>
+    <string name="faq_1_text_commons">Todennäköisesti asensit sovelluksen ulkoiselle muistikortille. Tässä tapauksessa ainoa vaihtoehto on uudelleenasentaa sovellus laitteen sisäiseen tallennustilaan.</string>
+    <string name="faq_1_title">Kuinka voin kelata kappaleita eteenpäin\?</string>
+    <string name="faq_1_title_commons">Miksi en näe tämän sovelluksen pienoissovellusta pienoissovellusvalikossa?</string>
+    <string name="faq_2_text_commons"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Tottakai. Voit levittää sovelluksista sanaa tai antaa arvosteluita. Voit myös auttaa kääntämällä sovelluksia uusille kielille tai päivittämällä jo olemassaolevia kieliä.\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Käännösohjeet seuraavasta <a href="https://github.com/FossifyOrg/General-Discussion#contributing-translations">osoitteesta</a> tai ottamalla yhteyttä osoitteeseen <a href="mailto:hello@fossify.org">hello@fossify.org</a>\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="faq_2_title_commons">Haluan tukea sinua, mutta minulla ei ole varaa lahjoittaa. Voinko auttaa jotenkin muuten?</string>
+    <string name="faq_3_text_commons">Valitettavasti se ei ole mahdollista. Tiedostot poistetaan aina pysyvästi.</string>
+    <string name="faq_3_title_commons">Poistin tiedostoja vahingossa, miten palautan ne?</string>
+    <string name="faq_4_text_commons">Kyllä. Kun luot pienoissovelluksen aloitusnäytölle aukeaa pienoissovelluksen määritysikkuna. Paina värillisiä neliöitä valitaksesi uudet värit. Vierityspalkista voit myös säätää läpinäkyvyyttä.</string>
+    <string name="faq_4_title_commons">En pidä pienoissovelluksen väreistä, voinko vaihtaa ne?</string>
+    <string name="faq_5_text_commons">Jos ne todella on poistettu, et voi palauttaa niitä. Oletuksena poistetut tiedostot siirretään roskakoriin, joten varmista, onko tiedostot roskakorissa.</string>
+    <string name="faq_5_title_commons">Voinko jotenkin palauttaa poistetut tiedostot?</string>
+    <string name="faq_6_text_commons">Tämä ongelma esiintyy, mikäli sovelluskäynnistin ei kunnolla tue kuvakkeiden muokkausta. Yritä käynnistää sovellus Google Play:n kautta tai sovelmasta jos mahdollista. Käynnistyksen jälkeen palauta kuvakkeen vihreä oletusväri #106D1F. Joissain tapauksissa sovelluksen uudelleen asennus voi olla tarpeen.</string>
+    <string name="faq_6_title_commons">Sovelluksen kuvake hävisi. Mitä voin tehdä?</string>
+    <string name="faq_7_text_commons">Google hoitaa maksut täysin, ajoittain heidän järjestelmässä on häiriöitä. Tyhjennä Google Play-sovelluksen välimuisti, käynnistä laitteesi uudelleen ja yritä latausta uudelleen.</string>
+    <string name="faq_7_title_commons">Tiliäni on veloitettu, mutta en voi ladata sovellusta. Mitä voin tehdä?</string>
+    <string name="faq_9_text_commons">Siihen on useampi tapa. Ensimmäinen on aloittaa valitsemistila painamalla pitkään yhtä kohdetta ja sen jälkeen napauttamalla muita valittavia kohteita. Toinen tapa on vastaava kuin kohteiden valinta tietokoneella: paina pitkään yhtä kohdetta ja vie sormi muiden valittavien kohteen yli. Kolmas tapa on painaa ensimmäistä kohdetta pitkään ja sen jälkeen viimeistä kohdetta painamalla pitkään valitaan kaikki kohteet niiden väliltä. Jos haluat valita kaikki kohteet, paina vain yhtä kohdetta pitkään ja sen jälkeen valittujen kohteiden lukumäärää yläpalkista napauttamalla valitset kaikki kohteet tai poistat kaikista valinnan.</string>
+    <string name="faq_9_title_commons">Kuinka valitsen useamman kohteen kerralla?</string>
+    <string name="favorites">Suosikit</string>
+    <string name="favorites_tab">Suosikit</string>
+    <string name="february">Helmikuu</string>
+    <string name="february_short">Hel</string>
+    <string name="fee_up_to_pct">Maksu %1$d%%</string>
+    <string name="fetching_songs">Haetaan kappaleita…</string>
+    <string name="file">Tiedosto</string>
+    <string name="file_already_exists">Tiedosto \"%s\" on jo olemassa</string>
+    <string name="file_already_exists_overwrite">Tiedosto \"%s\" on jo olemassa. Korvataanko?</string>
+    <string name="file_manager_short">Tiedostonhallinta</string>
+    <string name="file_operations">Tiedostotoiminnot</string>
+    <string name="file_saved">Tallennettu</string>
+    <string name="filename">Tiedostonimi</string>
+    <string name="filename_cannot_be_empty">Tiedostolle täytyy antaa nimi</string>
+    <string name="filename_invalid_characters">Tiedostonimi sisältää kiellettyjä merkkejä</string>
+    <string name="filename_invalid_characters_placeholder">Tiedostonimi \'%s\' sisältää kiellettyjä merkkejä</string>
+    <string name="filename_without_json">Tiedostonimi (ilman .json-päätettä)</string>
+    <string name="filename_without_m3u">Tiedostonimi (ilman .m3u)</string>
+    <string name="filename_without_txt">Tiedostonimi (ilman .txt-päätettä)</string>
+    <string name="filename_without_zip">Tiedostonimi (ilman .zip-päätettä)</string>
+    <string name="files_count">Tiedostoja yhteensä</string>
+    <string name="files_restored_successfully">Tiedostot on palautettu onnistuneesti</string>
+    <string name="files_tab">Tiedostot</string>
+    <string name="filter">Suodata</string>
+    <string name="filters_title">Android Photo Filters (kuvasuodattimet)</string>
+    <string name="fingerprint">Sormenjälki</string>
+    <string msgid="1087209702421076105" name="fingerprint_acquired_imager_dirty">"Sormenjälkitunnistin on likainen. Puhdista tunnistin ja yritä uudelleen."</string>
+    <string msgid="4596546021310923214" name="fingerprint_acquired_insufficient">"Sormenjäljen käsittely epäonnistui. Yritä uudelleen."</string>
+    <string msgid="735082772341716043" name="fingerprint_acquired_partial">"Sormenjälki havaittiin vain osittain. Yritä uudelleen."</string>
+    <string msgid="6470642383109155969" name="fingerprint_acquired_too_fast">"Liikutit sormea liian nopeasti. Yritä uudelleen."</string>
+    <string msgid="59250885689661653" name="fingerprint_acquired_too_slow">"Liikutit sormea liian hitaasti. Yritä uudelleen."</string>
+    <string msgid="5462024216548165325" name="fingerprint_dialog_icon_description">"Sormenjälkikuvake"</string>
+    <string msgid="1072308044213194243" name="fingerprint_dialog_touch_sensor">"Kosketa sormenjälkitunnistinta"</string>
+    <string msgid="4402024612660774395" name="fingerprint_error_canceled">"Sormenjälkitoiminto peruutettiin."</string>
+    <string msgid="8216738333501875566" name="fingerprint_error_hw_not_available">"Sormenjälkilaitteisto ei ole käytettävissä."</string>
+    <string msgid="6306988885793029438" name="fingerprint_error_hw_not_present">"Laitteessa ei ole sormenjälkitunnistinta."</string>
+    <string msgid="7291787166416782245" name="fingerprint_error_lockout">"Liian monta epäonnistunutta yritystä. Yritä myöhemmin uudelleen."</string>
+    <string msgid="7520712796891883488" name="fingerprint_error_no_fingerprints">"Sormenjälkiä ei ole lisätty."</string>
+    <string msgid="1055819001126053318" name="fingerprint_error_no_space">"Sormenjälkeä ei voida tallentaa. Poista aiemmin lisätty sormenjälki."</string>
+    <string msgid="3927186043737732875" name="fingerprint_error_timeout">"Sormenjälkitunnistimen toiminta aikakatkaistiin. Yritä uudelleen."</string>
+    <string msgid="6107816084103552441" name="fingerprint_error_unable_to_process">"Yritä uudelleen."</string>
+    <string msgid="7627716295344353987" name="fingerprint_error_user_canceled">"Käyttäjä peruutti sormenjälkitoiminnon."</string>
+    <string msgid="3873359464293253009" name="fingerprint_not_recognized">"Ei tunnistettu"</string>
+    <string msgid="8382576858490514495" name="fingerprint_or_screen_lock_prompt_message">"Jatka sormenjäljen tai näytön lukituksen avulla"</string>
+    <string msgid="7449360011861769080" name="fingerprint_prompt_message">"Jatka sormenjäljen avulla"</string>
+    <string name="fingerprint_setup_successfully">Suojauksen asetus onnistui. Asenna sovellus uudelleen jos kohtaat ongelmia.</string>
+    <string msgid="4516019619850763049" name="fingerprints">"Tunnistetiedostot:"</string>
+    <string name="first_name">Etunimi</string>
+    <string name="five">Viisi</string>
+    <string name="flashlight_short">Taskulamppu</string>
+    <string name="focal_length">Polttoväli</string>
+    <string name="folder">Kansio</string>
+    <string name="folder_already_exists">Kansio \"%s\" on jo olemassa</string>
+    <string name="folder_contains_no_audio">Valittu kansio ei sisällä äänitiedostoja</string>
+    <string name="folders">Kansiot</string>
+    <string name="follow_us">Seuraa</string>
+    <string name="font_size">Fonttikoko</string>
+    <string name="force_portrait_mode">Pakota pystysuunta</string>
+    <string name="foreground_color">Etualan väri</string>
+    <string name="format_phone_numbers">Muotoile puhelinnumerot</string>
+    <string name="four">Neljä</string>
+    <string name="frequently_asked_questions">Usein kysytyt kysymykset</string>
+    <string name="friday">Perjantai</string>
+    <string name="friday_letter">P</string>
+    <string name="friday_short">Pe</string>
+    <string name="full_name">Koko nimi</string>
+    <string name="gallery_short">Galleria</string>
+    <string name="general_settings">Yleistä</string>
+    <string msgid="3791785319221634505" name="generic_error_no_device_credential">"PIN-koodia, kuviota tai salasanaa ei ole lisätty."</string>
+    <string msgid="1807436368654974044" name="generic_error_no_keyguard">"Tämä laite ei tue PIN-koodia, kuviota eikä salasanaa."</string>
+    <string msgid="7309881387583143581" name="generic_error_user_canceled">"Käyttäjä peruutti todennuksen."</string>
+    <string name="genre">Tyylilaji</string>
+    <string name="genres">Tyylilajit</string>
+    <string name="gesture_views_title">Gesture Views (zoomattavat kuvat)</string>
+    <string name="gif_drawable_title">Gif Drawable (GIF-lataus)</string>
+    <string name="glide_title">Glide (kuvien lataus ja välimuisti)</string>
+    <string name="global_theme_success">Värit päivitetty. Uusi teema nimeltä \'Jaettu\' käytä sitä jatkossa muokataksesi värejä kaikissa sovelluksissa.</string>
+    <string name="go_to_settings">Mene asetuksiin</string>
+    <string name="gps_coordinates">GPS-koordinaatit</string>
+    <string name="grant_permission">Anna käyttöoikeus</string>
+    <string name="grid">Ruudukko</string>
+    <string name="groups_tab">Ryhmät</string>
+    <string name="gson_title">Gson (JSON-jäsennin)</string>
+    <string name="hello">Hei :)</string>
+    <string name="help_us">Auta meitä</string>
+    <string name="hide">Piilota</string>
+    <string name="hide_folder">Piilota kansio</string>
+    <string name="hide_line_numbers">Piilota rivinumerot</string>
+    <string name="hide_the_recycle_bin">Piilota roskakori</string>
+    <string name="hide_year">Piilota vuosi</string>
+    <string name="home">Koti</string>
+    <string name="home_fax">Faksi (koti)</string>
+    <string name="hours_letter">%dt</string>
+    <string name="hours_raw">tunnit</string>
+    <string name="icon_content_description">Valintaikkunan kuvake</string>
+    <string name="import_blocked_numbers">Tuo estetyt numerot</string>
+    <string name="import_playlist">Tuo soittolista</string>
+    <string name="import_settings">Tuo asetukset</string>
+    <string name="importing">Tuodaan…</string>
+    <string name="importing_failed">Tuonti epäonnistui</string>
+    <string name="importing_some_entries_failed">Joidenkin kohteiden tuonti epäonnistui</string>
+    <string name="importing_successful">Tuonti onnistui</string>
+    <string name="in_april">Huhtikuussa</string>
+    <string name="in_august">Elokuussa</string>
+    <string name="in_december">Joulukuussa</string>
+    <string name="in_february">Helmikuussa</string>
+    <string name="in_january">Tammikuussa</string>
+    <string name="in_july">Heinäkuussa</string>
+    <string name="in_june">Kesäkuussa</string>
+    <string name="in_march">Maaliskuussa</string>
+    <string name="in_may">Toukokuussa</string>
+    <string name="in_november">Marraskuussa</string>
+    <string name="in_october">Lokakuussa</string>
+    <string msgid="6827826412747255547" name="in_progress">"Kesken"</string>
+    <string name="in_september">Syyskuussa</string>
+    <string name="increase_column_count">Lisää sarakkeita</string>
+    <string msgid="7933458017204019916" name="indeterminate">"Osittain tarkistettu"</string>
+    <string name="indicator_fast_scroll_title">Indicator Fast Scroll (kirjaimet vierityspalkissa)</string>
+    <string name="insert_pattern">Syötä kuvio</string>
+    <string name="insert_text_here">Lisää teksti tähän</string>
+    <string name="internal">Sisäinen</string>
+    <string name="internal_storage">Sisäinen tallennustila</string>
+    <string name="invalid_destination">Valittuun kohteeseen ei voitu kirjoittaa</string>
+    <string name="invalid_file_format">Virheellinen tiedostomuoto</string>
+    <string name="invalid_name">Nimessä on kiellettyjä merkkejä</string>
+    <string name="invalid_password">Virheellinen salasana</string>
+    <string name="invite_friends">Kutsu ystäviä</string>
+    <string name="invite_via">Kutsu sovelluksella</string>
+    <string name="iso_speed">ISO-nopeus</string>
+    <string name="it_is_free">Se on ilmainen %s asti. Jos lataat ennen sitä, voit käyttää sovellusta ilmaiseksi ikuisesti.</string>
+    <string name="item_view_role_description">Välilehti</string>
+    <string name="items_selected">Kohteita valittu</string>
+    <string name="january">Tammikuu</string>
+    <string name="january_short">Tam</string>
+    <string name="joda_title">Joda-Time (Java date-korvike)</string>
+    <string name="july">Heinäkuu</string>
+    <string name="july_short">Hei</string>
+    <string name="june">Kesäkuu</string>
+    <string name="june_short">Kes</string>
+    <string name="keep_both">Pidä molemmat</string>
+    <string name="keep_last_modified">Pidä viimeisin viimeksi muokattu-arvo tiedostoja käsitellessä</string>
+    <string name="keyboard_short">Näppäimistö</string>
+    <string name="known_issues">Tunnettuja ongelmia</string>
+    <string name="kotlin_title">Kotlin (ohjelmointikieli)</string>
+    <string name="label">Nimike</string>
+    <string name="landscape_column_count">Maiseman sarakkeiden määrä</string>
+    <string name="language">Kieli</string>
+    <string name="large">Suuri</string>
+    <string name="last_modified">Viimeksi muokattu</string>
+    <string name="last_used_tab">Viimeksi käytetty</string>
+    <string name="later">Myöhemmin</string>
+    <string name="launcher_short">Käynnistin</string>
+    <string name="leak_canary_title">Leak Canary (muistivuotojen havaitseminen)</string>
+    <string name="light_theme">Vaalea</string>
+    <string name="list">Lista</string>
+    <string name="list_view">Luettelonäkymä</string>
+    <string name="little_to_no_fee">Pienellä maksulla</string>
+    <string name="loading">Ladataan…</string>
+    <string name="loading_files">Ladataan tiedostoja…</string>
+    <string name="lock_folder">Lukitse kansio</string>
+    <string name="lock_folder_notice">Tämä suojaus toimii vain tässä sovelluksessa, se ei korvaa laajempaa järjestelmän kattavaa suojausta.</string>
+    <string name="m3_loading_indicator_content_description">Ladataan</string>
+    <string name="m3_overflow_linear_layout_button_content_description">Ylivuotovalikko</string>
+    <string name="m3_overflow_linear_layout_button_tooltip_text">Lisäasetukset</string>
+    <string msgid="2988463736136100848" name="m3c_bottom_sheet_collapse_description">"Tiivistä alapaneeli"</string>
+    <string msgid="1555567894577437024" name="m3c_bottom_sheet_dismiss_description">"Hylkää alapaneeli"</string>
+    <string msgid="8403354765404029791" name="m3c_bottom_sheet_drag_handle_description">"Vetokahva"</string>
+    <string msgid="6670819569745899763" name="m3c_bottom_sheet_expand_description">"Laajenna alapaneeli"</string>
+    <string msgid="3010635850035863127" name="m3c_bottom_sheet_pane_title">"Alapaneeli"</string>
+    <string msgid="8166741421776570875" name="m3c_date_input_headline">"Lisätty päivämäärä"</string>
+    <string msgid="229313757840775812" name="m3c_date_input_headline_description">"Lisätty päivämäärä: %1$s"</string>
+    <string msgid="6116910750161463197" name="m3c_date_input_invalid_for_pattern">"Päivämäärä ei vastaa odotettua mallia: %1$s"</string>
+    <string msgid="2521768508935305279" name="m3c_date_input_invalid_not_allowed">"Päivämäärä ei sallittu: %1$s"</string>
+    <string msgid="7052898923934555305" name="m3c_date_input_invalid_year_range">"Päivämäärä ei sisälly odotettuun vuosiaikaväliin: %1$s–%2$s"</string>
+    <string msgid="2895559812010326913" name="m3c_date_input_label">"Päivämäärä"</string>
+    <string msgid="1237013946323089826" name="m3c_date_input_no_input_description">"–"</string>
+    <string msgid="7306227249789210568" name="m3c_date_input_title">"Valitse päivämäärä"</string>
+    <string msgid="7605002211875882969" name="m3c_date_picker_headline">"Valittu päivämäärä"</string>
+    <string msgid="3664277305226978227" name="m3c_date_picker_headline_description">"Nykyinen valinta: %1$s"</string>
+    <string msgid="8436650776581492840" name="m3c_date_picker_navigate_to_year_description">"Siirry vuoteen %1$s"</string>
+    <string msgid="5811000998184572395" name="m3c_date_picker_no_selection_description">"–"</string>
+    <string msgid="7813882352367152251" name="m3c_date_picker_scroll_to_earlier_years">"Vieritä nähdäksesi aiemmat vuodet"</string>
+    <string msgid="5727367015496556177" name="m3c_date_picker_scroll_to_later_years">"Vieritä nähdäksesi myöhemmät vuodet"</string>
+    <string msgid="1804346892470238807" name="m3c_date_picker_switch_to_calendar_mode">"Vaihda syöttötavaksi kalenteri"</string>
+    <string msgid="395627960681594326" name="m3c_date_picker_switch_to_day_selection">"Valitse vuosi pyyhkäisemällä tai palaa päivän valintaan napauttamalla"</string>
+    <string msgid="2219746470065162704" name="m3c_date_picker_switch_to_input_mode">"Vaihda tekstinsyöttötilaan"</string>
+    <string msgid="7142101321095356500" name="m3c_date_picker_switch_to_next_month">"Vaihda seuraavaan kuukauteen"</string>
+    <string msgid="228438865139394590" name="m3c_date_picker_switch_to_previous_month">"Vaihda edelliseen kuukauteen"</string>
+    <string msgid="791651718641787594" name="m3c_date_picker_switch_to_year_selection">"Vaihda vuoden valintaan"</string>
+    <string msgid="7430790972741451689" name="m3c_date_picker_title">"Valitse päivämäärä"</string>
+    <string msgid="3199387177749801575" name="m3c_date_picker_today_description">"Tänään"</string>
+    <string msgid="2068382232816991922" name="m3c_date_picker_year_picker_pane_title">"Vuosivalitsin näkyvillä"</string>
+    <string msgid="3190049423327661366" name="m3c_date_range_input_invalid_range_input">"Virheellinen aikaväli"</string>
+    <string msgid="3148384720560189467" name="m3c_date_range_input_title">"Lisää päivämäärät"</string>
+    <string msgid="2138321128465719402" name="m3c_date_range_picker_day_in_range">"Valitulla välillä"</string>
+    <string msgid="4947636797751277713" name="m3c_date_range_picker_end_headline">"Päättymispäivä"</string>
+    <string msgid="602077859540990149" name="m3c_date_range_picker_scroll_to_next_month">"Vieritä nähdäksesi seuraavan kuukauden"</string>
+    <string msgid="4592174524846109496" name="m3c_date_range_picker_scroll_to_previous_month">"Vieritä nähdäksesi edellisen kuukauden"</string>
+    <string msgid="4665981448952749820" name="m3c_date_range_picker_start_headline">"Alkamispäivä"</string>
+    <string msgid="3134165431120340385" name="m3c_date_range_picker_title">"Valitse päivämäärät"</string>
+    <string msgid="7617233117134790350" name="m3c_dialog">"Valintaikkuna"</string>
+    <string msgid="3177828188723359358" name="m3c_dropdown_menu_collapsed">"Tiivistetty"</string>
+    <string msgid="2360841780724299882" name="m3c_dropdown_menu_expanded">"Laajennettu"</string>
+    <string msgid="8687821690726149911" name="m3c_dropdown_menu_toggle">"Laita avattava valikko päälle"</string>
+    <string msgid="6072492480528318635" name="m3c_floating_toolbar_collapse">"Tiivistä työkalupalkki"</string>
+    <string msgid="6880757017246780255" name="m3c_floating_toolbar_expand">"Laajenna työkalupalkki"</string>
+    <string msgid="6152806324422087846" name="m3c_search_bar_search">"Hae"</string>
+    <string msgid="6152755701819882931" name="m3c_snackbar_dismiss">"Ohita"</string>
+    <string msgid="3868801555855510515" name="m3c_snackbar_pane_title">"Ilmoitus"</string>
+    <string msgid="7655536806087401899" name="m3c_suggestions_available">"Ehdotuksia alla"</string>
+    <string msgid="409352516511718051" name="m3c_time_input_dialog_title">"Lisää aika"</string>
+    <string msgid="2786685010796619560" name="m3c_time_picker_am">"AP"</string>
+    <string msgid="7412665527536641863" name="m3c_time_picker_dialog_title">"Valitse aika"</string>
+    <string msgid="2349193472625211372" name="m3c_time_picker_hour">"Tunti"</string>
+    <string msgid="9179527532316922345" name="m3c_time_picker_hour_24h_suffix">"%1$d h"</string>
+    <string msgid="8876759303332837035" name="m3c_time_picker_hour_selection">"Valitse tunti"</string>
+    <string msgid="3458167507790628988" name="m3c_time_picker_hour_suffix">"Kello %1$d"</string>
+    <string msgid="6973808109666874069" name="m3c_time_picker_hour_text_field">"tuntien osalta"</string>
+    <string msgid="4313071914266462005" name="m3c_time_picker_minute">"Minuutti"</string>
+    <string msgid="4699133535056739733" name="m3c_time_picker_minute_selection">"Valitse minuutit"</string>
+    <string msgid="5064177921781937179" name="m3c_time_picker_minute_suffix">"%1$d minuuttia"</string>
+    <string msgid="7661234488295443182" name="m3c_time_picker_minute_text_field">"minuuttien osalta"</string>
+    <string msgid="5865171949528594571" name="m3c_time_picker_period_toggle_description">"Valitse AP tai IP"</string>
+    <string msgid="6616362054113087709" name="m3c_time_picker_pm">"IP"</string>
+    <string msgid="4145073906612931838" name="m3c_time_picker_toggle_keyboard">"Vaihda ajan syöttämiseen tekstitilassa"</string>
+    <string msgid="8841786098195101324" name="m3c_time_picker_toggle_touch">"Vaihda ajan syöttämiseen kellotilassa"</string>
+    <string msgid="1805687647081129904" name="m3c_tooltip_long_press_label">"Näytä vihjeteksti"</string>
+    <string msgid="5460405025248574620" name="m3c_tooltip_pane_description">"Vihjeteksti"</string>
+    <string msgid="6564222473543418073" name="m3c_wide_navigation_rail_close_rail">"Sulje palkki"</string>
+    <string msgid="8350283435461615411" name="m3c_wide_navigation_rail_pane_title">"Siirtymispalkki"</string>
+    <string name="m3u_parser_title">M3U Parser (m3u-soittolistan tiedostojen käsittely)</string>
+    <string name="main_number">Oletus</string>
+    <string name="main_screen">Päänäkymä</string>
+    <string name="make_sure_latest">Varmista myös, että käytät viimeisintä versiota.</string>
+    <string name="manage_automatic_backups">Hallitse automaattisia varmuuskopioita</string>
+    <string name="manage_blocked_numbers">Hallitse estettyjä numeroita</string>
+    <string name="manage_excluded_folders">Hallitse poissuljettuja kansioita</string>
+    <string name="manage_playlists">Hallitse soittolistoja</string>
+    <string name="manage_shown_tabs">Valitse sovelluksen välilehdet</string>
+    <string name="march">Maaliskuu</string>
+    <string name="march_short">Maa</string>
+    <string name="material_clock_toggle_content_description">Valitse AP tai IP</string>
+    <string name="material_hour_24h_suffix">%1$s tuntia</string>
+    <string name="material_hour_selection">Valitse tunti</string>
+    <string name="material_hour_suffix">klo %1$s</string>
+    <string name="material_minute_selection">Valitse minuutit</string>
+    <string name="material_minute_suffix">%1$s minuuttia</string>
+    <string name="material_slider_range_end">Alueen loppu</string>
+    <string name="material_slider_range_start">Alueen alku</string>
+    <string name="material_slider_value">Arvo</string>
+    <string name="material_timepicker_am">ap</string>
+    <string name="material_timepicker_clock_mode_description">Vaihda ajan syöttämiseen kellotilassa.</string>
+    <string name="material_timepicker_clock_mode_tooltip">Vaihda kellotilaan</string>
+    <string name="material_timepicker_hour">Tunnit</string>
+    <string name="material_timepicker_hour_error">Tunnin on oltava 1–12</string>
+    <string name="material_timepicker_hour_error_24h">Tunnin on oltava 0–23</string>
+    <string name="material_timepicker_minute">Minuutti</string>
+    <string name="material_timepicker_minute_error">Minuutin on oltava 0–59</string>
+    <string name="material_timepicker_pm">ip</string>
+    <string name="material_timepicker_select_time">Valitse aika</string>
+    <string name="material_timepicker_text_input_mode_description">Vaihda ajan syöttämiseen tekstitilassa.</string>
+    <string name="material_timepicker_text_input_mode_tooltip">Vaihda tekstinsyöttötilaan</string>
+    <string name="maximum_share_reached">Et voi jakaa näin paljoa kerralla</string>
+    <string name="may">Toukokuu</string>
+    <string name="may_short">Tou</string>
+    <string name="maybe">Ehkä</string>
+    <string name="media3_controls_pause_description">Keskeytä</string>
+    <string name="media3_controls_play_description">Toista</string>
+    <string name="media3_controls_seek_back_description">Siirry taaksepäin</string>
+    <string name="media3_controls_seek_forward_description">Siirry eteenpäin</string>
+    <string name="media3_controls_seek_to_next_description">Siirry seuraavaan</string>
+    <string name="media3_controls_seek_to_previous_description">Siirry edelliseen</string>
+    <string name="medium">Keskikokoinen</string>
+    <string name="merge">Yhdistä</string>
+    <string name="middle_name">Toinen nimi</string>
+    <string name="migrating">Yhdistäminen</string>
+    <string name="minutes_letter">%dm</string>
+    <string name="minutes_raw">minuutit</string>
+    <string name="mobile">Matkapuhelin</string>
+    <string name="monday">Maanantai</string>
+    <string name="monday_letter">M</string>
+    <string name="monday_short">Ma</string>
+    <string name="more_fossify_apps">Lisää Fossify-sovelluksia</string>
+    <string name="more_info">Lisää tietoa</string>
+    <string name="more_options">Lisää asetuksia</string>
+    <string name="move">Siirrä</string>
+    <string name="move_items_into_recycle_bin">Siirrä kohteet roskakoriin poistamisen sijaan</string>
+    <string name="move_to">Siirrä kohteeseen</string>
+    <string name="move_to_bottom">Siirrä alimmaksi</string>
+    <string name="move_to_recycle_bin_confirmation">Haluatko varmasti siirtää kohteen %s roskakoriin?</string>
+    <string name="move_to_top">Siirrä ylimmäksi</string>
+    <string name="moving">Siirretään…</string>
+    <string name="moving_recycle_bin_items_disabled">Kohteiden siirto roskakorista on poissa käytöstä, käytä palautustoimintoa</string>
+    <string name="moving_success">Tiedostot siirretty onnistuneesti</string>
+    <string name="moving_success_one">Tiedosto siirretty onnistuneesti</string>
+    <string name="moving_success_partial">Kaikkia tiedostoja ei voitu siirtää</string>
+    <string name="mtrl_badge_numberless_content_description">Uusi ilmoitus</string>
+    <string name="mtrl_button_collapsed_content_description">Tiivistetty</string>
+    <string name="mtrl_button_expanded_content_description">Laajennettu</string>
+    <string name="mtrl_button_overflow_icon_content_description">Ylivuotovalikko</string>
+    <string name="mtrl_button_snackbar_close_content_description">Sulje</string>
+    <string name="mtrl_checkbox_state_description_checked">Valittu</string>
+    <string name="mtrl_checkbox_state_description_indeterminate">Osittain valittu</string>
+    <string name="mtrl_checkbox_state_description_unchecked">Ei valittu</string>
+    <string name="mtrl_chip_close_icon_content_description">Poista %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description" ns1:ignore="PluralsCandidate">Yli %1$d uutta ilmoitusta</string>
+    <string name="mtrl_picker_a11y_next_month">Vaihda seuraavaan kuukauteen</string>
+    <string name="mtrl_picker_a11y_prev_month">Vaihda edelliseen kuukauteen</string>
+    <string name="mtrl_picker_announce_current_range_selection">Alkamispäivän valinta: %1$s – päättymispäivän valinta: %2$s</string>
+    <string name="mtrl_picker_announce_current_selection">Nykyinen valinta: %1$s</string>
+    <string name="mtrl_picker_announce_current_selection_none">–</string>
+    <string name="mtrl_picker_cancel">Peru</string>
+    <string name="mtrl_picker_confirm">OK</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Valitse päivämäärä</string>
+    <string name="mtrl_picker_date_header_unselected">Valittu päivämäärä</string>
+    <string name="mtrl_picker_day_of_week_column_header">%1$s</string>
+    <string name="mtrl_picker_end_date_description">Päättyy %1$s</string>
+    <string name="mtrl_picker_invalid_format">Virheellinen muoto</string>
+    <string name="mtrl_picker_invalid_format_example">Esimerkki: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Käytä muotoa %1$s</string>
+    <string name="mtrl_picker_invalid_range">Virheellinen alue</string>
+    <string name="mtrl_picker_navigate_to_current_year_description">Siirry kuluvaan vuoteen: %1$d</string>
+    <string name="mtrl_picker_navigate_to_year_description">Siirry vuoteen %1$d</string>
+    <string name="mtrl_picker_next_month_tooltip">Seuraava kuukausi</string>
+    <string name="mtrl_picker_out_of_range">Aikavälin ulkop.: %1$s</string>
+    <string name="mtrl_picker_pane_title_calendar_view">Kalenterinäkymä</string>
+    <string name="mtrl_picker_pane_title_year_view">Vuosinäkymä</string>
+    <string name="mtrl_picker_prev_month_tooltip">Edellinen kuukausi</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Alkamispäivä – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – päättymispäivä</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Valitse jakso</string>
+    <string name="mtrl_picker_range_header_unselected">Alkamispäivä – päättymispäivä</string>
+    <string name="mtrl_picker_save">Tallenna</string>
+    <string name="mtrl_picker_start_date_description">Alkaa %1$s</string>
+    <string name="mtrl_picker_text_input_date_hint">Päivämäärä</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">Päättymispäivä</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Alkamispäivä</string>
+    <string name="mtrl_picker_text_input_day_abbr">p</string>
+    <string name="mtrl_picker_text_input_month_abbr">k</string>
+    <string name="mtrl_picker_text_input_year_abbr">v</string>
+    <string name="mtrl_picker_today_description">Tänään: %1$s</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Vaihda syöttötavaksi kalenteri</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode_tooltip">Siirry Kalenteriin</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Vaihda kalenterinäkymään</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Valitse syöttötavaksi teksti</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode_tooltip">Vaihda tekstinsyöttöön</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Vaihda vuosinäkymään</string>
+    <string name="mtrl_timepicker_cancel">Peru</string>
+    <string name="mtrl_timepicker_confirm">OK</string>
+    <string name="music_player_short">Musiikkisoitin</string>
+    <string name="must_make_default_caller_id_app">Tuntemattomia numeroita ei voida estää ilman soittajan tunnistusoikeutta.</string>
+    <string name="must_make_default_dialer">Jotta voit käyttää numeroiden estoja, täytyy tämän sovelluksen olla oletuksena puheluille.</string>
+    <string name="name">Nimen perusteella</string>
+    <string name="name_taken">Samanniminen tiedosto tai kansio on jo olemassa</string>
+    <string msgid="542007171693138492" name="navigation_menu">"Navigointivalikko"</string>
+    <string name="never">Ei koskaan</string>
+    <string name="new_app"><![CDATA["\n            Hei,<br><br>\n           uusia sovelluksia on julkaistu äskettäin::<br><br>\n            <a href=\"%1$s\">%2$s</a><br><br>\n            <a href=\"%3$s\">%4$s</a><br><br>\n            <a href=\"%5$s\">%6$s</a><br><br>\n            Voita ladata ne painamalla sovelluksen otsikko tai kuvaketta..<br><br>\n            Kiitos\n        "]]></string>
+    <string name="next">Seuraava</string>
+    <string name="next_track">Seuraava:</string>
+    <string name="nine">Yhdeksän</string>
+    <string name="no">Peruuta</string>
+    <string name="no_access_to_contacts">Sovelluksella ei ole käyttöoikeutta yhteystietoihin</string>
+    <string name="no_app_found">Sovelluksia ei löydetty</string>
+    <string name="no_audio_permissions">Lupa ääneen vaaditaan</string>
+    <string name="no_browser_found">Selainta ei löytynyt</string>
+    <string name="no_camera_permissions">Lupa kameraan vaaditaan</string>
+    <string name="no_contacts_found">Yhteystietoja ei löytynyt</string>
+    <string name="no_contacts_permission">Lupa yhteystietoihin vaaditaan</string>
+    <string name="no_email_client_found">Sähköpostiohjelmaa ei löytynyt</string>
+    <string name="no_entries_for_exporting">Vientikohteita ei löydetty</string>
+    <string name="no_entries_for_importing">Tuotavia kohteita ei löytynyt</string>
+    <string name="no_files_selected">Ei valittuja tiedostoja</string>
+    <string name="no_fingerprints_registered">Sinulla ei ole tallennettuja sormenjälkiä, lisää niitä laitteesi asetuksista</string>
+    <string name="no_items_found">Kohteita ei löytynyt.</string>
+    <string name="no_new_entries_for_importing">Ei uusia tuotavia kohteita</string>
+    <string name="no_new_items">Uusia kohteita ei löytynyt</string>
+    <string name="no_permission">Käyttöoikeutta ei ole</string>
+    <string name="no_phone_call_permission">Sovelluksella ei ole käyttöoikeutta puhelujen aloittamiseen, myönnä käyttöoikeus laitteen asetuksissa</string>
+    <string name="no_phone_number_found">Puhelinnumeroa ei löytynyt</string>
+    <string name="no_reminder">Ei muistutusta</string>
+    <string name="no_sound">Ei ääntä</string>
+    <string name="no_space">Kohteessa ei ole riittävästi tyhjää tilaa vapaana.\nVaaditaan %1$s, vapaana %2$s</string>
+    <string name="no_storage_permissions">Lupa tallennustilaan vaaditaan</string>
+    <string name="none">Ei mitään</string>
+    <string name="not_blocking_anyone">Ei estettyjä numeroita.</string>
+    <string msgid="6610465462668679431" name="not_selected">"Ei valittu"</string>
+    <string name="notes">Muistiinpanot</string>
+    <string name="notes_short">Muistiinpanot</string>
+    <string name="nothing">Ei mitään</string>
+    <string name="notification">Ilmoitus</string>
+    <string name="notification_sound">Ilmoitusääni</string>
+    <string name="notifications">Ilmoitukset</string>
+    <string name="notifications_disabled">Tämän sovelluksen ilmoitukset ovat poissa käytöstä. Kytke ilmoitukset päälle laitteesi asetuksista.</string>
+    <string name="november">Marraskuu</string>
+    <string name="november_short">Mar</string>
+    <string name="number">Numero</string>
+    <string name="number_of_items">Kohteiden lukumäärä</string>
+    <string name="number_picker_title">Number Picker (mukautettava numeronvalitsin)</string>
+    <string name="october">Lokakuu</string>
+    <string name="october_short">Lok</string>
+    <string name="ok">OK</string>
+    <string name="on_contact_click">Yhteystietoa painaessa</string>
+    <string name="one">Yksi</string>
+    <string name="open_biometric_dialog">Avaa biometrisen tunnistautumisen lomake</string>
+    <string name="open_playlist">Avaa soittolista</string>
+    <string name="open_the_recycle_bin">Avaa roskakori</string>
+    <string name="open_with">Avaa sovelluksessa</string>
+    <string name="other">Muut</string>
+    <string name="other_help">Muu apu</string>
+    <string name="otto_title">Otto (tapahtumaväylä)</string>
+    <string name="out_of_memory_error">Liian vähän muistia</string>
+    <string name="overwrite">Korvaa</string>
+    <string name="pager">Hakulaite</string>
+    <string name="password">Salasana</string>
+    <string name="password_protect_file_deletion">Suojaa tiedostojen poisto ja siirto salasanalla</string>
+    <string name="password_protect_hidden_items">Suojaa piilotetut salasanalla</string>
+    <string name="password_protect_whole_app">Suojaa koko sovellus salasanalla</string>
+    <string name="password_toggle_content_description">Näytä salasana</string>
+    <string name="path">Polku</string>
+    <string name="pattern">Kuvio</string>
+    <string name="pattern_renaming">Kuvio</string>
+    <string name="pattern_title">PatternLockView (kuviolukitus)</string>
+    <string name="pdf_view_pager_title">PDFViewPager (PDF-katseluohjelma)</string>
+    <string name="pdf_viewer_title">Android PdfViewer (PDF-katseluohjelma)</string>
+    <string name="permission_required">Käyttöoikeus vaaditaan</string>
+    <string name="phone_storage">Puhelimen muisti</string>
+    <string name="phone_storage_hidden">Puhelimen muisti (piilotettu muilta sovelluksilta)</string>
+    <string name="photoview_title">PhotoView (zoomattavat GIF-tiedostot)</string>
+    <string name="picasso_title">Picasso (kuvien lataus ja välimuisti)</string>
+    <string name="pin">PIN</string>
+    <string name="pin_item">Nastan kohta</string>
+    <string name="pin_must_be_4_digits_long">PIN-koodissa tulee olla vähintään 4 numeroa</string>
+    <string name="place_finger">Aseta sormi sormenjälkitunnistimelle</string>
+    <string name="platforms">Alustat</string>
+    <string name="play_next">Soita seuraavaksi</string>
+    <string name="playback_speed">Toisto-nopeuden</string>
+    <string name="playlist_empty">Soittolistasi on tyhjä</string>
+    <string name="playlist_name_exists">Samanniminen soittolista on jo olemassa</string>
+    <string name="playlists">Soittolistat</string>
+    <string name="playpause">Toista / Tauota</string>
+    <string name="please_enter_pin">Syötä PIN</string>
+    <string name="please_select_destination">Valitse kohde</string>
+    <string name="portrait_column_count">Muotokuvasarakkeiden määrä</string>
+    <string name="prepend_filenames">Lisää tekstiä tiedostonimen eteen</string>
+    <string name="prevent_phone_from_sleeping">Estä puhelinta siirtymästä virransäästöön kun sovellus on avattu ja käytössä</string>
+    <string name="previous">Edellinen</string>
+    <string name="primary_color">Ensisijainen väri</string>
+    <string name="print">Tulosta</string>
+    <string name="privacy_policy">Tietosuojakäytäntö</string>
+    <string name="pro_app_refund">Muista, että saat rahasi automaattisesti takaisin, jos poistat minkä tahansa maksullisista sovelluksistamme kahden tunnin sisällä asentamisesta. Jos haluat rahasi milloin vain myöhemmin takaisin, ota yhteyttä sähköpostitse hello@fossify.org ja saat rahat takaisin. Tämä tekee kokeilun helpoksi :)</string>
+    <string name="proceed_with_deletion">Haluatko varmasti poistaa?</string>
+    <string name="properties">Ominaisuudet</string>
+    <string name="protection_setup_successfully">Salasana tallennettu. Asenna sovellus uudelleen jos unohdat sen.</string>
+    <string name="purchase">Osta</string>
+    <string name="purchase_simple_thank_you">Osta Fossify Thank You</string>
+    <string name="purchase_thank_you"><![CDATA[\n \u0020 \u0020 \u0020 \u0020 \u0020 \u0020Osta <a href="https://play.google.com/store/apps/details?id=org.fossify.thankyou">Fossify Thank You</a> avataksesi ominaisuuden ja tukeaksesi kehitystä. Kiitos!\n \u0020 \u0020 \u0020 \u0020]]></string>
+    <string name="quality">Laatu</string>
+    <string name="random">Satunnainen</string>
+    <string msgid="5941395253238309765" name="range_end">"Alueen loppu"</string>
+    <string msgid="7097486360902471446" name="range_start">"Alueen alku"</string>
+    <string name="rate_this_app">Arvostele sovellus</string>
+    <string name="read_faq">Lue FAQ</string>
+    <string name="read_it">Lue</string>
+    <string name="recent_files_tab">Viimeksi käytetyt tiedostot</string>
+    <string name="record_audio">Tallenna ääntä</string>
+    <string name="record_video">Tallenna videota</string>
+    <string name="recycle_bin">Roskakori</string>
+    <string name="recycle_bin_cleaning_interval">Roskakorin tyhjennysväli</string>
+    <string name="recycle_bin_emptied">Roskakori tyhjennetty</string>
+    <string name="recycle_bin_empty">Roskakori on tyhjä</string>
+    <string name="redo">Tee uudelleen</string>
+    <string name="reduce_column_count">Vähennä sarakkeita</string>
+    <string name="reminder_triggers_in">Aikaa jäljellä ennen muistutusta:\n%s</string>
+    <string name="reminder_warning">Varmista että muistutus toimii ennenkuin turvaudut siihen. Se voi toimia virheellisesti laitteesi virransäästötoiminnoista riippuen.</string>
+    <string name="remove">Poista</string>
+    <string name="remove_all">Poista kaikki</string>
+    <string name="remove_all_description">Poista kaikki kansiot poissuljettujen listasta? Tämä ei poista kansioita.</string>
+    <string name="remove_current_song">Poista nykyinen kappale soittolistalta</string>
+    <string name="remove_exif">Poista EXIF</string>
+    <string name="remove_exif_confirmation">Haluatko varmasti poistaa EXIF-arvot kuten GPS-koordinaatit, kameran mallin yms.?</string>
+    <string name="remove_from_favorites">Poista suosikeista</string>
+    <string name="remove_from_playlist">Poista soittolistalta</string>
+    <string name="remove_from_playlist_description">Tämä poistaa vain kohteet soittolistalta \"%s\", todellisia tiedostoja ei poisteta.</string>
+    <string name="remove_from_queue">Poista jonosta</string>
+    <string name="remove_playlist">Poista soittolista</string>
+    <string name="remove_playlist_description">Tämä poistaa vain valitut soittolistat, ei varsinaisia tiedostoja.</string>
+    <string name="remove_playlist_description_placeholder">Tämä poistaa vain soittolistan \"%s\", ei varsinaisia tiedostoja.</string>
+    <string name="rename">Uudelleennimeä</string>
+    <string name="rename_date_time_pattern">%Y - vuosi\n%M - kuukausi\n%D - päivä\n%h - tunti\n%m - minuutti\n%s - sekunti\n%i - nouseva numero, alkaen numerosta 1</string>
+    <string name="rename_file">Uudelleennimeä tiedosto</string>
+    <string name="rename_file_error">Tiedostoa ei voitu uudelleennimetä</string>
+    <string name="rename_folder">Uudelleennimeä kansio</string>
+    <string name="rename_folder_empty">Kansiolle täytyy antaa nimi</string>
+    <string name="rename_folder_error">Kansiota ei voitu uudelleennimetä</string>
+    <string name="rename_folder_exists">Nimi on jo käytössä</string>
+    <string name="rename_folder_ok">Kansio uudelleennimetty</string>
+    <string name="rename_folder_root">Juurihakemistoa ei voi uudelleennimetä</string>
+    <string name="rename_in_sd_card_system_restriction">Järjestelmä ei salli uudelleennimeämistä tässä hakemistossa</string>
+    <string name="rename_internal_system_restriction">Kansioita ei voi nimetä uudelleen suoraan sisäisessä tallennustilassa, vain alikansioita</string>
+    <string name="rename_playlist">Nimeä soittolista uudelleen</string>
+    <string name="rename_song">Nimeä kappale uudelleen</string>
+    <string name="rename_song_empty">Täytä kaikki kentät</string>
+    <string name="rename_song_error">Uudelleen nimeämisen aikana tapahtui virhe</string>
+    <string name="renaming_folder">Uudelleennimetään kansio</string>
+    <string name="reorder_items_by_dragging">Uudelleenjärjestele kohteita vetämällä</string>
+    <string name="repeat_off">Toista pois päältä</string>
+    <string name="repeat_pattern">Toista kuvio</string>
+    <string name="repeat_pin">Toista PIN</string>
+    <string name="repeat_playlist">Toista kaikki</string>
+    <string name="repeat_song">Toista nykyinen kappale</string>
+    <string name="reprint_title">Reprint (sormenjälkisuojaus)</string>
+    <string name="request_the_required_permissions">Pyydä tarvittavia oikeuksia</string>
+    <string name="requires_fossify_thank_you">Vaatii Fossify Thank You:n</string>
+    <string name="rescan_media">Skannaa media uudelleen</string>
+    <string name="resize">Rajaa</string>
+    <string name="resolution">Resoluutio</string>
+    <string name="restore_all_files">Palauta kaikki tiedostot</string>
+    <string name="restore_defaults">Palauta oletukset</string>
+    <string name="restore_selected_files">Palauta valitut tiedostot</string>
+    <string name="restore_this_file">Palauta tämä tiedosto</string>
+    <string name="robolectric_title">Robolectric (testauspuitteet)</string>
+    <string name="root">Juurihakemisto</string>
+    <string name="row_count">Rivimäärä</string>
+    <string name="rtl_viewpager_title">RtlViewPager (oikealta vasemmalle-pyyhkäisy)</string>
+    <string name="sanselan_title">Apache Sanselan (kuvien metadatan luku)</string>
+    <string name="saturday">Lauantai</string>
+    <string name="saturday_letter">L</string>
+    <string name="saturday_short">La</string>
+    <string name="save">Tallenna</string>
+    <string name="save_as">Tallenna nimellä</string>
+    <string name="save_before_closing">Sinulla on tallentamattomia muutoksia. Tallennetaanko ennen sulkemista?</string>
+    <string name="saving">Tallennetaan…</string>
+    <string name="saving_label">Tallennetaan</string>
+    <string name="scanning">Haetaan…</string>
+    <string msgid="5659570757430909869" name="screen_lock_prompt_message">"Jatka lisäämällä näytön lukituksen avaustapa"</string>
+    <string name="scrolling">Vierittäminen</string>
+    <string name="sd_card">Muistikortti</string>
+    <string name="sd_card_usb_same">Muistikortin ja USB-laitteen polut eivät voi olla samat</string>
+    <string name="search">Haku</string>
+    <string name="search_albums">Etsi albumeita</string>
+    <string name="search_apps">Etsi sovelluksia</string>
+    <string name="search_artists">Etsi esittäjiä</string>
+    <string name="search_calls">Etsi puheluita</string>
+    <string name="search_contacts">Etsi yhteystietoja</string>
+    <string name="search_conversations">Etsi keskustelua</string>
+    <string name="search_events">Etsi tapahtumia</string>
+    <string name="search_favorites">Etsi suosikkeja</string>
+    <string name="search_files">Etsi tiedostoja</string>
+    <string name="search_files_and_folders">Etsi tiedostoja ja kansioita</string>
+    <string name="search_folders">Etsi kansioita</string>
+    <string name="search_groups">Etsi ryhmiä</string>
+    <string name="search_history">Etsi historiasta</string>
+    <string name="search_in_placeholder">Etsi kohteesta %s</string>
+    <string msgid="6264217191555673260" name="search_menu_title">"Haku"</string>
+    <string name="search_playlists">Etsi soittolistoja</string>
+    <string name="search_recordings">Etsi äänitteitä</string>
+    <string name="search_text">Etsi tekstiä</string>
+    <string name="search_tracks">Etsi kappaleita</string>
+    <string name="searchview_clear_text_content_description">Tyhjennä teksti</string>
+    <string name="searchview_navigation_content_description">Takaisin</string>
+    <string name="seconds_letter">%ds</string>
+    <string name="seconds_raw">sekunnit</string>
+    <string name="security">Turvallisuus</string>
+    <string name="select_a_different_color">Valitse eri väri</string>
+    <string name="select_all">Valitse kaikki</string>
+    <string name="select_destination">Valitse kohde</string>
+    <string name="select_file">Valitse tiedosto</string>
+    <string name="select_folder">Valitse kansio</string>
+    <string name="select_photo">Valitse kuva</string>
+    <string name="select_storage">Valitse tallennustila</string>
+    <string name="select_text">Valitse teksti</string>
+    <string msgid="6043586758067023" name="selected">"Valittu"</string>
+    <string name="send_email">Lähetä sähköpostia</string>
+    <string name="send_sms">Lähetä tekstiviesti</string>
+    <string name="september">Syyskuu</string>
+    <string name="september_short">Syys</string>
+    <string name="set_as">Aseta</string>
+    <string name="set_as_default">Aseta oletukseksi</string>
+    <string name="settings">Asetukset</string>
+    <string name="settings_exported_successfully">Asetukset viety onnistuneesti</string>
+    <string name="settings_imported_successfully">Asetukset tuotu onnistuneesti</string>
+    <string name="seven">Seitsemän</string>
+    <string name="share">Jaa</string>
+    <string name="share_text">Hei, tutustu %1$s täällä %2$s</string>
+    <string name="share_via">Jaa sovelluksella</string>
+    <string name="shared">Jaettu</string>
+    <string name="shortcut">Pikakuvake</string>
+    <string name="show_album_cover">Näytä albumin kansi päänäytössä</string>
+    <string name="show_call_confirmation_dialog">Näytä soiton vahvistusruutu ennen soittoa</string>
+    <string name="show_filename">Näytä tiedostonimi kappaleen otsikkona</string>
+    <string name="show_hidden_items">Näytä piilotetut tiedostot</string>
+    <string name="show_info_bubble">Näytä lisätietokupla vierityspalkista vierittäessä</string>
+    <string name="show_line_numbers">Näytä rivinumerot</string>
+    <string name="show_search">Näytä hakupalkki</string>
+    <string name="show_the_recycle_bin">Näytä roskakori</string>
+    <string name="shuffle_disabled">Shuffle pois käytöstä</string>
+    <string name="shuffle_enabled">Shuffle käytössä</string>
+    <string name="side_sheet_accessibility_pane_title">Sivupalkki</string>
+    <string name="sideloaded_app"><![CDATA[
+            Sovellusversiosi vaikuttaa korruptoituneelta. Lataa alkuperäinen versio <a href="%s">täältä</a>.
+        ]]></string>
+    <string name="simple_renaming">Yksinkertainen uudelleennimeäminen</string>
+    <string name="six">Kuusi</string>
+    <string name="size">Koon perusteella</string>
+    <string name="skip">Ohita</string>
+    <string name="skip_delete_confirmation">Älä koskaan kysy varmistusta tiedostoja poistaessa</string>
+    <string name="skip_the_recycle_bin">Ohita roskakori, poista tiedostot suoraan</string>
+    <string name="sleep_timer">Uniajastin</string>
+    <string name="small">Pieni</string>
+    <string name="sms_messenger_short">Tekstiviesti Messenger</string>
+    <string name="sms_mms_title">SMS MMS (SMS ja MMS-viestien käsittely)</string>
+    <string msgid="2792228137354697160" name="snackbar_pane_title">"Ilmoitus"</string>
+    <string name="snooze">Torkuta</string>
+    <string name="snooze_time">Torkkuaika</string>
+    <string name="social">Sosiaalinen</string>
+    <string name="solarized">Solarisoitu</string>
+    <string name="song_title">Kappaleen nimi</string>
+    <string name="sort_by">Järjestä</string>
+    <string name="sort_numeric_parts">Lajittele numeeriset osat tarkan arvon mukaan</string>
+    <string name="sort_randomly">Lajittele satunnaisesti</string>
+    <string name="source">Lähde</string>
+    <string name="source_and_destination_same">Lähde ja kohde eivät voi olla samat</string>
+    <string name="source_file_doesnt_exist">Lähdetiedostoa %s ei löydy</string>
+    <string name="start_free_trial">Aloita ilmainen kokeilujakso</string>
+    <string name="start_name_with_surname">Aloita sukunimellä</string>
+    <string name="start_week_on">Aloita viikko viikonpäivästä</string>
+    <string name="startup">Käynnistys</string>
+    <string msgid="4139871816613051306" name="state_empty">"Tyhjä"</string>
+    <string msgid="5834637030682409883" name="state_off">"Pois päältä"</string>
+    <string msgid="1490883874751719580" name="state_on">"Päällä"</string>
+    <string msgid="6277540029070332960" name="status_bar_notification_info_overflow">"999+"</string>
+    <string name="stetho_title">Stetho (virheenkorjaustietokannat)</string>
+    <string name="stop_playback_after_current_song">Lopeta toisto nykyisen kappaleen jälkeen</string>
+    <string name="stop_showing_excluded">Lopeta poissuljettujen näyttäminen</string>
+    <string name="stop_showing_hidden">Lopeta piilotettujen näyttäminen</string>
+    <string name="storage">Varastointi</string>
+    <string name="string_to_add">Lisättävä teksti</string>
+    <string name="subsampling_title">Subsampling Scale Image View (zoomattavat kuvannäkymät)</string>
+    <string name="sunday">Sunnuntai</string>
+    <string name="sunday_first">Aloita viikko sunnuntaista</string>
+    <string name="sunday_letter">S</string>
+    <string name="sunday_short">Su</string>
+    <string name="support">Tuki</string>
+    <string name="surname">Sukunimi</string>
+    <string name="swap_prev_next">Vaihda edellinen/seuraava kuulokepainikkeet</string>
+    <string msgid="2561197295334830845" name="switch_role">"Vaihda"</string>
+    <string name="system_default">Järjestelmän oletus</string>
+    <string name="system_folder_copy_restriction">Järjestelmä ei salli kopiointia tähän hakemistoon, ole hyvä ja valitse toinen</string>
+    <string name="system_folder_restriction">Järjestelmä ei salli toimintoa tässä kansiossa, ole hyvä ja valitse toinen</string>
+    <string name="system_service_disabled">Järjestelmän palvelu tiedostojen ja kansioiden valitsemiseen ei ole käytettävissä</string>
+    <string name="system_sounds">Järjestelmän äänet</string>
+    <string msgid="1672349317127674378" name="tab">"Välilehti"</string>
+    <string name="take_photo">Ota kuva</string>
+    <string msgid="5946805113151406391" name="template_percent">"<ns2:g id="PERCENTAGE">%1$d</ns2:g> prosenttia"</string>
+    <string name="temporarily_show_excluded">Näytä tilapäisesti poissuljetut</string>
+    <string name="temporarily_show_hidden">Näytä piilotetut väliaikaisesti</string>
+    <string name="text">Teksti</string>
+    <string name="text_color">Tekstin väri</string>
+    <string name="thank_you">Kiitos</string>
+    <string name="thank_you_short">Kiitos</string>
+    <string name="theme">Teema</string>
+    <string name="theme_and_colors">Teema ja värit</string>
+    <string name="third_party_licences">Kolmansien osapuolien lisenssit</string>
+    <string name="three">Kolme</string>
+    <string name="thumbnails">Esikatselukuvat</string>
+    <string name="thursday">Torstai</string>
+    <string name="thursday_letter">T</string>
+    <string name="thursday_short">To</string>
+    <string name="time_remaining">Aikaa jäljellä: \n%s</string>
+    <string name="title">Nimi</string>
+    <string name="title_is_not_available">Jos kappaleen nimeä ei ole saatavana</string>
+    <string name="today">Tänään</string>
+    <string name="toggle_filename">Tiedostonimien näkyvyys</string>
+    <string name="tomorrow">Huomenna</string>
+    <string name="too_many_incorrect_attempts">Liian monta virheellistä lukituksen avausyritystä. \nYritä uudelleen %d sekunnin kuluttua.</string>
+    <string msgid="3765533235322692011" name="tooltip_description">"vihjeteksti"</string>
+    <string msgid="3124740595719787496" name="tooltip_label">"näytä vihjeteksti"</string>
+    <string name="track_count">Kappalemäärä</string>
+    <string name="track_number">Kappaleen numero</string>
+    <string name="track_on_disk">%1$d.%2$s</string>
+    <string name="track_queue">Kappalejono</string>
+    <string name="tracks">Kappaleet</string>
+    <string name="translation">Käännös</string>
+    <string name="translation_arabic">Arabia</string>
+    <string name="translation_azerbaijani">Azerbaidžan</string>
+    <string name="translation_basque">Baski</string>
+    <string name="translation_belarusian">Valko-Venäjä</string>
+    <string name="translation_bengali">Bengali</string>
+    <string name="translation_breton">Bretoni</string>
+    <string name="translation_bulgarian">Bulgaria</string>
+    <string name="translation_catalan">Katalaani</string>
+    <string name="translation_central_kurdish">Soranî (Keskikurdi)</string>
+    <string name="translation_chinese_cn">kiina (yksinkertaistettu)</string>
+    <string name="translation_chinese_hk">Kiinalainen (Hongkong)</string>
+    <string name="translation_chinese_tw">kiina (perinteinen)</string>
+    <string name="translation_chuvash">Tšuvassi</string>
+    <string name="translation_croatian">Kroatia</string>
+    <string name="translation_czech">Tšekki</string>
+    <string name="translation_danish">Tanska</string>
+    <string name="translation_dutch">Hollanti</string>
+    <string name="translation_english">Englanti</string>
+    <string name="translation_esperanto">Esperanto</string>
+    <string name="translation_finnish">Suomi</string>
+    <string name="translation_french">Ranska</string>
+    <string name="translation_galician">Galego</string>
+    <string name="translation_german">Saksa</string>
+    <string name="translation_greek">Kreikka</string>
+    <string name="translation_gujarati">Gujarati</string>
+    <string name="translation_hebrew">Heprea</string>
+    <string name="translation_hindi">Hindi</string>
+    <string name="translation_hungarian">Unkari</string>
+    <string name="translation_indonesian">Indonesia</string>
+    <string name="translation_italian">Italia</string>
+    <string name="translation_japanese">Japani</string>
+    <string name="translation_kabyle">Kabyyli</string>
+    <string name="translation_korean">Korea</string>
+    <string name="translation_latvian">Latvialainen</string>
+    <string name="translation_lithuanian">Liettua</string>
+    <string name="translation_nepali">Nepali</string>
+    <string name="translation_norwegian">Norja</string>
+    <string name="translation_persian">Persia</string>
+    <string name="translation_polish">Puola</string>
+    <string name="translation_portuguese">Portugali</string>
+    <string name="translation_romanian">Romania</string>
+    <string name="translation_russian">Venäläinen</string>
+    <string name="translation_serbian">Serbia</string>
+    <string name="translation_slovak">Slovakki</string>
+    <string name="translation_slovenian">Sloveeni</string>
+    <string name="translation_spanish">Espanja</string>
+    <string name="translation_swedish">Ruotsi</string>
+    <string name="translation_tamil">Tamili</string>
+    <string name="translation_turkish">Turkki</string>
+    <string name="translation_ukrainian">Ukraina</string>
+    <string name="translation_vietnamese">Vietnam</string>
+    <string name="translation_welsh">Kymri</string>
+    <string name="transparent">Läpinäkyvä</string>
+    <string name="transparent_color">Läpinäkyvä väri</string>
+    <string name="trial_expired">Kokeilujakso on päättynyt</string>
+    <string name="trial_expires_soon">Ilmainen kokeilusi päättyy pian.</string>
+    <string name="tuesday">Tiistai</string>
+    <string name="tuesday_letter">T</string>
+    <string name="tuesday_short">Ti</string>
+    <string name="two">Kaksi</string>
+    <string name="type_2_characters">Syötä vähintään 2 merkkiä hakeaksesi.</string>
+    <string name="unblock">Poista esto</string>
+    <string name="unblock_contact">Poista yhteystiedon esto</string>
+    <string name="unblock_contact_fail">Yhteystiedon estoa ei voitu poistaa</string>
+    <string name="unblock_contact_success">Yhteystiedon esto poistettu</string>
+    <string name="undo">Kumoa</string>
+    <string name="undo_changes">Peru muutokset</string>
+    <string name="undo_changes_confirmation">Haluatko varmasti perua muutokset?</string>
+    <string name="uneven_grid">Epätasainen ruudukko</string>
+    <string name="unhide">Näytä piilotetut</string>
+    <string name="unhide_folder">Näytä piilotettu kansio</string>
+    <string name="unknown">Tuntematon</string>
+    <string name="unknown_error_occurred">Tapahtui tuntematon virhe</string>
+    <string name="unlock_folder">Avaa kansion lukitus</string>
+    <string name="unlock_for_one_final_day">Avaa sovelluksen lukitus yhdelle viimeiselle päivälle</string>
+    <string name="unpin_item">Poista kohteen kiinnitys</string>
+    <string name="update_thank_you">Päivitä Fossify Thank You viimeisimpään versioon</string>
+    <string name="updating">Päivitetään…</string>
+    <string name="upgrade">Päivitä</string>
+    <string name="upgrade_calendar">Sinun tulee yhdistää paikallisesti tallennetut tapahtumat manuaalisesti viemällä ne .ics-tiedostoon ja sen jälkeen tuomalla tiedostosta. Löydät vienti- ja tuontipainikkeet päävalikosta.</string>
+    <string name="usb">USB</string>
+    <string name="usb_detected">Laitteeseesi on kytketty USB-lisälaite. Jotta tiedostot lisälaitteelta näkyvät oikein, vaaditaan lisäkäyttöoikeus.</string>
+    <string name="use_24_hour_time_format">Käytä 24:n tunnin kelloa</string>
+    <string msgid="6524145989441579428" name="use_biometric_label">"Käytä biometriikkaa"</string>
+    <string msgid="5385448280139639016" name="use_biometric_or_screen_lock_label">"Käytä biometriikkaa tai näytön lukitusta"</string>
+    <string name="use_custom_sorting">Käytä mukautettua lajittelua</string>
+    <string name="use_default">Käytä oletusta</string>
+    <string name="use_english_language">Käytä englannin kieltä</string>
+    <string msgid="6533512708069459542" name="use_face_label">"Käytä kasvoja"</string>
+    <string msgid="2116180187159450292" name="use_face_or_screen_lock_label">"Käytä kasvojentunnistusavausta tai näytön lukitusta"</string>
+    <string msgid="6961788485681412417" name="use_fingerprint_label">"Käytä sormenjälkeä"</string>
+    <string msgid="7577690399303139443" name="use_fingerprint_or_screen_lock_label">"Käytä sormenjälkeä tai näytön lukitusta"</string>
+    <string name="use_for_this_album">Käytä vain tähän albumiin</string>
+    <string name="use_for_this_folder">Käytä vain tässä kansiossa</string>
+    <string name="use_for_this_playlist">Käytä vain tälle soittolistalle</string>
+    <string name="use_same_snooze">Käytä aina samaa torkkuaikaa</string>
+    <string msgid="5459869335976243512" name="use_screen_lock_label">"Käytä näytön lukitusta"</string>
+    <string name="value">Arvo</string>
+    <string name="value_cannot_be_empty">Arvo ei voi olla tyhjä</string>
+    <string name="value_copied_to_clipboard">Kopioitu leikepöydälle</string>
+    <string name="value_copied_to_clipboard_show">Kopioitu leikepöydälle:\n%s</string>
+    <string name="version_placeholder">Versio %s</string>
+    <string name="vibrate_on_button_press">Värähdä painikkeista</string>
+    <string name="view_contact">Näytä yhteystieto</string>
+    <string name="view_contact_details">Näytä yhteystieto</string>
+    <string name="visibility">Näkyvyys</string>
+    <string name="voice_recorder_short">Ääninauhuri</string>
+    <string name="volume">Tilavuus</string>
+    <string name="wallpapers">Taustat</string>
+    <string name="website">Verkkosivusto</string>
+    <string name="website_label">Lähdekoodin löydät täältä</string>
+    <string name="wednesday">Keskiviikko</string>
+    <string name="wednesday_letter">K</string>
+    <string name="wednesday_short">Ke</string>
+    <string name="week_number_short">vko</string>
+    <string name="welcome_to_app_name">Tervetuloa sovellukseen %s!</string>
+    <string name="whats_new">Mitä uutta</string>
+    <string name="whats_new_disclaimer">* tässä mainitaan vain isot muutokset, ei pieniä korjauksia</string>
+    <string name="white">Valkoinen</string>
+    <string name="widgets">Pienoissovellukset</string>
+    <string name="work">Työ</string>
+    <string name="work_fax">Faksi (työ)</string>
+    <string name="wrong_folder_selected">Väärä kansio valittu, valitse \'%s\'</string>
+    <string name="wrong_pattern">Väärä kuvio</string>
+    <string name="wrong_pin">Väärä PIN</string>
+    <string name="wrong_root_selected">Väärä kansio valittu, valitse muistikortin juurihakemisto</string>
+    <string name="wrong_root_selected_usb">Väärä kansio valittu, valitse USB-laitteen root-kansio</string>
+    <string name="year">Vuosi</string>
+    <string name="yes">Kyllä</string>
+    <string name="yesterday">Eilen</string>
+    <string name="your_sounds">Omat äänet</string>
+    <string name="zero">Nolla</string>
+    <string name="zip4j_title">Zip4j (ZIP-pakkaus ja purku)</string>
+</resources>
