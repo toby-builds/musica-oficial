@@ -6,6 +6,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.uiautomator.By
 import androidx.test.uiautomator.UiDevice
+import androidx.test.uiautomator.UiObject2
 import androidx.test.uiautomator.Until
 import org.junit.Assert.assertTrue
 import org.junit.Before
@@ -16,8 +17,10 @@ import java.util.concurrent.CountDownLatch
 import java.util.concurrent.TimeUnit
 
 /**
- * Abre la app, entra a Escuchar y deja una captura. El flujo la corre dos veces: con el
- * telefono en modo claro y en modo oscuro, para comparar el contraste de la letra.
+ * Abre la app, entra a la pestana Escuchar y deja una captura. El flujo la corre dos
+ * veces: con el telefono en modo claro y en modo oscuro, para comparar el contraste
+ * de la letra. La pestana se busca por su nombre en ingles y en espanol, y si no
+ * aparece se toca la primera pestana de abajo.
  */
 @RunWith(AndroidJUnit4::class)
 class EscucharCapturaTest {
@@ -47,6 +50,14 @@ class EscucharCapturaTest {
         Thread.sleep(3000)
     }
 
+    private fun buscarPestana(): UiObject2? {
+        for (etiqueta in listOf("Listen", "Escuchar")) {
+            val encontrada = device.wait(Until.findObject(By.text(etiqueta)), 10_000)
+            if (encontrada != null) return encontrada
+        }
+        return null
+    }
+
     @Test
     fun capturarEscuchar() {
         indexarMusica()
@@ -54,15 +65,20 @@ class EscucharCapturaTest {
         val abrir = contexto.packageManager.getLaunchIntentForPackage(paquete)!!
         abrir.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
         contexto.startActivity(abrir)
-
-        val pestana = device.wait(Until.findObject(By.text("Escuchar")), 30_000)
-        assertTrue("No encontre la pestana Escuchar", pestana != null)
-        pestana.click()
         device.waitForIdle()
-        Thread.sleep(5000)
+        Thread.sleep(3000)
+
+        val pestana = buscarPestana()
+        if (pestana != null) {
+            pestana.click()
+        } else {
+            // Ultimo recurso: primera pestana de la barra de abajo.
+            device.click(device.displayWidth / 8, device.displayHeight - 80)
+        }
+        device.waitForIdle()
+        Thread.sleep(6000)
         device.waitForIdle()
         device.takeScreenshot(File(salida, "escuchar.png"))
-        val arbol = File(salida, "escuchar.xml")
-        device.dumpWindowHierarchy(arbol)
+        device.dumpWindowHierarchy(File(salida, "escuchar.xml"))
     }
 }

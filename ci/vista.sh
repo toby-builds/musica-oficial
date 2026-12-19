@@ -48,26 +48,36 @@ adb shell find /sdcard/Music -name '*.mp3'
 
 chmod +x gradlew
 
+correr_prueba() {
+  local modo="$1"
+  ./gradlew --no-daemon :app:connectedFossDebugAndroidTest \
+    -Pandroid.testInstrumentationRunnerArguments.class=org.fossify.musicplayer.EscucharCapturaTest > "/tmp/prueba-$modo.log" 2>&1
+  local estado=$?
+  echo "salida de la prueba ($modo): $estado"
+  tail -40 "/tmp/prueba-$modo.log"
+  echo "--- resultados de la prueba ($modo)"
+  find app/build/outputs/androidTest-results -name '*.xml' -print -exec cat {} \; 2>/dev/null | head -80
+  mkdir -p capturas
+  adb pull "/sdcard/Android/data/${PAQUETE}/files/capturas/escuchar.png" "capturas/$modo.png" || true
+  adb pull "/sdcard/Android/data/${PAQUETE}/files/capturas/escuchar.xml" "capturas/$modo.xml" || true
+  return $estado
+}
+
 echo "--- modo claro"
 adb shell cmd uimode night no
 adb shell am force-stop "$PAQUETE" || true
 set +e
-./gradlew --no-daemon :app:connectedFossDebugAndroidTest \
-  -Pandroid.testInstrumentationRunnerArguments.class=org.fossify.musicplayer.EscucharCapturaTest
+correr_prueba claro
 CLARO=$?
 set -e
-mkdir -p capturas
-adb pull "/sdcard/Android/data/${PAQUETE}/files/capturas/escuchar.png" capturas/claro.png || true
 
 echo "--- modo oscuro"
 adb shell cmd uimode night yes
 adb shell am force-stop "$PAQUETE" || true
 set +e
-./gradlew --no-daemon :app:connectedFossDebugAndroidTest \
-  -Pandroid.testInstrumentationRunnerArguments.class=org.fossify.musicplayer.EscucharCapturaTest
+correr_prueba oscuro
 OSCURO=$?
 set -e
-adb pull "/sdcard/Android/data/${PAQUETE}/files/capturas/escuchar.png" capturas/oscuro.png || true
 
 echo "--- archivos"
 ls -la capturas

@@ -60,9 +60,15 @@ jobs:
           arch: x86_64
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
-          script: bash ci/vista.sh 2>&1 | tee capturas.log
+          script: |
+            set +e
+            bash ci/vista.sh > capturas.log 2>&1
+            ESTADO=$?
+            tail -80 capturas.log
+            exit $ESTADO
 
       - name: Publicar el APK
+        if: always()
         run: |
           APK=$(ls app/build/outputs/apk/foss/debug/*.apk | head -1)
           mkdir -p /tmp/apk
@@ -91,11 +97,12 @@ jobs:
           cp build.log /tmp/build.log 2>/dev/null || true
           mkdir -p /tmp/ev
           cp capturas/*.png /tmp/ev/ 2>/dev/null || true
+          cp capturas/*.xml /tmp/ev/ 2>/dev/null || true
           git config user.name capturas
           git config user.email capturas@local
           git checkout --orphan cap-tmp
           git rm -rf . -q
-          cp /tmp/ev/*.png . 2>/dev/null || true
+          cp /tmp/ev/* . 2>/dev/null || true
           cp /tmp/capturas.log . 2>/dev/null || true
           cp /tmp/build.log . 2>/dev/null || true
           git add -A
