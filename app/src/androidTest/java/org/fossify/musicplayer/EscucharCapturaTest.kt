@@ -49,10 +49,17 @@ class EscucharCapturaTest {
         Thread.sleep(3000)
     }
 
+    /**
+     * Busca la pestana de abajo por su texto. Se queda con la mas baja de todas las
+     * coincidencias: "Buscar" tambien aparece como pista del campo de arriba.
+     */
     private fun buscarPestana(etiquetas: List<String>): UiObject2? {
         for (etiqueta in etiquetas) {
-            val encontrada = device.wait(Until.findObject(By.text(etiqueta)), 8_000)
-            if (encontrada != null) return encontrada
+            device.wait(Until.hasObject(By.text(etiqueta)), 8_000)
+            val candidatas = device.findObjects(By.text(etiqueta))
+            if (candidatas.isNotEmpty()) {
+                return candidatas.maxByOrNull { it.visibleBounds.top }
+            }
         }
         return null
     }

@@ -71,6 +71,8 @@ class BibliotecaFragment(context: Context, attributeSet: AttributeSet) : MyViewP
         }
 
         binding.bibliotecaTabs.getTabAt(binding.bibliotecaPager.currentItem)?.select()
+        // La tira arranca en la primera pestana, sin desplazamiento inicial.
+        binding.bibliotecaTabs.post { binding.bibliotecaTabs.setScrollPosition(0, 0f, true) }
         pintarPestanas(activity)
     }
 

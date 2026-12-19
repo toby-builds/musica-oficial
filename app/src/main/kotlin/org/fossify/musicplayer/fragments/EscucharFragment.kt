@@ -108,7 +108,7 @@ class EscucharFragment(context: Context, attributeSet: AttributeSet) : MyViewPag
             fila.escucharFilaDuracion.setTextColor(colorDuracion)
 
             fila.escucharFilaTitulo.text = pista.title
-            fila.escucharFilaInfo.text = pista.artist
+            fila.escucharFilaInfo.text = nombreArtista(pista.artist)
             fila.escucharFilaDuracion.text = pista.duration.getFormattedDuration()
             fila.escucharFilaDivisor.visibility = if (indice == pistas.lastIndex) View.GONE else View.VISIBLE
 
@@ -123,6 +123,12 @@ class EscucharFragment(context: Context, attributeSet: AttributeSet) : MyViewPag
             }
             contenedor.addView(fila.root)
         }
+    }
+
+    /** El almacenamiento del telefono devuelve "<unknown>" cuando no hay etiqueta de artista. */
+    private fun nombreArtista(artista: String): String {
+        val limpio = artista.trim()
+        return if (limpio.isEmpty() || limpio == android.provider.MediaStore.UNKNOWN_STRING || limpio == "<unknown>") "" else limpio
     }
 
     private fun loadCover(fila: ItemEscucharBinding, portada: Any?) {

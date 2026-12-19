@@ -54,16 +54,15 @@ class TracksFragment(context: Context, attributeSet: AttributeSet) : MyViewPager
 
                 binding.tracksPlaceholder.beVisibleIf(tracks.isEmpty())
 
-                // Biblioteca en cuadricula de tres columnas, como la pantalla aprobada.
-                if (binding.tracksList.layoutManager !is GridLayoutManager) {
-                    val side = resources.getDimensionPixelSize(org.fossify.commons.R.dimen.normal_margin)
-                    binding.tracksList.setPadding(side, 0, side, 0)
-                    binding.tracksList.layoutManager = GridLayoutManager(context, 3)
+                // Canciones como lista, al estilo de Apple Music.
+                if (binding.tracksList.layoutManager !is androidx.recyclerview.widget.LinearLayoutManager) {
+                    binding.tracksList.setPadding(0, 0, 0, 0)
+                    binding.tracksList.layoutManager = androidx.recyclerview.widget.LinearLayoutManager(context)
                 }
 
                 val adapter = binding.tracksList.adapter
                 if (adapter == null) {
-                    TracksAdapter(activity = activity, recyclerView = binding.tracksList, sourceType = TracksAdapter.TYPE_TRACKS, items = tracks, useGrid = true) {
+                    TracksAdapter(activity = activity, recyclerView = binding.tracksList, sourceType = TracksAdapter.TYPE_TRACKS, items = tracks, useGrid = false) {
                         activity.hideKeyboard()
                         activity.handleNotificationPermission { granted ->
                             if (granted) {
