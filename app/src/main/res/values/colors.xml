@@ -12,4 +12,20 @@
     <color name="sheet_chip_text">#E6FFFFFF</color>
     <color name="sheet_chip_text_selected">#FF0B2B27</color>
     <color name="sheet_divider">#1FFFFFFF</color>
+
+    <!-- Apple Music -->
+    <color name="apple_accent">#FA0128</color>
+    <color name="apple_accent_soft">#FA2D48</color>
+    <color name="apple_canvas">#FFFFFF</color>
+    <color name="apple_surface_1">#F2F2F7</color>
+    <color name="apple_surface_2">#FFFFFF</color>
+    <color name="apple_surface_3">#E5E5EA</color>
+    <color name="apple_separator">#54C6C6C8</color>
+    <color name="apple_text_1">#000000</color>
+    <color name="apple_text_2">#993C3C43</color>
+    <color name="apple_text_3">#4D3C3C43</color>
+    <color name="apple_bar_veil">#CCFFFFFF</color>
+    <color name="apple_player_progress_track">#4DFFFFFF</color>
+    <color name="apple_player_progress_fill">#FFFFFF</color>
+    <color name="apple_player_scrim">#59000000</color>
 </resources>

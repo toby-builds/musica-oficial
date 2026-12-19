@@ -1,0 +1,57 @@
+name: Compilar (rapido)
+
+# Solo compila, para ver rapido si el codigo rompe algo. La prueba en el emulador
+# y la publicacion del APK las hace el flujo "Arreglo de contraste en Escuchar".
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  FIXED_SIGNING_STORE_FILE: placeholder
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Preparar la firma
+        env:
+          KEYSTORE_B64: ${{ secrets.KEYSTORE_B64 }}
+          KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASS }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+        run: |
+          echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/musica.p12"
+          {
+            echo "FIXED_SIGNING_STORE_FILE=$RUNNER_TEMP/musica.p12"
+            echo "FIXED_SIGNING_KEY_ALIAS=$KEY_ALIAS"
+            echo "FIXED_SIGNING_KEY_PASSWORD=$KEYSTORE_PASS"
+            echo "FIXED_SIGNING_STORE_PASSWORD=$KEYSTORE_PASS"
+          } >> "$GITHUB_ENV"
+
+      - name: Compilar
+        run: |
+          chmod +x gradlew
+          ./gradlew --no-daemon :app:assembleFossDebug 2>&1 | tee build.log
+
+      - name: Guardar el registro
+        if: always()
+        run: |
+          git config user.name registro
+          git config user.email registro@local
+          git checkout --orphan log-tmp
+          git rm -rf . -q
+          cp build.log . 2>/dev/null || true
+          git add -A
+          git commit -qm "registro de la corrida ${GITHUB_RUN_NUMBER}" || true
+          git push -f origin HEAD:registro

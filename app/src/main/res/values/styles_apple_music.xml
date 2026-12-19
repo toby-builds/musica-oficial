@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppleText.LargeTitle">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_large_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">@color/apple_text_1</item>
+    </style>
+
+    <style name="AppleText.CollapsedTitle">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_collapsed_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">@color/apple_text_1</item>
+    </style>
+
+    <style name="AppleText.SectionTitle">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_section_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.015</item>
+        <item name="android:textColor">@color/apple_text_1</item>
+    </style>
+
+    <style name="AppleText.SheetTitle">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_sheet_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/apple_text_1</item>
+    </style>
+
+    <style name="AppleText.TrackTitle">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_track_title</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">@color/apple_text_1</item>
+    </style>
+
+    <style name="AppleText.Body">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_body</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">@color/apple_text_1</item>
+    </style>
+
+    <style name="AppleText.Subtitle">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_subtitle</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/apple_text_2</item>
+    </style>
+
+    <style name="AppleText.Caption">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_caption</item>
+        <item name="android:letterSpacing">-0.005</item>
+        <item name="android:textColor">@color/apple_text_3</item>
+    </style>
+
+    <style name="AppleText.TabLabel">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_tab_label</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="AppleText.LyricActive">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_lyric_active</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.015</item>
+        <item name="android:textColor">@color/apple_player_progress_fill</item>
+    </style>
+
+    <style name="AppleText.LyricNeighbor">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="fontFamily">@font/inter</item>
+        <item name="android:textSize">@dimen/apple_text_lyric_neighbor</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:textColor">@color/apple_player_progress_track</item>
+    </style>
+</resources>
+

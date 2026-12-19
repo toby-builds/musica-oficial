@@ -6,8 +6,6 @@ name: Arreglo de contraste en Escuchar
 # el APK y las capturas en ramas.
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

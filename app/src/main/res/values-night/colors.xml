@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Apple Music, modo oscuro -->
+    <color name="apple_accent">#FA0128</color>
+    <color name="apple_accent_soft">#FA2D48</color>
+    <color name="apple_canvas">#000000</color>
+    <color name="apple_surface_1">#1C1C1E</color>
+    <color name="apple_surface_2">#2C2C2E</color>
+    <color name="apple_surface_3">#3A3A3C</color>
+    <color name="apple_separator">#38383A</color>
+    <color name="apple_text_1">#FFFFFF</color>
+    <color name="apple_text_2">#99EBEBF5</color>
+    <color name="apple_text_3">#4DEBEBF5</color>
+    <color name="apple_bar_veil">#99000000</color>
+    <color name="apple_player_progress_track">#4DFFFFFF</color>
+    <color name="apple_player_progress_fill">#FFFFFF</color>
+    <color name="apple_player_scrim">#59000000</color>
+</resources>

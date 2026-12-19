@@ -3,96 +3,123 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/escuchar_fragment_holder"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/apple_canvas">
 
-    <ScrollView
+    <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:fillViewport="true">
+        android:layout_height="match_parent">
 
-        <LinearLayout
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/escuchar_scroll"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:paddingBottom="@dimen/normal_margin">
-
-            <org.fossify.commons.views.MyTextView
-                android:id="@+id/escuchar_title"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:paddingStart="@dimen/activity_margin"
-                android:paddingTop="@dimen/activity_margin"
-                android:paddingEnd="@dimen/activity_margin"
-                android:text="@string/escuchar"
-                android:textSize="28sp"
-                android:textStyle="bold" />
-
-            <org.fossify.commons.views.MyTextView
-                android:id="@+id/escuchar_ultimo_label"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:paddingStart="@dimen/activity_margin"
-                android:paddingTop="@dimen/activity_margin"
-                android:paddingEnd="@dimen/activity_margin"
-                android:paddingBottom="@dimen/tiny_margin"
-                android:text="@string/escuchar_ultimo"
-                android:textSize="@dimen/bigger_text_size"
-                android:textStyle="bold" />
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:fillViewport="true"
+            android:paddingTop="52dp"
+            android:paddingBottom="120dp">
 
             <LinearLayout
-                android:id="@+id/escuchar_ultimo_lista"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical" />
+                android:orientation="vertical">
 
-            <org.fossify.commons.views.MyTextView
-                android:id="@+id/escuchar_mas_label"
+                <TextView
+                    android:id="@+id/escuchar_title"
+                    style="@style/AppleText.LargeTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="@dimen/apple_margin_horizontal"
+                    android:paddingTop="8dp"
+                    android:paddingEnd="@dimen/apple_margin_horizontal"
+                    android:paddingBottom="8dp"
+                    android:text="@string/escuchar" />
+
+                <TextView
+                    android:id="@+id/escuchar_ultimo_label"
+                    style="@style/AppleText.SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="@dimen/apple_margin_horizontal"
+                    android:paddingTop="@dimen/apple_section_spacing"
+                    android:paddingEnd="@dimen/apple_margin_horizontal"
+                    android:paddingBottom="@dimen/apple_row_gap"
+                    android:text="@string/escuchar_ultimo" />
+
+                <LinearLayout
+                    android:id="@+id/escuchar_ultimo_lista"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/escuchar_mas_label"
+                    style="@style/AppleText.SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="@dimen/apple_margin_horizontal"
+                    android:paddingTop="@dimen/apple_section_spacing"
+                    android:paddingEnd="@dimen/apple_margin_horizontal"
+                    android:paddingBottom="@dimen/apple_row_gap"
+                    android:text="@string/escuchar_mas" />
+
+                <LinearLayout
+                    android:id="@+id/escuchar_mas_lista"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/escuchar_agregado_label"
+                    style="@style/AppleText.SectionTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingStart="@dimen/apple_margin_horizontal"
+                    android:paddingTop="@dimen/apple_section_spacing"
+                    android:paddingEnd="@dimen/apple_margin_horizontal"
+                    android:paddingBottom="@dimen/apple_row_gap"
+                    android:text="@string/escuchar_agregado" />
+
+                <LinearLayout
+                    android:id="@+id/escuchar_agregado_lista"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+
+                <TextView
+                    android:id="@+id/escuchar_vacio"
+                    style="@style/AppleText.Subtitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:padding="@dimen/apple_section_spacing"
+                    android:text="@string/escuchar_vacio"
+                    android:visibility="gone"
+                    tools:visibility="gone" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <FrameLayout
+            android:id="@+id/escuchar_collapsed_header"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:alpha="0"
+            android:background="@color/apple_bar_veil">
+
+            <TextView
+                android:id="@+id/escuchar_collapsed_title"
+                style="@style/AppleText.CollapsedTitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:paddingStart="@dimen/activity_margin"
-                android:paddingTop="@dimen/activity_margin"
-                android:paddingEnd="@dimen/activity_margin"
-                android:paddingBottom="@dimen/tiny_margin"
-                android:text="@string/escuchar_mas"
-                android:textSize="@dimen/bigger_text_size"
-                android:textStyle="bold" />
+                android:layout_gravity="center"
+                android:maxLines="1"
+                android:text="@string/escuchar" />
 
-            <LinearLayout
-                android:id="@+id/escuchar_mas_lista"
+            <View
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical" />
-
-            <org.fossify.commons.views.MyTextView
-                android:id="@+id/escuchar_agregado_label"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:paddingStart="@dimen/activity_margin"
-                android:paddingTop="@dimen/activity_margin"
-                android:paddingEnd="@dimen/activity_margin"
-                android:paddingBottom="@dimen/tiny_margin"
-                android:text="@string/escuchar_agregado"
-                android:textSize="@dimen/bigger_text_size"
-                android:textStyle="bold" />
-
-            <LinearLayout
-                android:id="@+id/escuchar_agregado_lista"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:orientation="vertical" />
-
-            <org.fossify.commons.views.MyTextView
-                android:id="@+id/escuchar_vacio"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:alpha="0.8"
-                android:gravity="center"
-                android:padding="@dimen/activity_margin"
-                android:text="@string/escuchar_vacio"
-                android:textSize="@dimen/bigger_text_size"
-                android:textStyle="italic"
-                android:visibility="gone"
-                tools:visibility="gone" />
-        </LinearLayout>
-    </ScrollView>
+                android:layout_height="@dimen/apple_separator_height"
+                android:layout_gravity="bottom"
+                android:background="@color/apple_separator" />
+        </FrameLayout>
+    </FrameLayout>
 </org.fossify.musicplayer.fragments.EscucharFragment>
