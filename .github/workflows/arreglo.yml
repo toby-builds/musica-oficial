@@ -49,16 +49,9 @@ jobs:
           chmod +x gradlew
           set -o pipefail
           export GRADLE_OPTS="-Dorg.gradle.internal.http.connectionTimeout=120000 -Dorg.gradle.internal.http.socketTimeout=120000"
-          intento=1
-          until ./gradlew --no-daemon :app:assembleFossDebug 2>&1 | tee build.log; do
-            if [ "$intento" -ge 4 ]; then
-              echo "Gradle fallo cuatro veces"
-              exit 1
-            fi
-            intento=$((intento + 1))
-            echo "Reintento $intento: el runner no alcanzo a bajar el plugin de Android"
-            sleep 60
-          done
+          # Una sola pasada, como en Galeria y Clave: el bucle de reintentos era lo que
+          # estiraba este paso de 3 minutos a 15 cuando el runner no bajaba el plugin.
+          ./gradlew --no-daemon :app:assembleFossDebug 2>&1 | tee build.log
       - name: Comprobar que abre y no se cierra
         uses: reactivecircus/android-emulator-runner@v2
         with:
