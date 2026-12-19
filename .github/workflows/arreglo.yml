@@ -1,0 +1,93 @@
+name: Arreglo de contraste en Escuchar
+
+# Compila la app oficial con el arreglo del contraste, firmada con la llave nueva,
+# la prueba en el emulador en modo claro y oscuro, y deja el APK y las capturas en ramas.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Preparar la firma
+        run: |
+          echo "${{ secrets.KEYSTORE_B64 }}" | base64 -d > "$RUNNER_TEMP/musica.jks"
+          cat > keystore.properties <<PROPS
+          storeFile=$RUNNER_TEMP/musica.jks
+          storePassword=${{ secrets.KEYSTORE_PASS }}
+          keyAlias=${{ secrets.KEY_ALIAS }}
+          keyPassword=${{ secrets.KEYSTORE_PASS }}
+          PROPS
+          ls -l "$RUNNER_TEMP/musica.jks"
+
+      - name: Habilitar KVM para el emulador
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Compilar
+        run: |
+          chmod +x gradlew
+          set -o pipefail
+          ./gradlew --no-daemon :app:assembleFossRelease 2>&1 | tee build.log
+
+      - name: Emulador - claro y oscuro
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
+          script: bash ci/vista.sh 2>&1 | tee capturas.log
+
+      - name: Publicar el APK
+        run: |
+          APK=$(ls app/build/outputs/apk/foss/release/*.apk | head -1)
+          mkdir -p /tmp/apk
+          cp "$APK" /tmp/apk/toby-music.apk
+          AAPT=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 2>/dev/null | tail -1)
+          if [ -n "$AAPT" ]; then "$AAPT" dump badging /tmp/apk/toby-music.apk > /tmp/apk/info.txt 2>&1 || true; fi
+          sha256sum /tmp/apk/toby-music.apk > /tmp/apk/sha256.txt
+          stat -c '%s bytes' /tmp/apk/toby-music.apk >> /tmp/apk/sha256.txt
+          cat /tmp/apk/sha256.txt
+          git config user.name apk
+          git config user.email apk@local
+          git checkout --orphan apk-tmp
+          git rm -rf . -q
+          cp /tmp/apk/* .
+          git add -A
+          git commit -qm "APK de la corrida ${GITHUB_RUN_NUMBER}"
+          git push -f origin HEAD:apk
+
+      - name: Publicar capturas y registro
+        if: always()
+        run: |
+          cp capturas.log /tmp/capturas.log 2>/dev/null || true
+          cp build.log /tmp/build.log 2>/dev/null || true
+          mkdir -p /tmp/ev
+          cp capturas/*.png /tmp/ev/ 2>/dev/null || true
+          git config user.name capturas
+          git config user.email capturas@local
+          git checkout --orphan cap-tmp
+          git rm -rf . -q
+          cp /tmp/ev/*.png . 2>/dev/null || true
+          cp /tmp/capturas.log . 2>/dev/null || true
+          cp /tmp/build.log . 2>/dev/null || true
+          git add -A
+          git commit -qm "capturas de la corrida ${GITHUB_RUN_NUMBER}" || true
+          git push -f origin HEAD:capturas

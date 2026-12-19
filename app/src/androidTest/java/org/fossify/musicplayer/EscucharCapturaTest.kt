@@ -1,0 +1,68 @@
+package org.fossify.musicplayer
+
+import android.content.Intent
+import android.media.MediaScannerConnection
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import androidx.test.uiautomator.By
+import androidx.test.uiautomator.UiDevice
+import androidx.test.uiautomator.Until
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.io.File
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.TimeUnit
+
+/**
+ * Abre la app, entra a Escuchar y deja una captura. El flujo la corre dos veces: con el
+ * telefono en modo claro y en modo oscuro, para comparar el contraste de la letra.
+ */
+@RunWith(AndroidJUnit4::class)
+class EscucharCapturaTest {
+
+    private val instr = InstrumentationRegistry.getInstrumentation()
+    private lateinit var device: UiDevice
+    private lateinit var salida: File
+    private lateinit var paquete: String
+
+    @Before
+    fun preparar() {
+        device = UiDevice.getInstance(instr)
+        paquete = instr.targetContext.packageName
+        val base = instr.targetContext.getExternalFilesDir(null) ?: File("/sdcard/Download")
+        salida = File(base, "capturas").apply { mkdirs() }
+        device.executeShellCommand("pm grant $paquete android.permission.READ_MEDIA_AUDIO")
+        device.executeShellCommand("pm grant $paquete android.permission.POST_NOTIFICATIONS")
+    }
+
+    private fun indexarMusica() {
+        val carpeta = File("/sdcard/Music")
+        val pistas = carpeta.walkTopDown().filter { it.isFile && it.name.endsWith(".mp3") }.toList()
+        assertTrue("No hay musica de prueba en /sdcard/Music", pistas.isNotEmpty())
+        val latch = CountDownLatch(pistas.size)
+        MediaScannerConnection.scanFile(instr.targetContext, pistas.map { it.absolutePath }.toTypedArray(), null) { _, _ -> latch.countDown() }
+        latch.await(60, TimeUnit.SECONDS)
+        Thread.sleep(3000)
+    }
+
+    @Test
+    fun capturarEscuchar() {
+        indexarMusica()
+        val contexto = instr.targetContext
+        val abrir = contexto.packageManager.getLaunchIntentForPackage(paquete)!!
+        abrir.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)
+        contexto.startActivity(abrir)
+
+        val pestana = device.wait(Until.findObject(By.text("Escuchar")), 30_000)
+        assertTrue("No encontre la pestana Escuchar", pestana != null)
+        pestana.click()
+        device.waitForIdle()
+        Thread.sleep(5000)
+        device.waitForIdle()
+        device.takeScreenshot(File(salida, "escuchar.png"))
+        val arbol = File(salida, "escuchar.xml")
+        device.dumpWindowHierarchy(arbol)
+    }
+}

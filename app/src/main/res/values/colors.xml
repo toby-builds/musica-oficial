@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="player_background">#FF0B1210</color>
+    <color name="player_pill_stroke">#33FFFFFF</color>
+    <color name="player_pill_fill">#1FFFFFFF</color>
+    <color name="player_pill_text">#D9FFFFFF</color>
+    <color name="player_text_primary">#F2FFFFFF</color>
+    <color name="player_text_secondary">#9EFFFFFF</color>
+    <color name="sheet_background">#FF0E1F1D</color>
+    <color name="sheet_chip">#14FFFFFF</color>
+    <color name="sheet_chip_selected">#FFFFFFFF</color>
+    <color name="sheet_chip_text">#E6FFFFFF</color>
+    <color name="sheet_chip_text_selected">#FF0B2B27</color>
+    <color name="sheet_divider">#1FFFFFFF</color>
+</resources>

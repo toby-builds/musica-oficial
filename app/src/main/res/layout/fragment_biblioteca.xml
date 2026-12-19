@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<org.fossify.musicplayer.fragments.BibliotecaFragment xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/biblioteca_fragment_holder"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/biblioteca_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:paddingTop="@dimen/normal_margin"
+        android:paddingBottom="@dimen/small_margin"
+        app:tabGravity="start"
+        app:tabIndicator="@null"
+        app:tabMode="scrollable"
+        app:tabPaddingEnd="@dimen/normal_margin"
+        app:tabPaddingStart="@dimen/normal_margin"
+        app:tabRippleColor="@null" />
+
+    <org.fossify.commons.views.MyViewPager
+        android:id="@+id/biblioteca_pager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/biblioteca_tabs" />
+</org.fossify.musicplayer.fragments.BibliotecaFragment>
