@@ -88,3 +88,12 @@ controles. En la 2.0.1 ese recuadro estaba visible y por eso funcionaba.
 Regla: cuando una vista se muestra y se esconde por codigo, su contenedor no lleva `visibility`
 fijo en el layout; se toca la vista que el codigo controla y se comprueba que su padre este
 visible. Un `gone` en un padre anula cualquier `beVisible()` del hijo, y no da ningun error.
+
+## Observacion sin conclusion: el aviso de "no responde"
+
+El 19 dic 12:17, con la 2.1.0 instalada, el telefono de Toby saco el aviso del sistema de que la
+aplicacion no responde, tambien en Galeria el mismo dia. En el codigo de Musica no hay nada que
+bloquee la pantalla: el unico trabajo pesado del reproductor (caratula, color medio, difuminado)
+esta acotado y va en el hilo de la interfaz en milisegundos. Queda como observacion: dos apps
+distintas, el mismo dia, en un telefono con biblioteca grande. No se le atribuye al codigo de
+Musica mientras no haya registro del sistema que lo muestre.
