@@ -68,4 +68,23 @@ Una version vieja abre la base de una nueva sin migrar nada, asi que volver atra
 
 - 1.9.0: se le pidio desinstalar e instalar limpio porque cambiaba la llave de firma.
 - 2.0.0: se instalo encima de la 1.9.0 (misma llave), conservando datos.
-- 2.0.1: arreglo de la letra sin tiempos. En curso.
+- 2.0.1: arreglo de la letra sin tiempos. Entregada (codigo 33).
+- 2.1.0: rediseno de Novedades y del reproductor. RECHAZADA por Toby el 19 dic 12:17:
+  reproductor sin caratula, sin titulo y sin artista, y aviso del sistema de que la app no
+  responde. Ver "Por que fallo la 2.1.0".
+- 2.0.1-r35: vuelta atras. Codigo de la 2.0.1 tal cual con versionCode 35 y la misma firma,
+  para instalarse encima de la 2.1.0 sin desinstalar. Entregada el 19 dic 12:38.
+
+## Por que fallo la 2.1.0 (reproductor en blanco)
+
+El reproductor tiene dos modos. Cuando la cancion trae letra, `updateLyricsToggle()` esconde el
+titulo y el artista y `applyLyricsLayout()` pone la caratula invisible, para dejarle la pantalla a
+la letra. En la 2.1.0 el `FrameLayout` `activity_track_letras_area`, que es el que contiene la
+letra, quedo con `android:visibility="gone"` en `activity_track.xml`, y ninguna linea de codigo lo
+vuelve a mostrar (solo se toca `activity_track_lyrics`, que es su hijo). La pantalla se queda en
+modo letra, sin letra: hueco de la caratula vacio, sin titulo ni artista, con el fondo y los
+controles. En la 2.0.1 ese recuadro estaba visible y por eso funcionaba.
+
+Regla: cuando una vista se muestra y se esconde por codigo, su contenedor no lleva `visibility`
+fijo en el layout; se toca la vista que el codigo controla y se comprueba que su padre este
+visible. Un `gone` en un padre anula cualquier `beVisible()` del hijo, y no da ningun error.
