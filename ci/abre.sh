@@ -86,7 +86,11 @@ echo "pantalla $ANCHO x $ALTO"
 
 adb logcat -c >/dev/null 2>&1 || true
 adb shell monkey -p "$PAQUETE" -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1 || true
-sleep 10
+for i in $(seq 1 30); do
+  if [ -n "$(adb shell pidof "$PAQUETE" 2>/dev/null | tr -d '\r')" ]; then break; fi
+  sleep 2
+done
+sleep 12
 
 fallo=0
 
@@ -146,9 +150,15 @@ fi
 adb shell input tap $(( ANCHO / 8 + (ANCHO / 4) * 2 )) $(( ALTO - 80 )) >/dev/null 2>&1 || true
 sleep 4
 # Abrir una cancion: se busca su texto en el arbol de la pantalla y se toca ahi.
-adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
-adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1 || true
-COORD=$(python3 /tmp/busca_cancion.py 2>/dev/null || true)
+COORD=""
+for intento in $(seq 1 6); do
+  adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
+  adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1 || true
+  COORD=$(python3 /tmp/busca_cancion.py 2>/dev/null || true)
+  if [ -n "$COORD" ]; then break; fi
+  echo "sin canciones en pantalla todavia (intento $intento)"
+  sleep 4
+done
 if [ -n "$COORD" ]; then
   echo "tocando la cancion en $COORD"
   adb shell input tap $COORD >/dev/null 2>&1 || true
