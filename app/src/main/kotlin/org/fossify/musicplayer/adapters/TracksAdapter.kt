@@ -195,10 +195,18 @@ class TracksAdapter(
             root.setupViewBackground(context)
             trackFrame.isSelected = selectedKeys.contains(track.hashCode())
             trackTitle.text = if (textToHighlight.isEmpty()) track.title else track.title.highlightTextPart(textToHighlight, properPrimaryColor)
+            // El telefono devuelve "<unknown>" cuando la pista no trae artista; mejor dejarlo vacio.
+            val artista = track.artist.trim().let {
+                if (it.isEmpty() || it == android.provider.MediaStore.UNKNOWN_STRING || it == "<unknown>") "" else it
+            }
+            val album = track.album.trim().let {
+                if (it.isEmpty() || it == android.provider.MediaStore.UNKNOWN_STRING || it == "<unknown>") "" else it
+            }
+            val info = listOf(artista, album).filter { it.isNotEmpty() }.joinToString(" • ")
             trackInfo.text = if (textToHighlight.isEmpty()) {
-                "${track.artist} • ${track.album}"
+                info
             } else {
-                ("${track.artist} • ${track.album}").highlightTextPart(textToHighlight, properPrimaryColor)
+                info.highlightTextPart(textToHighlight, properPrimaryColor)
             }
             trackDragHandle.beVisibleIf(isPlaylistContent() && selectedKeys.isNotEmpty())
             trackDragHandle.applyColorFilter(textColor)

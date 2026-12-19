@@ -102,6 +102,8 @@ correr_prueba() {
     adb exec-out run-as "$PAQUETE" cat "files/capturas/$pantalla.png" > "capturas/$modo-$pantalla.png" 2>/dev/null
   done
   adb exec-out run-as "$PAQUETE" cat files/capturas/pantalla.xml > "capturas/$modo.xml" 2>/dev/null
+  adb logcat -d -v brief > "capturas/$modo-logcat.txt" 2>/dev/null
+  adb logcat -c >/dev/null 2>&1
   ls -l capturas/ 2>/dev/null
   if grep -q 'FAILURES' "/tmp/instr-$modo.log"; then
     echo "La prueba fallo en modo $modo"
