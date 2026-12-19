@@ -16,7 +16,7 @@
         android:paddingTop="16dp"
         android:paddingEnd="@dimen/apple_margin_horizontal"
         android:paddingBottom="10dp"
-        android:text="@string/library" />
+        android:text="@string/biblioteca" />
 
     <com.google.android.material.tabs.TabLayout
         android:id="@+id/biblioteca_tabs"
