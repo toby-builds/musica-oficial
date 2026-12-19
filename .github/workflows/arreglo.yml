@@ -105,6 +105,7 @@ jobs:
           mkdir -p /tmp/ev
           cp capturas/*.png /tmp/ev/ 2>/dev/null || true
           cp capturas/*.xml /tmp/ev/ 2>/dev/null || true
+          cp capturas/*.txt /tmp/ev/ 2>/dev/null || true
           git config user.name capturas
           git config user.email capturas@local
           git checkout --orphan cap-tmp
