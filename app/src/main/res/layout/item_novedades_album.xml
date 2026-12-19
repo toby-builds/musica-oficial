@@ -3,73 +3,79 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/novedades_album_holder"
-    android:layout_width="match_parent"
+    android:layout_width="150dp"
     android:layout_height="wrap_content"
-    android:paddingStart="@dimen/activity_margin"
-    android:paddingTop="@dimen/small_margin"
-    android:paddingEnd="@dimen/activity_margin"
-    android:paddingBottom="@dimen/small_margin">
+    android:layout_marginEnd="16dp"
+    android:background="?attr/selectableItemBackground">
 
-    <ImageView
-        android:id="@+id/novedades_album_image"
-        android:layout_width="@dimen/novedades_cover_size"
-        android:layout_height="@dimen/novedades_cover_size"
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/novedades_album_card"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        app:cardBackgroundColor="@color/apple_surface_1"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeWidth="0dp">
+
+        <ImageView
+            android:id="@+id/novedades_album_image"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:scaleType="centerCrop" />
+
+    </com.google.android.material.card.MaterialCardView>
 
     <org.fossify.commons.views.MyTextView
         android:id="@+id/novedades_album_title"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="@dimen/activity_margin"
-        android:layout_marginEnd="@dimen/small_margin"
+        android:layout_marginTop="8dp"
         android:ellipsize="end"
+        android:fontFamily="@font/inter_semibold"
+        android:letterSpacing="-0.015"
         android:maxLines="1"
-        android:textSize="@dimen/bigger_text_size"
-        android:textStyle="bold"
-        app:layout_constraintEnd_toStartOf="@+id/novedades_album_cuando"
-        app:layout_constraintStart_toEndOf="@+id/novedades_album_image"
-        app:layout_constraintTop_toTopOf="parent"
+        android:textColor="@color/apple_text_1"
+        android:textSize="15sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/novedades_album_card"
         tools:text="Mesías" />
 
     <org.fossify.commons.views.MyTextView
         android:id="@+id/novedades_album_artist"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:layout_marginStart="@dimen/activity_margin"
-        android:layout_marginEnd="@dimen/small_margin"
-        android:alpha="0.7"
+        android:layout_marginTop="2dp"
         android:ellipsize="end"
+        android:fontFamily="@font/inter_regular"
+        android:letterSpacing="-0.01"
         android:maxLines="1"
-        android:textSize="@dimen/normal_text_size"
-        app:layout_constraintEnd_toStartOf="@+id/novedades_album_cuando"
-        app:layout_constraintStart_toEndOf="@+id/novedades_album_image"
+        android:textColor="@color/apple_text_2"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/novedades_album_title"
         tools:text="Averly Morillo" />
 
+    <!-- Se mantienen por compatibilidad con ViewBinding/Kotlin; ocultos en la estanteria -->
     <org.fossify.commons.views.MyTextView
         android:id="@+id/novedades_album_canciones"
         android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:layout_marginStart="@dimen/activity_margin"
-        android:layout_marginEnd="@dimen/small_margin"
-        android:alpha="0.6"
-        android:ellipsize="end"
-        android:maxLines="1"
-        android:textSize="@dimen/normal_text_size"
-        app:layout_constraintEnd_toStartOf="@+id/novedades_album_cuando"
-        app:layout_constraintStart_toEndOf="@+id/novedades_album_image"
-        app:layout_constraintTop_toBottomOf="@+id/novedades_album_artist"
-        tools:text="12 canciones" />
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/novedades_album_artist" />
 
     <org.fossify.commons.views.MyTextView
         android:id="@+id/novedades_album_cuando"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:alpha="0.6"
-        android:textSize="@dimen/normal_text_size"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        tools:text="hace 2 h" />
+        app:layout_constraintTop_toTopOf="parent" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

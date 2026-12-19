@@ -7,7 +7,7 @@
     android:layout_height="match_parent"
     android:background="@color/player_background">
 
-    <!-- Con la letra en pantalla, la caratula difuminada ocupa toda la pantalla, sin borde. -->
+    <!-- Fondo a sangre: caratula estirada, desenfocada y oscurecida -->
     <ImageView
         android:id="@+id/activity_track_fondo_letra"
         android:layout_width="match_parent"
@@ -15,16 +15,14 @@
         android:alpha="0.55"
         android:importantForAccessibility="no"
         android:scaleType="centerCrop"
-        android:visibility="gone"
-        tools:visibility="visible" />
+        android:visibility="visible" />
 
     <View
         android:id="@+id/activity_track_scrim"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:background="@drawable/lyrics_scrim"
-        android:visibility="gone"
-        tools:visibility="visible" />
+        android:visibility="visible" />
 
     <ScrollView
         android:id="@+id/activity_track_scrollview"
@@ -37,7 +35,7 @@
             android:id="@+id/activity_track_holder"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:paddingBottom="@dimen/normal_margin">
+            android:paddingBottom="24dp">
 
             <org.fossify.commons.views.MyAppBarLayout
                 android:id="@+id/activity_track_appbar"
@@ -62,18 +60,16 @@
                 android:id="@+id/activity_track_cover"
                 android:layout_width="0dp"
                 android:layout_height="0dp"
-                android:layout_marginStart="16dp"
-                android:layout_marginTop="@dimen/normal_margin"
-                android:layout_marginEnd="16dp"
-                app:cardBackgroundColor="@android:color/transparent"
-                app:cardCornerRadius="18dp"
-                app:cardElevation="0dp"
-                app:strokeWidth="0dp"
+                android:layout_marginTop="12dp"
+                app:cardBackgroundColor="@color/apple_surface_2_dark"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="16dp"
                 app:layout_constraintDimensionRatio="1:1"
-                app:layout_constraintWidth_percent="0.9"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/activity_track_appbar">
+                app:layout_constraintTop_toBottomOf="@+id/activity_track_appbar"
+                app:layout_constraintWidth_percent="0.68"
+                app:strokeWidth="0dp">
 
                 <ImageView
                     android:id="@+id/activity_track_image"
@@ -85,13 +81,12 @@
 
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- La letra tiene su propia area, mas alta que la portada: va encima de la
-                 portada y del titulo, y llega hasta la barra de progreso. -->
             <FrameLayout
                 android:id="@+id/activity_track_letras_area"
                 android:layout_width="0dp"
                 android:layout_height="0dp"
                 android:elevation="12dp"
+                android:visibility="gone"
                 app:layout_constraintBottom_toTopOf="@+id/activity_track_progressbar"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
@@ -101,10 +96,10 @@
                     android:id="@+id/activity_track_lyrics"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
-                    android:paddingStart="14dp"
-                    android:paddingTop="8dp"
-                    android:paddingEnd="14dp"
-                    android:paddingBottom="8dp" />
+                    android:paddingStart="24dp"
+                    android:paddingTop="12dp"
+                    android:paddingEnd="24dp"
+                    android:paddingBottom="12dp" />
 
             </FrameLayout>
 
@@ -112,51 +107,52 @@
                 android:id="@+id/activity_track_title"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="26dp"
-                android:layout_marginTop="26dp"
-                android:layout_marginEnd="26dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="28dp"
+                android:layout_marginEnd="24dp"
                 android:ellipsize="end"
+                android:fontFamily="@font/inter_bold"
+                android:letterSpacing="-0.02"
                 android:maxLines="1"
-                android:fontFamily="@font/inter_semibold"
-                android:letterSpacing="-0.01"
                 android:textColor="@color/player_text_primary"
-                android:textSize="@dimen/apple_text_sheet_title"
-                android:textStyle="bold"
+                android:textSize="22sp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/activity_track_cover"
-                tools:text="Río de vida" />
+                tools:text="Rio de vida" />
 
             <org.fossify.commons.views.MyTextView
                 android:id="@+id/activity_track_artist"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="26dp"
-                android:layout_marginTop="6dp"
-                android:layout_marginEnd="26dp"
-                android:alpha="0.7"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="24dp"
                 android:ellipsize="end"
-                android:fontFamily="@font/inter"
-                android:letterSpacing="-0.01"
+                android:fontFamily="@font/inter_regular"
+                android:letterSpacing="-0.015"
                 android:maxLines="1"
-                android:textColor="@color/player_text_primary"
-                android:textSize="@dimen/apple_text_subtitle"
+                android:textColor="@color/player_text_secondary"
+                android:textSize="20sp"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/activity_track_title"
-                tools:text="Marcos Ariel · Río" />
+                tools:text="Marcos Ariel" />
 
             <org.fossify.commons.views.MySeekBar
                 android:id="@+id/activity_track_progressbar"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="26dp"
-                android:layout_marginTop="10dp"
-                android:layout_marginEnd="26dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="24dp"
                 android:clickable="true"
                 android:focusable="true"
-                android:paddingTop="@dimen/normal_margin"
-                android:paddingBottom="@dimen/normal_margin"
+                android:maxHeight="4dp"
+                android:minHeight="4dp"
+                android:progressDrawable="@drawable/am_player_progress"
+                android:progressTint="@color/player_text_primary"
+                android:thumbTint="@color/player_text_primary"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toBottomOf="@+id/activity_track_artist" />
@@ -165,12 +161,12 @@
                 android:id="@+id/activity_track_progress_current"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="26dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="4dp"
                 android:background="?attr/selectableItemBackgroundBorderless"
+                android:fontFamily="@font/inter_medium"
+                android:letterSpacing="-0.01"
                 android:maxLines="1"
-                android:paddingTop="@dimen/tiny_margin"
-                android:paddingEnd="@dimen/smaller_margin"
-                android:paddingBottom="@dimen/tiny_margin"
                 android:text="00:00"
                 android:textColor="@color/player_text_secondary"
                 android:textSize="12sp"
@@ -181,12 +177,12 @@
                 android:id="@+id/activity_track_progress_max"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginEnd="26dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginEnd="24dp"
                 android:background="?attr/selectableItemBackgroundBorderless"
+                android:fontFamily="@font/inter_medium"
+                android:letterSpacing="-0.01"
                 android:maxLines="1"
-                android:paddingStart="@dimen/smaller_margin"
-                android:paddingTop="@dimen/tiny_margin"
-                android:paddingBottom="@dimen/tiny_margin"
                 android:text="00:00"
                 android:textColor="@color/player_text_secondary"
                 android:textSize="12sp"
@@ -196,46 +192,48 @@
             <LinearLayout
                 android:id="@+id/activity_track_controls"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="26dp"
-                android:layout_marginTop="10dp"
-                android:layout_marginEnd="26dp"
-                android:gravity="center_vertical"
+                android:layout_height="72dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="24dp"
+                android:gravity="center"
                 android:orientation="horizontal"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/activity_track_progress_max">
+                app:layout_constraintTop_toBottomOf="@+id/activity_track_progress_current">
 
                 <ImageView
                     android:id="@+id/activity_track_toggle_shuffle"
-                    android:layout_width="0dp"
+                    android:layout_width="44dp"
                     android:layout_height="44dp"
-                    android:layout_weight="1"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/enable_shuffle"
-                    android:padding="7dp"
+                    android:padding="10dp"
                     android:scaleType="fitCenter"
-                    android:src="@drawable/ic_shuffle_fino" />
+                    android:src="@drawable/ic_shuffle_fino"
+                    app:tint="@color/player_text_primary" />
 
                 <ImageView
                     android:id="@+id/activity_track_previous"
-                    android:layout_width="0dp"
-                    android:layout_height="44dp"
-                    android:layout_weight="1"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginStart="12dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/previous"
-                    android:padding="7dp"
+                    android:padding="12dp"
                     android:scaleType="fitCenter"
-                    android:src="@drawable/ic_previous_fino" />
+                    android:src="@drawable/ic_previous_fino"
+                    app:tint="@color/player_text_primary" />
 
                 <com.airbnb.lottie.LottieAnimationView
                     android:id="@+id/activity_track_play_pause"
-                    android:layout_width="0dp"
-                    android:layout_height="44dp"
-                    android:layout_weight="1.15"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/playpause"
-                    android:padding="6dp"
+                    android:padding="14dp"
                     android:scaleType="fitCenter"
                     app:lottie_autoPlay="false"
                     app:lottie_loop="false"
@@ -243,33 +241,37 @@
 
                 <ImageView
                     android:id="@+id/activity_track_next"
-                    android:layout_width="0dp"
-                    android:layout_height="44dp"
-                    android:layout_weight="1"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_marginEnd="12dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/next"
-                    android:padding="7dp"
+                    android:padding="12dp"
                     android:scaleType="fitCenter"
-                    android:src="@drawable/ic_next_fino" />
+                    android:src="@drawable/ic_next_fino"
+                    app:tint="@color/player_text_primary" />
 
                 <ImageView
                     android:id="@+id/activity_track_playback_setting"
-                    android:layout_width="0dp"
+                    android:layout_width="44dp"
                     android:layout_height="44dp"
-                    android:layout_weight="1"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/repeat_song"
-                    android:padding="7dp"
+                    android:padding="10dp"
                     android:scaleType="fitCenter"
-                    android:src="@drawable/ic_repeat_fino" />
+                    android:src="@drawable/ic_repeat_fino"
+                    app:tint="@color/player_text_primary" />
 
             </LinearLayout>
 
             <LinearLayout
                 android:id="@+id/activity_track_actions"
-                android:layout_width="wrap_content"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="14dp"
+                android:layout_marginStart="24dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginEnd="24dp"
+                android:alpha="0.8"
                 android:gravity="center"
                 android:orientation="horizontal"
                 app:layout_constraintEnd_toEndOf="parent"
@@ -284,32 +286,32 @@
                     android:contentDescription="@string/lyrics"
                     android:padding="11dp"
                     android:src="@drawable/ic_lyrics_vector"
-                    app:tint="@color/player_icon_tint" />
+                    app:tint="@color/player_text_primary" />
 
                 <ImageView
                     android:id="@+id/activity_track_sleep_timer"
                     android:layout_width="44dp"
                     android:layout_height="44dp"
-                    android:layout_marginStart="6dp"
+                    android:layout_marginStart="24dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/sleep_timer"
                     android:padding="11dp"
                     android:src="@drawable/ic_sleep_timer_vector"
-                    app:tint="@color/player_icon_tint" />
+                    app:tint="@color/player_text_primary" />
 
                 <org.fossify.commons.views.MyTextView
                     android:id="@+id/activity_track_speed"
                     android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="14dp"
-                    android:alpha="0.55"
+                    android:layout_height="44dp"
+                    android:layout_marginStart="24dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
+                    android:fontFamily="@font/inter_semibold"
                     android:gravity="center"
                     android:maxLines="1"
-                    android:paddingStart="6dp"
-                    android:paddingEnd="6dp"
-                    android:textColor="@color/player_text_secondary"
-                    android:textSize="11sp"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:textColor="@color/player_text_primary"
+                    android:textSize="13sp"
                     tools:text="1x" />
 
             </LinearLayout>
@@ -318,42 +320,54 @@
                 android:id="@+id/next_track_holder"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="16dp"
+                android:background="@drawable/am_queue_pill_dark"
+                android:padding="8dp"
                 app:layout_constraintTop_toBottomOf="@+id/activity_track_actions">
 
                 <ImageView
                     android:id="@+id/next_track_divider"
-                    android:layout_width="match_parent"
-                    android:layout_height="1px"
-                    android:background="@color/sheet_divider"
-                    android:importantForAccessibility="no" />
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:importantForAccessibility="no"
+                    android:visibility="gone" />
 
-                <ImageView
-                    android:id="@+id/next_track_image"
-                    android:layout_width="@dimen/song_image_size"
-                    android:layout_height="@dimen/song_image_size"
-                    android:layout_below="@+id/next_track_divider"
-                    android:layout_marginStart="@dimen/normal_margin"
-                    android:layout_marginTop="@dimen/normal_margin"
-                    android:layout_marginEnd="@dimen/normal_margin"
-                    android:layout_marginBottom="@dimen/normal_margin"
-                    android:contentDescription="@string/album"
-                    android:scaleType="centerCrop" />
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/next_track_card"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_centerVertical="true"
+                    app:cardBackgroundColor="@color/apple_surface_2_dark"
+                    app:cardCornerRadius="5dp"
+                    app:cardElevation="0dp"
+                    app:strokeWidth="0dp">
+
+                    <ImageView
+                        android:id="@+id/next_track_image"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="@string/album"
+                        android:scaleType="centerCrop" />
+
+                </com.google.android.material.card.MaterialCardView>
 
                 <org.fossify.commons.views.MyTextView
                     android:id="@+id/next_track_label"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_alignTop="@+id/next_track_image"
-                    android:layout_alignBottom="@+id/next_track_image"
-                    android:layout_toEndOf="@+id/next_track_image"
+                    android:layout_height="40dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginStart="12dp"
+                    android:layout_toEndOf="@+id/next_track_card"
                     android:ellipsize="end"
+                    android:fontFamily="@font/inter_medium"
                     android:gravity="center_vertical"
+                    android:letterSpacing="-0.015"
                     android:maxLines="1"
-                    android:paddingEnd="@dimen/normal_margin"
-                    android:textColor="@color/player_text_secondary"
-                    android:textSize="@dimen/bigger_text_size"
-                    tools:text="Siguiente: Río de vida" />
+                    android:textColor="@color/player_text_primary"
+                    android:textSize="14sp"
+                    tools:text="Siguiente: Rio de vida" />
 
             </RelativeLayout>
 

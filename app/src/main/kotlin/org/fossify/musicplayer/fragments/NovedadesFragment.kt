@@ -21,6 +21,7 @@ import org.fossify.musicplayer.models.Album
 import org.fossify.musicplayer.models.ListItem
 import org.fossify.musicplayer.models.NovedadesAlbum
 import org.fossify.musicplayer.models.NovedadesHeader
+import org.fossify.musicplayer.models.NovedadesShelf
 import java.util.Calendar
 
 /**
@@ -100,19 +101,19 @@ class NovedadesFragment(context: Context, attributeSet: AttributeSet) : MyViewPa
         }
 
         val resultado = ArrayList<ListItem>()
-        if (hoy.isNotEmpty()) {
-            resultado.add(NovedadesHeader(context.getString(R.string.novedades_hoy)))
-            resultado.addAll(hoy)
-        }
-        if (semana.isNotEmpty()) {
-            resultado.add(NovedadesHeader(context.getString(R.string.novedades_semana)))
-            resultado.addAll(semana)
-        }
-        if (mes.isNotEmpty()) {
-            resultado.add(NovedadesHeader(context.getString(R.string.novedades_mes)))
-            resultado.addAll(mes)
-        }
+        estanteria(resultado, R.string.novedades_hoy, hoy)
+        estanteria(resultado, R.string.novedades_semana, semana)
+        estanteria(resultado, R.string.novedades_mes, mes)
         return resultado
+    }
+
+    /** Una cabecera de seccion y, debajo, la estanteria con los discos de ese grupo. */
+    private fun estanteria(destino: ArrayList<ListItem>, titulo: Int, filas: ArrayList<ListItem>) {
+        if (filas.isEmpty()) return
+        destino.add(NovedadesHeader(context.getString(titulo)))
+        val albums = ArrayList<NovedadesAlbum>()
+        filas.forEach { if (it is NovedadesAlbum) albums.add(it) }
+        destino.add(NovedadesShelf(context.getString(titulo), albums))
     }
 
     private fun cuandoLlego(dateAdded: Int, edad: Long, inicioDeHoy: Long): String {
@@ -145,11 +146,22 @@ class NovedadesFragment(context: Context, attributeSet: AttributeSet) : MyViewPa
             filtradas.addAll(filas)
         } else {
             filas.forEach { fila ->
-                if (fila is NovedadesAlbum) {
-                    val album = fila.album
-                    if (album.title.normalizeString().contains(buscado, true) || album.artist.normalizeString().contains(buscado, true)) {
-                        filtradas.add(fila)
+                when (fila) {
+                    is NovedadesHeader -> filtradas.add(fila)
+                    is NovedadesShelf -> {
+                        val coinciden = ArrayList<NovedadesAlbum>()
+                        fila.albums.forEach { item ->
+                            val album = item.album
+                            if (album.title.normalizeString().contains(buscado, true) ||
+                                album.artist.normalizeString().contains(buscado, true)
+                            ) {
+                                coinciden.add(item)
+                            }
+                        }
+                        if (coinciden.isNotEmpty()) filtradas.add(NovedadesShelf(fila.grupo, coinciden))
                     }
+
+                    is NovedadesAlbum -> {}
                 }
             }
         }
