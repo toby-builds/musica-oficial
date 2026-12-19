@@ -1,7 +1,9 @@
 name: Arreglo de contraste en Escuchar
 
-# Compila la app oficial con el arreglo del contraste, firmada con la llave nueva,
-# la prueba en el emulador en modo claro y oscuro, y deja el APK y las capturas en ramas.
+# Compila la app oficial tal como la usa Toby (variante debug, paquete
+# org.fossify.musicplayer.debug) con el arreglo del contraste en Escuchar y nada mas,
+# firmada con la llave nueva. La prueba en el emulador en modo claro y oscuro, y deja
+# el APK y las capturas en ramas.
 
 on:
   push:
@@ -10,6 +12,12 @@ on:
 
 permissions:
   contents: write
+
+env:
+  FIXED_SIGNING_STORE_FILE: ${{ runner.temp }}/musica.p12
+  FIXED_SIGNING_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+  FIXED_SIGNING_KEY_PASSWORD: ${{ secrets.KEYSTORE_PASS }}
+  FIXED_SIGNING_STORE_PASSWORD: ${{ secrets.KEYSTORE_PASS }}
 
 jobs:
   compilar:
@@ -24,14 +32,9 @@ jobs:
 
       - name: Preparar la firma
         run: |
-          echo "${{ secrets.KEYSTORE_B64 }}" | base64 -d > "$RUNNER_TEMP/musica.jks"
-          cat > keystore.properties <<PROPS
-          storeFile=$RUNNER_TEMP/musica.jks
-          storePassword=${{ secrets.KEYSTORE_PASS }}
-          keyAlias=${{ secrets.KEY_ALIAS }}
-          keyPassword=${{ secrets.KEYSTORE_PASS }}
-          PROPS
-          ls -l "$RUNNER_TEMP/musica.jks"
+          echo "${{ secrets.KEYSTORE_B64 }}" | base64 -d > "$FIXED_SIGNING_STORE_FILE"
+          ls -l "$FIXED_SIGNING_STORE_FILE"
+          keytool -list -v -keystore "$FIXED_SIGNING_STORE_FILE" -storepass "$FIXED_SIGNING_STORE_PASSWORD" | grep -E 'Alias name|SHA256:'
 
       - name: Habilitar KVM para el emulador
         run: |
@@ -43,7 +46,7 @@ jobs:
         run: |
           chmod +x gradlew
           set -o pipefail
-          ./gradlew --no-daemon :app:assembleFossRelease 2>&1 | tee build.log
+          ./gradlew --no-daemon :app:assembleFossDebug 2>&1 | tee build.log
 
       - name: Emulador - claro y oscuro
         uses: reactivecircus/android-emulator-runner@v2
@@ -57,14 +60,17 @@ jobs:
 
       - name: Publicar el APK
         run: |
-          APK=$(ls app/build/outputs/apk/foss/release/*.apk | head -1)
+          APK=$(ls app/build/outputs/apk/foss/debug/*.apk | head -1)
           mkdir -p /tmp/apk
           cp "$APK" /tmp/apk/toby-music.apk
           AAPT=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 2>/dev/null | tail -1)
           if [ -n "$AAPT" ]; then "$AAPT" dump badging /tmp/apk/toby-music.apk > /tmp/apk/info.txt 2>&1 || true; fi
+          APKSIGNER=$(ls "$ANDROID_HOME"/build-tools/*/apksigner 2>/dev/null | tail -1)
+          if [ -n "$APKSIGNER" ]; then "$APKSIGNER" verify --print-certs /tmp/apk/toby-music.apk > /tmp/apk/firma.txt 2>&1 || true; fi
           sha256sum /tmp/apk/toby-music.apk > /tmp/apk/sha256.txt
           stat -c '%s bytes' /tmp/apk/toby-music.apk >> /tmp/apk/sha256.txt
           cat /tmp/apk/sha256.txt
+          cat /tmp/apk/firma.txt 2>/dev/null || true
           git config user.name apk
           git config user.email apk@local
           git checkout --orphan apk-tmp

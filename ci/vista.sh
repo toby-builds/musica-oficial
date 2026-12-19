@@ -3,7 +3,7 @@
 # modo oscuro, y saca las dos capturas de Escuchar.
 set -uo pipefail
 
-PAQUETE="org.fossify.musicplayer.maiz"
+PAQUETE="org.fossify.musicplayer.debug"
 
 sudo apt-get update -qq
 sudo apt-get install -y -qq ffmpeg fonts-dejavu-core python3-pil
@@ -52,7 +52,7 @@ echo "--- modo claro"
 adb shell cmd uimode night no
 adb shell am force-stop "$PAQUETE" || true
 set +e
-./gradlew --no-daemon :app:connectedFossReleaseAndroidTest \
+./gradlew --no-daemon :app:connectedFossDebugAndroidTest \
   -Pandroid.testInstrumentationRunnerArguments.class=org.fossify.musicplayer.EscucharCapturaTest
 CLARO=$?
 set -e
@@ -63,7 +63,7 @@ echo "--- modo oscuro"
 adb shell cmd uimode night yes
 adb shell am force-stop "$PAQUETE" || true
 set +e
-./gradlew --no-daemon :app:connectedFossReleaseAndroidTest \
+./gradlew --no-daemon :app:connectedFossDebugAndroidTest \
   -Pandroid.testInstrumentationRunnerArguments.class=org.fossify.musicplayer.EscucharCapturaTest
 OSCURO=$?
 set -e

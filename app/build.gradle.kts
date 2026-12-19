@@ -98,9 +98,6 @@ android {
         }
     }
 
-    // Las pruebas instrumentadas corren contra la version que se entrega.
-    testBuildType = "release"
-
     flavorDimensions.add("variants")
     productFlavors {
         register("foss")
