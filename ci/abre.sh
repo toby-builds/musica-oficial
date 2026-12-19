@@ -111,6 +111,24 @@ revisar() {
   adb logcat -c >/dev/null 2>&1 || true
 }
 
+cat > /tmp/busca_cancion.py <<'PYFIN'
+import re
+import xml.etree.ElementTree as ET
+
+try:
+    root = ET.parse('/tmp/ui.xml').getroot()
+except Exception:
+    raise SystemExit
+
+for node in root.iter('node'):
+    texto = node.get('text') or ''
+    if texto in ('Noche de Neon', 'Marea Alta', 'Fuego Lento'):
+        m = re.findall(r'-?\d+', node.get('bounds', ''))
+        if len(m) == 4:
+            print((int(m[0]) + int(m[2])) // 2, (int(m[1]) + int(m[3])) // 2)
+            break
+PYFIN
+
 revisar "1-inicio"
 
 # Pestana Novedades (segunda de cuatro)
@@ -127,7 +145,17 @@ fi
 # Pestana Biblioteca y primera fila de la lista, que abre el reproductor
 adb shell input tap $(( ANCHO / 8 + (ANCHO / 4) * 2 )) $(( ALTO - 80 )) >/dev/null 2>&1 || true
 sleep 4
-adb shell input tap $(( ANCHO / 2 )) $(( ALTO * 35 / 100 )) >/dev/null 2>&1 || true
+# Abrir una cancion: se busca su texto en el arbol de la pantalla y se toca ahi.
+adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1 || true
+adb pull /sdcard/ui.xml /tmp/ui.xml >/dev/null 2>&1 || true
+COORD=$(python3 /tmp/busca_cancion.py 2>/dev/null || true)
+if [ -n "$COORD" ]; then
+  echo "tocando la cancion en $COORD"
+  adb shell input tap $COORD >/dev/null 2>&1 || true
+else
+  echo "No encontre ninguna cancion en pantalla para abrir"
+  fallo=1
+fi
 sleep 6
 revisar "3-reproductor"
 if [ -f capturas/2-novedades.png ] && [ -f capturas/3-reproductor.png ]; then
