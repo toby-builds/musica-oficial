@@ -63,6 +63,13 @@ correr_prueba() {
   return $estado
 }
 
+# La app de Toby esta en espanol y el emulador arranca en ingles: se le pone el idioma
+# a la app para que las capturas se vean como en su telefono.
+adb root >/dev/null 2>&1 || true
+sleep 2
+adb shell "cmd locale set-app-locales ${PAQUETE} --locales es-VE" 2>&1 || true
+adb shell "settings put system system_locales es-VE" 2>&1 || true
+
 echo "--- modo claro"
 adb shell cmd uimode night no
 adb shell am force-stop "$PAQUETE" || true
