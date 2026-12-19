@@ -74,7 +74,13 @@ class EscucharCapturaTest {
             device.click(ancho / 8 + (ancho / 4) * indiceRespaldo, device.displayHeight - 80)
         }
         device.waitForIdle()
-        Thread.sleep(4000)
+        // Esperar a que la pantalla tenga contenido: la primera vez la app esta
+        // escaneando la musica y puede tardar mas que una espera fija.
+        val marcas = listOf("Lo ultimo que llego", "Canciones", "Songs", "Artistas", "Artists", "Biblioteca", "Library", "Buscar", "Search")
+        for (marca in marcas) {
+            if (device.wait(Until.hasObject(By.text(marca)), 6_000)) break
+        }
+        Thread.sleep(2500)
         device.waitForIdle()
         device.takeScreenshot(File(salida, "$nombre.png"))
     }
