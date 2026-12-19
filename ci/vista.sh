@@ -109,7 +109,7 @@ correr_prueba() {
     fi
   done
   mkdir -p capturas
-  for pantalla in escuchar biblioteca buscar letra-con-tiempos letra-sin-tiempos; do
+  for pantalla in escuchar novedades biblioteca buscar letra-con-tiempos letra-sin-tiempos; do
     adb exec-out run-as "$PAQUETE" cat "files/capturas/$pantalla.png" > "capturas/$modo-$pantalla.png" 2>/dev/null
   done
   adb exec-out run-as "$PAQUETE" cat files/capturas/pantalla.xml > "capturas/$modo.xml" 2>/dev/null
@@ -138,7 +138,7 @@ set -e
 
 echo "--- archivos"
 ls -la capturas
-for captura in claro-escuchar oscuro-escuchar claro-letra-con-tiempos oscuro-letra-con-tiempos claro-letra-sin-tiempos oscuro-letra-sin-tiempos; do
+for captura in claro-escuchar oscuro-escuchar claro-novedades oscuro-novedades claro-letra-con-tiempos oscuro-letra-con-tiempos claro-letra-sin-tiempos oscuro-letra-sin-tiempos; do
   if [ ! -s "capturas/$captura.png" ]; then
     echo "Falta la captura $captura (prueba claro=$CLARO oscuro=$OSCURO)"
     exit 1

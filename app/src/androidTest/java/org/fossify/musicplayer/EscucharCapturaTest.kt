@@ -105,6 +105,7 @@ class EscucharCapturaTest {
         Thread.sleep(3000)
 
         capturar("escuchar", listOf("Escuchar", "Listen"), 0)
+        capturar("novedades", listOf("Novedades", "New"), 1)
         capturar("biblioteca", listOf("Biblioteca", "Library"), 2)
         capturar("buscar", listOf("Buscar", "Search"), 3)
 
