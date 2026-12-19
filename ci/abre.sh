@@ -73,9 +73,15 @@ for i in $(seq 1 60); do
   sleep 2
 done
 
-TAMANO=$(adb shell wm size | tr -d '\r' | awk '{print $NF}')
+TAMANO=$(adb shell wm size 2>/dev/null | tr -d '\r' | awk '{print $NF}')
 ANCHO=${TAMANO%x*}
 ALTO=${TAMANO#*x}
+case "$ANCHO" in
+  ''|*[!0-9]*) ANCHO=1080 ;;
+esac
+case "$ALTO" in
+  ''|*[!0-9]*) ALTO=2400 ;;
+esac
 echo "pantalla $ANCHO x $ALTO"
 
 adb logcat -c >/dev/null 2>&1 || true
@@ -111,6 +117,12 @@ revisar "1-inicio"
 adb shell input tap $(( ANCHO / 8 + (ANCHO / 4) * 1 )) $(( ALTO - 80 )) >/dev/null 2>&1 || true
 sleep 5
 revisar "2-novedades"
+if [ -f capturas/1-inicio.png ] && [ -f capturas/2-novedades.png ]; then
+  if cmp -s capturas/1-inicio.png capturas/2-novedades.png; then
+    echo "La pantalla no cambio al tocar Novedades: el toque no llego"
+    fallo=1
+  fi
+fi
 
 # Pestana Biblioteca y primera fila de la lista, que abre el reproductor
 adb shell input tap $(( ANCHO / 8 + (ANCHO / 4) * 2 )) $(( ALTO - 80 )) >/dev/null 2>&1 || true
@@ -118,6 +130,12 @@ sleep 4
 adb shell input tap $(( ANCHO / 2 )) $(( ALTO * 35 / 100 )) >/dev/null 2>&1 || true
 sleep 6
 revisar "3-reproductor"
+if [ -f capturas/2-novedades.png ] && [ -f capturas/3-reproductor.png ]; then
+  if cmp -s capturas/2-novedades.png capturas/3-reproductor.png; then
+    echo "La pantalla no cambio al abrir la cancion: el toque no llego"
+    fallo=1
+  fi
+fi
 
 ls -l capturas/
 if [ "$fallo" -ne 0 ]; then
