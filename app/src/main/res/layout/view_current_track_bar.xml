@@ -21,7 +21,7 @@
     <org.fossify.musicplayer.views.MarqueeTextView
         android:id="@+id/current_track_label"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
+        android:layout_height="@dimen/apple_mini_player_height"
         android:layout_centerVertical="true"
         android:layout_toStartOf="@+id/current_track_play_pause"
         android:layout_toEndOf="@+id/current_track_image"
