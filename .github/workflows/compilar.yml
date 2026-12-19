@@ -42,6 +42,7 @@ jobs:
       - name: Compilar
         run: |
           chmod +x gradlew
+          set -o pipefail
           ./gradlew --no-daemon :app:assembleFossDebug 2>&1 | tee build.log
 
       - name: Guardar el registro
