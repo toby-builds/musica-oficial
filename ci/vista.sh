@@ -96,9 +96,11 @@ correr_prueba() {
   local estado=$?
   cat "/tmp/instr-$modo.log"
   mkdir -p capturas
-  adb exec-out run-as "$PAQUETE" cat files/capturas/escuchar.png > "capturas/$modo.png" 2>/dev/null
-  adb exec-out run-as "$PAQUETE" cat files/capturas/escuchar.xml > "capturas/$modo.xml" 2>/dev/null
-  ls -l "capturas/$modo.png" "capturas/$modo.xml" 2>/dev/null
+  for pantalla in escuchar biblioteca buscar; do
+    adb exec-out run-as "$PAQUETE" cat "files/capturas/$pantalla.png" > "capturas/$modo-$pantalla.png" 2>/dev/null
+  done
+  adb exec-out run-as "$PAQUETE" cat files/capturas/pantalla.xml > "capturas/$modo.xml" 2>/dev/null
+  ls -l capturas/ 2>/dev/null
   if grep -q 'FAILURES' "/tmp/instr-$modo.log"; then
     echo "La prueba fallo en modo $modo"
     return 1
@@ -124,9 +126,9 @@ set -e
 
 echo "--- archivos"
 ls -la capturas
-if [ ! -s capturas/claro.png ] || [ ! -s capturas/oscuro.png ]; then
+if [ ! -s capturas/claro-escuchar.png ] || [ ! -s capturas/oscuro-escuchar.png ]; then
   echo "Faltan capturas (prueba claro=$CLARO oscuro=$OSCURO)"
   exit 1
 fi
 
-python3 ci/contraste.py capturas/claro.png capturas/oscuro.png
+python3 ci/contraste.py capturas/claro-escuchar.png capturas/oscuro-escuchar.png
