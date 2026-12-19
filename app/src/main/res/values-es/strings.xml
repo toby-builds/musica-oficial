@@ -85,6 +85,7 @@
     <string name="track_on_disk">%1$d.%2$s</string>
     <string name="lyrics">Letra</string>
     <string name="lyrics_not_found">Sin letra para esta canción</string>
+    <string name="lyrics_unsynced_notice">Letra sin tiempos: no se puede saltar a un verso</string>
     <string name="sleep_timer_sheet_description">Al terminar, la música se para del todo.</string>
     <string name="sleep_timer_ten_minutes">10 min</string>
     <string name="sleep_timer_twenty_minutes">20 min</string>

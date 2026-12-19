@@ -94,6 +94,7 @@
     -->
     <string name="lyrics">Lyrics</string>
     <string name="lyrics_not_found">No lyrics for this song</string>
+    <string name="lyrics_unsynced_notice">Lyrics without timings: you cannot jump to a line</string>
     <string name="sleep_timer_sheet_description">When the time is up, playback stops completely.</string>
     <string name="sleep_timer_ten_minutes">10 min</string>
     <string name="sleep_timer_twenty_minutes">20 min</string>

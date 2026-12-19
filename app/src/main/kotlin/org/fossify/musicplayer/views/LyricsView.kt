@@ -17,6 +17,7 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
+import org.fossify.musicplayer.R
 import org.fossify.musicplayer.helpers.LrcParser
 import org.fossify.musicplayer.models.LrcLine
 
@@ -35,6 +36,9 @@ class LyricsView @JvmOverloads constructor(
         private const val IDLE_SIZE_SP = 27f
         private const val ACTIVE_ALPHA = 1.0f
         private const val IDLE_ALPHA = 0.20f
+        // Sin tiempos no hay verso activo que resaltar: si se dejaran al alpha de las lineas
+        // apagadas, la letra entera quedaria casi invisible.
+        private const val UNSYNCED_ALPHA = 0.85f
         private const val FOLLOW_PAUSE_MS = 6000L
     }
 
@@ -80,6 +84,17 @@ class LyricsView @JvmOverloads constructor(
         ellipsize = android.text.TextUtils.TruncateAt.END
     }
 
+    // Aviso para la letra que viene sin marcas de tiempo: sin esto, tocar un verso no hace
+    // nada y parece que la app esta rota.
+    private val notice = TextView(context).apply {
+        setTextColor(0xB3FFFFFF.toInt())
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
+        maxLines = 1
+        ellipsize = android.text.TextUtils.TruncateAt.END
+        setText(R.string.lyrics_unsynced_notice)
+        visibility = View.GONE
+    }
+
     private val header = LinearLayout(context).apply {
         orientation = LinearLayout.HORIZONTAL
         gravity = Gravity.CENTER_VERTICAL
@@ -90,6 +105,7 @@ class LyricsView @JvmOverloads constructor(
             setPadding(dp(12), 0, 0, 0)
             addView(headerTitle)
             addView(headerArtist)
+            addView(notice)
         }
         addView(texts)
     }
@@ -153,12 +169,14 @@ class LyricsView @JvmOverloads constructor(
         lines.clear()
         lines.addAll(newLines)
         plain = emptyList()
+        notice.visibility = View.GONE
         rebuild()
     }
 
     fun setUnsynced(newLines: List<String>) {
         lines.clear()
         plain = newLines
+        notice.visibility = if (newLines.isEmpty()) View.GONE else View.VISIBLE
         rebuild()
     }
 
@@ -167,6 +185,7 @@ class LyricsView @JvmOverloads constructor(
         plain = emptyList()
         activeIndex = Int.MIN_VALUE
         lastActiveView = null
+        notice.visibility = View.GONE
         column.removeAllViews()
     }
 
@@ -192,11 +211,16 @@ class LyricsView @JvmOverloads constructor(
                 text = if (lines.isNotEmpty()) textoDeLinea(lines[index]) else plain[index]
                 tag = if (lines.isNotEmpty()) lines[index].timeMs else -1L
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, IDLE_SIZE_SP)
-                alpha = IDLE_ALPHA
-                isClickable = true
-                setOnClickListener { clicked ->
-                    val time = clicked.tag as? Long
-                    if (time != null && time >= 0) onLineClick?.invoke(time)
+                alpha = if (lines.isNotEmpty()) IDLE_ALPHA else UNSYNCED_ALPHA
+                // Solo se puede tocar un verso que sepa a que segundo pertenece. Si la letra
+                // no trae tiempos, el verso ni responde: antes daba el toque y no hacia nada.
+                val conTiempo = lines.isNotEmpty() && lines[index].timeMs >= 0
+                isClickable = conTiempo
+                if (conTiempo) {
+                    setOnClickListener { clicked ->
+                        val time = clicked.tag as? Long
+                        if (time != null && time >= 0) onLineClick?.invoke(time)
+                    }
                 }
             }
             column.addView(view)

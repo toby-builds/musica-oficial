@@ -11,6 +11,7 @@ PAQUETE="org.fossify.musicplayer.debug"
 PRUEBA="${PAQUETE}.test"
 RUNNER="androidx.test.runner.AndroidJUnitRunner"
 CLASE="org.fossify.musicplayer.EscucharCapturaTest"
+CLASE_LETRAS="org.fossify.musicplayer.LetrasCapturaTest"
 
 sudo apt-get update -qq
 sudo apt-get install -y -qq ffmpeg fonts-dejavu-core python3-pil
@@ -94,21 +95,28 @@ correr_prueba() {
     adb install -r "$TAPK" >/dev/null 2>&1
   fi
   adb shell cmd locale set-app-locales "$PAQUETE" --locales es-VE >/dev/null 2>&1 || true
-  adb shell am instrument -w -e class "$CLASE" "$PRUEBA/$RUNNER" > "/tmp/instr-$modo.log" 2>&1
-  local estado=$?
-  cat "/tmp/instr-$modo.log"
+  local estado=0
+  for clase in "$CLASE" "$CLASE_LETRAS"; do
+    local corto="${clase##*.}"
+    adb shell am instrument -w -e class "$clase" "$PRUEBA/$RUNNER" > "/tmp/instr-$modo-$corto.log" 2>&1
+    local uno=$?
+    cat "/tmp/instr-$modo-$corto.log"
+    if grep -q 'FAILURES' "/tmp/instr-$modo-$corto.log"; then
+      echo "La prueba $corto fallo en modo $modo"
+      estado=1
+    elif [ $uno -ne 0 ]; then
+      estado=$uno
+    fi
+  done
   mkdir -p capturas
-  for pantalla in escuchar biblioteca buscar; do
+  for pantalla in escuchar biblioteca buscar letra-con-tiempos letra-sin-tiempos; do
     adb exec-out run-as "$PAQUETE" cat "files/capturas/$pantalla.png" > "capturas/$modo-$pantalla.png" 2>/dev/null
   done
   adb exec-out run-as "$PAQUETE" cat files/capturas/pantalla.xml > "capturas/$modo.xml" 2>/dev/null
+  adb exec-out run-as "$PAQUETE" cat files/capturas/letra-sin-tiempos.xml > "capturas/$modo-letra-sin-tiempos.xml" 2>/dev/null
   adb logcat -d -v brief > "capturas/$modo-logcat.txt" 2>/dev/null
   adb logcat -c >/dev/null 2>&1
   ls -l capturas/ 2>/dev/null
-  if grep -q 'FAILURES' "/tmp/instr-$modo.log"; then
-    echo "La prueba fallo en modo $modo"
-    return 1
-  fi
   return $estado
 }
 
@@ -130,9 +138,11 @@ set -e
 
 echo "--- archivos"
 ls -la capturas
-if [ ! -s capturas/claro-escuchar.png ] || [ ! -s capturas/oscuro-escuchar.png ]; then
-  echo "Faltan capturas (prueba claro=$CLARO oscuro=$OSCURO)"
-  exit 1
-fi
+for captura in claro-escuchar oscuro-escuchar claro-letra-con-tiempos oscuro-letra-con-tiempos claro-letra-sin-tiempos oscuro-letra-sin-tiempos; do
+  if [ ! -s "capturas/$captura.png" ]; then
+    echo "Falta la captura $captura (prueba claro=$CLARO oscuro=$OSCURO)"
+    exit 1
+  fi
+done
 
 python3 ci/contraste.py capturas/claro-escuchar.png capturas/oscuro-escuchar.png
