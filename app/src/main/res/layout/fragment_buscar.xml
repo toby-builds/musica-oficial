@@ -4,7 +4,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/buscar_fragment_holder"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/apple_canvas">
 
     <ScrollView
         android:layout_width="match_parent"
@@ -35,7 +36,8 @@
                 android:layout_marginStart="@dimen/activity_margin"
                 android:layout_marginTop="@dimen/activity_margin"
                 android:layout_marginEnd="@dimen/activity_margin"
-                android:background="@drawable/fondo_campo_busqueda"
+                android:background="@drawable/bg_apple_search_field"
+                android:fontFamily="@font/inter"
                 android:hint="@string/buscar_en_la_biblioteca"
                 android:imeOptions="actionSearch"
                 android:inputType="text"
@@ -44,7 +46,9 @@
                 android:paddingTop="@dimen/normal_margin"
                 android:paddingEnd="@dimen/activity_margin"
                 android:paddingBottom="@dimen/normal_margin"
-                android:textSize="@dimen/bigger_text_size"
+                android:textColor="@color/apple_text_1"
+                android:textColorHint="@color/apple_text_3"
+                android:textSize="@dimen/apple_text_body"
                 android:autofillHints="" />
 
             <org.fossify.commons.views.MyTextView

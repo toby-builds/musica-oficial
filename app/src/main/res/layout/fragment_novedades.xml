@@ -4,7 +4,8 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/novedades_fragment_holder"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/apple_canvas">
 
     <org.fossify.commons.views.MyTextView
         android:id="@+id/novedades_title"
@@ -14,8 +15,11 @@
         android:paddingStart="@dimen/activity_margin"
         android:paddingTop="@dimen/activity_margin"
         android:paddingEnd="@dimen/activity_margin"
+        android:fontFamily="@font/inter"
+        android:letterSpacing="-0.02"
         android:text="@string/novedades"
-        android:textSize="28sp"
+        android:textColor="@color/apple_text_1"
+        android:textSize="@dimen/apple_text_large_title"
         android:textStyle="bold" />
 
     <org.fossify.commons.views.MyTextView

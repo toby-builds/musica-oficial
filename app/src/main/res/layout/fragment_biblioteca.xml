@@ -3,25 +3,43 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/biblioteca_fragment_holder"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="@color/apple_canvas">
+
+    <TextView
+        android:id="@+id/biblioteca_title"
+        style="@style/AppleText.LargeTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:paddingStart="@dimen/apple_margin_horizontal"
+        android:paddingTop="16dp"
+        android:paddingEnd="@dimen/apple_margin_horizontal"
+        android:paddingBottom="10dp"
+        android:text="@string/library" />
 
     <com.google.android.material.tabs.TabLayout
         android:id="@+id/biblioteca_tabs"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_alignParentTop="true"
-        android:paddingTop="@dimen/normal_margin"
-        android:paddingBottom="@dimen/small_margin"
+        android:layout_below="@+id/biblioteca_title"
+        android:paddingStart="@dimen/apple_row_gap"
+        android:paddingTop="2dp"
+        android:paddingEnd="@dimen/apple_row_gap"
+        android:paddingBottom="@dimen/apple_row_gap"
+        app:tabBackground="@drawable/bg_apple_pill_tab"
         app:tabGravity="start"
         app:tabIndicator="@null"
         app:tabMode="scrollable"
-        app:tabPaddingEnd="@dimen/normal_margin"
-        app:tabPaddingStart="@dimen/normal_margin"
-        app:tabRippleColor="@null" />
+        app:tabPaddingEnd="@dimen/apple_row_gap"
+        app:tabPaddingStart="@dimen/apple_row_gap"
+        app:tabRippleColor="@null"
+        app:tabTextColor="@color/apple_tab_text" />
 
     <org.fossify.commons.views.MyViewPager
         android:id="@+id/biblioteca_pager"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_below="@+id/biblioteca_tabs" />
+
 </org.fossify.musicplayer.fragments.BibliotecaFragment>
