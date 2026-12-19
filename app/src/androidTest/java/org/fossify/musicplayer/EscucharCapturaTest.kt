@@ -34,8 +34,9 @@ class EscucharCapturaTest {
     fun preparar() {
         device = UiDevice.getInstance(instr)
         paquete = instr.targetContext.packageName
-        val base = instr.targetContext.getExternalFilesDir(null) ?: File("/sdcard/Download")
-        salida = File(base, "capturas").apply { mkdirs() }
+        // Se guarda en el almacenamiento interno de la app: adb no puede leer
+        // /sdcard/Android/data desde Android 11, y el flujo lo saca con run-as.
+        salida = File(instr.targetContext.filesDir, "capturas").apply { mkdirs() }
         device.executeShellCommand("pm grant $paquete android.permission.READ_MEDIA_AUDIO")
         device.executeShellCommand("pm grant $paquete android.permission.POST_NOTIFICATIONS")
     }

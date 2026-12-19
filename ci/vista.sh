@@ -58,8 +58,9 @@ correr_prueba() {
   echo "--- resultados de la prueba ($modo)"
   find app/build/outputs/androidTest-results -name '*.xml' -print -exec cat {} \; 2>/dev/null | head -80
   mkdir -p capturas
-  adb pull "/sdcard/Android/data/${PAQUETE}/files/capturas/escuchar.png" "capturas/$modo.png" || true
-  adb pull "/sdcard/Android/data/${PAQUETE}/files/capturas/escuchar.xml" "capturas/$modo.xml" || true
+  adb exec-out run-as "${PAQUETE}" cat files/capturas/escuchar.png > "capturas/$modo.png" 2>/dev/null || true
+  adb exec-out run-as "${PAQUETE}" cat files/capturas/escuchar.xml > "capturas/$modo.xml" 2>/dev/null || true
+  ls -l "capturas/$modo.png" "capturas/$modo.xml" 2>/dev/null || true
   return $estado
 }
 
